@@ -2458,10 +2458,10 @@
     <string name="your_simplex_name">El vostre nom NOX</string>
     <string name="set_simplex_name">Definir el nom NOX</string>
     <string name="error_saving_simplex_name">Error en desar el nom</string>
-    <string name="simplex_name_owner_no_channel_link">El nom NOX %1$s està registrat sense enllaç de canal. Afegiu l\'enllaç del canal al nom des de la pàgina de registre.</string>
-    <string name="simplex_name_owner_no_address">El nom NOX %1$s està registrat sense adreça de NOX. Afegiu la vostra adreça de NOX al nom des de la pàgina de registre.</string>
-    <string name="set_user_simplex_name_footer">Permeteu que la gent connecti amb vós mitjançant el nom registrat amb la vostra adreça de NOX.</string>
-    <string name="set_channel_simplex_name_footer">Permeteu que la gent s\'uneixi mitjançant el nom registrat amb aquest enllaç de canal.</string>
+    <string name="simplex_name_owner_no_channel_link">The name %1$s is registered without a channel link.</string>
+    <string name="simplex_name_owner_no_address">The name %1$s is registered without a NOX address.</string>
+    <string name="set_user_simplex_name_footer">Allow people to connect with you using your registered public name.</string>
+    <string name="set_channel_simplex_name_footer">Allow people to join this channel using its registered public name.</string>
     <string name="button_delete_member_messages">Suprimir missatges de membre</string>
     <string name="button_delete_member_messages_question">Suprimir missatges de membre?</string>
     <string name="delete_member_messages_confirmation">Suprimir missatges</string>

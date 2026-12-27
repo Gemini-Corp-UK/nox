@@ -2873,10 +2873,10 @@
     <string name="simplex_name_not_verified">NOX имя не проверено</string>
     <string name="your_simplex_name">Ваше NOX имя</string>
     <string name="set_simplex_name">Установить NOX имя</string>
-    <string name="simplex_name_owner_no_channel_link">NOX имя %1$s зарегистрировано без ссылки канала. Добавьте ссылку канала к имени на странице регистрации.</string>
-    <string name="simplex_name_owner_no_address">NOX имя %1$s зарегистрировано без NOX адреса. Добавьте Ваш NOX адрес к имени на странице регистрации.</string>
-    <string name="set_user_simplex_name_footer">Позвольте людям соединяться с Вами через имя, зарегистрированное для Вашего NOX адреса.</string>
-    <string name="set_channel_simplex_name_footer">Позвольте людям вступать через имя, зарегистрированное для ссылки этого канала.</string>
+    <string name="simplex_name_owner_no_channel_link">The name %1$s is registered without a channel link.</string>
+    <string name="simplex_name_owner_no_address">The name %1$s is registered without a NOX address.</string>
+    <string name="set_user_simplex_name_footer">Allow people to connect with you using your registered public name.</string>
+    <string name="set_channel_simplex_name_footer">Allow people to join this channel using its registered public name.</string>
     <string name="to_verify_channel_member_key">Чтобы подтвердить ключи с этим подписчиком, сравните (или сканируйте) код на ваших устройствах.</string>
     <string name="settings_section_title_support_project">Поддержать проект</string>
     <string name="more_privacy">Больше конфиденциальности</string>

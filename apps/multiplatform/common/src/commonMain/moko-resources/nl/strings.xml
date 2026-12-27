@@ -2366,10 +2366,10 @@
     <string name="your_simplex_name">Uw NOX naam</string>
     <string name="set_simplex_name">NOX naam instellen</string>
     <string name="error_saving_simplex_name">Fout bij opslaan van naam</string>
-    <string name="simplex_name_owner_no_channel_link">De NOX naam %1$s is geregistreerd zonder kanaallink. Voeg de kanaallink toe aan de naam via de registratiepagina.</string>
-    <string name="simplex_name_owner_no_address">De NOX naam %1$s is geregistreerd zonder NOX adres. Voeg uw NOX adres toe aan de naam via de registratiepagina.</string>
-    <string name="set_user_simplex_name_footer">Laat mensen verbinding met u maken via een naam die is geregistreerd met uw NOX adres.</string>
-    <string name="set_channel_simplex_name_footer">Laat mensen deelnemen via een naam die is geregistreerd met deze kanaallink.</string>
+    <string name="simplex_name_owner_no_channel_link">The name %1$s is registered without a channel link.</string>
+    <string name="simplex_name_owner_no_address">The name %1$s is registered without a NOX address.</string>
+    <string name="set_user_simplex_name_footer">Allow people to connect with you using your registered public name.</string>
+    <string name="set_channel_simplex_name_footer">Allow people to join this channel using its registered public name.</string>
     <string name="operator_use_for_names">Om namen om te zetten</string>
     <string name="error_prefix">Fout</string>
     <string name="badge_supports_simplex">%s has a verified badge.</string>

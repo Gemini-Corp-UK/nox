@@ -2571,8 +2571,8 @@
     <string name="v6_4_1_keep_chats_clean">Sohbetlerinizi temiz tutun</string>
     <string name="button_leave_channel">Kanaldan ayrılın</string>
     <string name="leave_channel_question">Kanaldan ayrılınsın mı?</string>
-    <string name="set_user_simplex_name_footer">İnsanların NOX adresinize kayıtlı ad üzerinden size bağlanmasına izin verin.</string>
-    <string name="set_channel_simplex_name_footer">İnsanların bu kanal bağlantısıyla kayıtlı ad üzerinden katılmasına izin verin.</string>
+    <string name="set_user_simplex_name_footer">Allow people to connect with you using your registered public name.</string>
+    <string name="set_channel_simplex_name_footer">Allow people to join this channel using its registered public name.</string>
     <string name="let_someone_connect_to_you">Birinin sizinle bağlantı kurmasına izin verin</string>
     <string name="action_button_channel_link">Bağlantı</string>
     <string name="link_previews_alert_desc_socks">Bağlantı önizlemesi SOCKS proxy aracılığıyla talep edilecektir. DNS araması hala DNS çözümleyiciniz aracılığıyla yerel olarak gerçekleşebilir.</string>
@@ -2724,8 +2724,8 @@
     <string name="member_role_will_be_changed_with_notification_channel">Rol %s olarak değiştirilecektir. Kanaldaki herkes bilgilendirilecektir.</string>
     <string name="simplex_name_no_valid_link_desc">NOX adı %1$s kayıtlı, ancak geçerli bir bağlantısı yok.</string>
     <string name="simplex_name_unconfirmed_desc">NOX adı %1$s kayıtlı, ancak profile eklenmemiş. Eğer bu adı siz kaydettiyseniz, lütfen adresinize veya kanal profilinize ekleyin.</string>
-    <string name="simplex_name_owner_no_channel_link">NOX adı %1$s kanal bağlantısı olmadan kaydedildi. Kayıt sayfası üzerinden isme kanal bağlantısı ekleyin.</string>
-    <string name="simplex_name_owner_no_address">NOX adı %1$s NOX adresi olmadan kaydedildi. NOX adresinizi kayıt sayfası üzerinden isme ekleyin.</string>
+    <string name="simplex_name_owner_no_channel_link">The name %1$s is registered without a channel link.</string>
+    <string name="simplex_name_owner_no_address">The name %1$s is registered without a NOX address.</string>
     <string name="badge_unverified_desc">Bu rozet doğrulanamamıştır ve orijinal olmayabilir.</string>
     <string name="group_link_requires_newer_version">Bu grup, uygulamanın daha yeni bir sürümünü gerektirmektedir. Katılmak için lütfen uygulamayı güncelleyin.</string>
     <string name="relay_address_alert_message">Bu bir sohbet aktarım adresidir, bağlanmak için kullanılamaz.</string>

@@ -2456,10 +2456,10 @@
     <string name="your_simplex_name">نام NOX شما</string>
     <string name="set_simplex_name">تنظیم نام NOX</string>
     <string name="error_saving_simplex_name">خطا در ذخیره نام</string>
-    <string name="simplex_name_owner_no_channel_link">نام NOX %1$s بدون لینک کانال ثبت شده است. لینک کانال را از طریق صفحه ثبت به نام اضافه کنید.</string>
-    <string name="simplex_name_owner_no_address">نام NOX %1$s بدون نشانی NOX ثبت شده است. نشانی NOX خود را از طریق صفحه ثبت به نام اضافه کنید.</string>
-    <string name="set_user_simplex_name_footer">اجازه دهید دیگران از طریق نامی که با نشانی NOX شما ثبت شده است به شما متصل شوند.</string>
-    <string name="set_channel_simplex_name_footer">اجازه دهید دیگران از طریق نامی که با این لینک کانال ثبت شده است به کانال بپیوندند.</string>
+    <string name="simplex_name_owner_no_channel_link">The name %1$s is registered without a channel link.</string>
+    <string name="simplex_name_owner_no_address">The name %1$s is registered without a NOX address.</string>
+    <string name="set_user_simplex_name_footer">Allow people to connect with you using your registered public name.</string>
+    <string name="set_channel_simplex_name_footer">Allow people to join this channel using its registered public name.</string>
     <string name="button_delete_member_messages">پاک کردن پیام کاربر</string>
     <string name="operator_use_for_names">برای تفکیک نام‌ها</string>
     <string name="error_prefix">خطا</string>

@@ -2529,8 +2529,8 @@
     <string name="button_leave_channel">Sair do canal</string>
     <string name="leave_channel_question">Sair do canal?</string>
     <string name="v6_4_message_delivery_descr">Menos tráfego nas redes móveis.</string>
-    <string name="set_user_simplex_name_footer">Permita que as pessoas se conectem com você pelo nome registrado no seu endereço NOX.</string>
-    <string name="set_channel_simplex_name_footer">Permita que as pessoas entrem pelo nome registrado neste link do canal.</string>
+    <string name="set_user_simplex_name_footer">Allow people to connect with you using your registered public name.</string>
+    <string name="set_channel_simplex_name_footer">Allow people to join this channel using its registered public name.</string>
     <string name="let_someone_connect_to_you">Permita que alguém se conecte com você</string>
     <string name="action_button_channel_link">Link</string>
     <string name="link_previews_alert_desc_socks">A prévia do link será solicitada por meio de um proxy SOCKS. A consulta DNS ainda poderá ocorrer localmente pelo seu resolvedor DNS.</string>
@@ -2743,7 +2743,7 @@
     <string name="not_connected_to_server_to_receive_messages_no_sub">Você não está conectado ao servidor usado para receber mensagens desta conexão (sem assinatura).</string>
     <string name="link_requires_newer_app_version_please_upgrade">Este link requer uma versão mais recente do aplicativo. Atualize o aplicativo ou peça ao contato um link compatível.</string>
     <string name="group_link_requires_newer_version">Este grupo requer uma versão mais recente do aplicativo. Atualize-o para participar.</string>
-    <string name="simplex_name_owner_no_address">O nome NOX %1$s está registrado sem um endereço NOX. Adicione seu endereço NOX ao nome pela página de registro.</string>
+    <string name="simplex_name_owner_no_address">The name %1$s is registered without a NOX address.</string>
     <string name="simplex_name_no_valid_link_desc">O nome NOX %1$s está registrado, mas não possui um link válido.</string>
     <string name="simplex_name_not_found_desc">Este nome NOX não está registrado. Verifique o nome.</string>
     <string name="to_verify_channel_member_key">Para verificar as chaves com este inscrito, compare ou escaneie o código nos seus dispositivos.</string>
@@ -2762,7 +2762,7 @@
     <string name="verify_simplex_name_action">Verificar nome</string>
     <string name="verify_simplex_names">Verificar nomes NOX</string>
     <string name="your_simplex_name">Seu nome NOX</string>
-    <string name="simplex_name_owner_no_channel_link">O nome NOX %1$s está registrado sem um link de canal. Adicione o link do canal ao nome pela página de registro.</string>
+    <string name="simplex_name_owner_no_channel_link">The name %1$s is registered without a channel link.</string>
     <string name="context_user_picker_your_profile">Seu perfil</string>
     <string name="context_user_picker_cant_change_profile_alert_message">Para usar outro perfil após uma tentativa de conexão, exclua o chat e use o link novamente.</string>
     <string name="share_profile_via_link">Atualizar endereço?</string>

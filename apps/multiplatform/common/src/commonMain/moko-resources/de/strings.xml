@@ -2839,8 +2839,8 @@
     <string name="relays_no_web_support">Die verwendeten Chat‑Relais unterstützen keine Webseiten.</string>
     <string name="webpage_code">Webseiten-Code</string>
     <string name="error_saving_simplex_name">Fehler beim Speichern des Namens</string>
-    <string name="set_user_simplex_name_footer">Lassen Sie sich über den mit Ihrer NOX‑Adresse registrierten Namen verbinden.</string>
-    <string name="set_channel_simplex_name_footer">Ermöglichen Sie Beitritte über den mit diesem Kanal‑Link registrierten Namen.</string>
+    <string name="set_user_simplex_name_footer">Allow people to connect with you using your registered public name.</string>
+    <string name="set_channel_simplex_name_footer">Allow people to join this channel using its registered public name.</string>
     <string name="simplex_name_not_found">Name wurde nicht gefunden</string>
     <string name="simplex_name_no_servers_desc">Keiner Ihrer Server ist zum Auflösen von NOX‑Namen konfiguriert. Konfigurieren Sie Server oder verwenden Sie einen Verbindungslink.</string>
     <string name="no_names_servers_enabled">Keine Server für die Namensauflösung konfiguriert.</string>
@@ -2852,8 +2852,8 @@
     <string name="simplex_name_not_verified">NOX-Name ist nicht verifiziert</string>
     <string name="simplex_name_no_valid_link_desc">Der NOX-Name %1$s wurde registriert, aber er hat keinen gültigen Link.</string>
     <string name="simplex_name_unconfirmed_desc">Der NOX‑Name %1$s wurde registriert, jedoch nicht im Profil hinterlegt. Wenn Sie ihn registriert haben, fügen Sie ihn bitte zu Ihrer Adresse oder zum Kanalprofil hinzu.</string>
-    <string name="simplex_name_owner_no_channel_link">Der NOX‑Name %1$s wurde ohne Kanal‑Link registriert. Fügen Sie den Kanal‑Link über die Registrierungsseite hinzu.</string>
-    <string name="simplex_name_owner_no_address">Der NOX‑Name %1$s wurde ohne NOX-Adresse registriert. Fügen Sie die NOX-Adresse über die Registrierungsseite hinzu.</string>
+    <string name="simplex_name_owner_no_channel_link">The name %1$s is registered without a channel link.</string>
+    <string name="simplex_name_owner_no_address">The name %1$s is registered without a NOX address.</string>
     <string name="simplex_name_not_found_desc">Dieser NOX-Name wurde nicht registriert. Bitte überprüfen Sie den Namen.</string>
     <string name="operator_use_for_names">Für Namensauflösung</string>
     <string name="simplex_name_unconfirmed">Unbestätigter Name</string>

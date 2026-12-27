@@ -2471,10 +2471,10 @@
     <string name="your_simplex_name">Tên NOX của bạn</string>
     <string name="set_simplex_name">Đặt tên NOX</string>
     <string name="error_saving_simplex_name">Lỗi lưu tên</string>
-    <string name="simplex_name_owner_no_channel_link">Tên NOX %1$s được đăng ký mà không có đường dẫn kênh. Hãy thêm đường dẫn kênh vào tên qua trang đăng ký.</string>
-    <string name="simplex_name_owner_no_address">Tên NOX %1$s được đăng ký mà không có địa chỉ NOX. Hãy thêm địa chỉ NOX của bạn vào tên qua trang đăng ký.</string>
-    <string name="set_user_simplex_name_footer">Cho phép mọi người kết nối với bạn qua tên được đăng ký với địa chỉ NOX của bạn.</string>
-    <string name="set_channel_simplex_name_footer">Cho phép mọi người tham gia qua tên được đăng ký với đường dẫn kênh này.</string>
+    <string name="simplex_name_owner_no_channel_link">The name %1$s is registered without a channel link.</string>
+    <string name="simplex_name_owner_no_address">The name %1$s is registered without a NOX address.</string>
+    <string name="set_user_simplex_name_footer">Allow people to connect with you using your registered public name.</string>
+    <string name="set_channel_simplex_name_footer">Allow people to join this channel using its registered public name.</string>
     <string name="member_info_section_title_subscriber">Người theo dõi</string>
     <string name="group_member_role_observer_channel">người theo dõi</string>
     <string name="operator_use_for_names">Để phân giải tên</string>

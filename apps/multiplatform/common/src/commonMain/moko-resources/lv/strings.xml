@@ -1339,10 +1339,10 @@
     <string name="your_simplex_name">Jūsu NOX vārds</string>
     <string name="set_simplex_name">Iestatīt NOX vārdu</string>
     <string name="error_saving_simplex_name">Kļūda, saglabājot vārdu</string>
-    <string name="simplex_name_owner_no_channel_link">NOX vārds %1$s ir reģistrēts bez kanāla saites. Pievienojiet vārdam kanāla saiti reģistrācijas lapā.</string>
-    <string name="simplex_name_owner_no_address">NOX vārds %1$s ir reģistrēts bez NOX adreses. Pievienojiet vārdam savu NOX adresi reģistrācijas lapā.</string>
-    <string name="set_user_simplex_name_footer">Ļaujiet cilvēkiem izveidot savienojumu ar jums, izmantojot vārdu, kas reģistrēts ar jūsu NOX adresi.</string>
-    <string name="set_channel_simplex_name_footer">Ļaujiet cilvēkiem pievienoties, izmantojot vārdu, kas reģistrēts ar šī kanāla saiti.</string>
+    <string name="simplex_name_owner_no_channel_link">The name %1$s is registered without a channel link.</string>
+    <string name="simplex_name_owner_no_address">The name %1$s is registered without a NOX address.</string>
+    <string name="set_user_simplex_name_footer">Allow people to connect with you using your registered public name.</string>
+    <string name="set_channel_simplex_name_footer">Allow people to join this channel using its registered public name.</string>
     <string name="or_show_this_qr_code">Vai arī parādiet šo QR kodu</string>
     <string name="full_link_button_text">Pilna saite</string>
     <string name="short_link_button_text">Īsa saite</string>

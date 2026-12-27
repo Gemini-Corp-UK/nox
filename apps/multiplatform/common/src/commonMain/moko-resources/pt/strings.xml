@@ -1675,10 +1675,10 @@
     <string name="simplex_name_not_verified">Nome NOX não verificado</string>
     <string name="set_simplex_name">Definir nome NOX</string>
     <string name="error_saving_simplex_name">Erro ao guardar o nome</string>
-    <string name="simplex_name_owner_no_channel_link">O nome NOX %1$s está registado sem link de canal. Adicione o link do canal ao nome através da página de registo.</string>
-    <string name="simplex_name_owner_no_address">O nome NOX %1$s está registado sem endereço NOX. Adicione o seu endereço NOX ao nome através da página de registo.</string>
-    <string name="set_user_simplex_name_footer">Permita que as pessoas se liguem a si através de um nome registado com o seu endereço NOX.</string>
-    <string name="set_channel_simplex_name_footer">Permita que as pessoas adiram através de um nome registado com este link de canal.</string>
+    <string name="simplex_name_owner_no_channel_link">The name %1$s is registered without a channel link.</string>
+    <string name="simplex_name_owner_no_address">The name %1$s is registered without a NOX address.</string>
+    <string name="set_user_simplex_name_footer">Allow people to connect with you using your registered public name.</string>
+    <string name="set_channel_simplex_name_footer">Allow people to join this channel using its registered public name.</string>
     <string name="or_show_this_qr_code">Ou mostrar este código</string>
     <string name="full_link_button_text">Link completo</string>
     <string name="short_link_button_text">Link curto</string>

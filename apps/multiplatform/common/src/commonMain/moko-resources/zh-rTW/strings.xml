@@ -2282,10 +2282,10 @@
     <string name="your_simplex_name">你的 NOX 名稱</string>
     <string name="set_simplex_name">設定 NOX 名稱</string>
     <string name="error_saving_simplex_name">儲存名稱時發生錯誤</string>
-    <string name="simplex_name_owner_no_channel_link">NOX 名稱 %1$s 已註冊，但沒有頻道連結。請透過註冊頁面將頻道連結加入此名稱。</string>
-    <string name="simplex_name_owner_no_address">NOX 名稱 %1$s 已註冊，但沒有 NOX 地址。請透過註冊頁面將你的 NOX 地址加入此名稱。</string>
-    <string name="set_user_simplex_name_footer">讓其他人透過以你的 NOX 地址註冊的名稱與你連接。</string>
-    <string name="set_channel_simplex_name_footer">讓其他人透過以此頻道連結註冊的名稱加入。</string>
+    <string name="simplex_name_owner_no_channel_link">The name %1$s is registered without a channel link.</string>
+    <string name="simplex_name_owner_no_address">The name %1$s is registered without a NOX address.</string>
+    <string name="set_user_simplex_name_footer">Allow people to connect with you using your registered public name.</string>
+    <string name="set_channel_simplex_name_footer">Allow people to join this channel using its registered public name.</string>
     <string name="switching_profile_error_title">切換個人檔案時發生錯誤</string>
     <string name="switching_profile_error_message">你的連線已移至 %s，但切換個人檔案時發生錯誤。</string>
     <string name="you_can_view_invitation_link_again">你可以在連線詳細資料中再次查看邀請連結。</string>

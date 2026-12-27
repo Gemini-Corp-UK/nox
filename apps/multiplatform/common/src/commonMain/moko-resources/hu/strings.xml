@@ -2772,10 +2772,10 @@
     <string name="your_simplex_name">Saját NOX-név</string>
     <string name="set_simplex_name">NOX-név beállítása</string>
     <string name="error_saving_simplex_name">Hiba történt a név mentésekor</string>
-    <string name="simplex_name_owner_no_channel_link">A(z) %1$s NOX-név csatornahivatkozás nélkül lett regisztrálva. A regisztrációs oldalon adjon hozzá a névhez egy csatornahivatkozást.</string>
-    <string name="simplex_name_owner_no_address">A(z) %1$s NOX-név NOX-cím nélkül lett regisztrálva. A regisztrációs oldalon adja hozzá a névhez a saját NOX-címét.</string>
-    <string name="set_user_simplex_name_footer">Tegye lehetővé mások számára a kapcsolódást a saját NOX-címével regisztrált néven keresztül.</string>
-    <string name="set_channel_simplex_name_footer">Tegye lehetővé mások számára a csatlakozást az ezzel a csatornahivatkozással regisztrált néven keresztül.</string>
+    <string name="simplex_name_owner_no_channel_link">The name %1$s is registered without a channel link.</string>
+    <string name="simplex_name_owner_no_address">The name %1$s is registered without a NOX address.</string>
+    <string name="set_user_simplex_name_footer">Allow people to connect with you using your registered public name.</string>
+    <string name="set_channel_simplex_name_footer">Allow people to join this channel using its registered public name.</string>
     <string name="operator_use_for_names">Nevek feloldásához</string>
     <string name="connect_plan_connect_to_name">Kapcsolódás hozzá: %s</string>
     <string name="connect_plan_join_name">Csatlakozás a(z) %s nevű csatornához</string>

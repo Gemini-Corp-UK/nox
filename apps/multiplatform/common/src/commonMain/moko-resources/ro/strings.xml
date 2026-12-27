@@ -2485,10 +2485,10 @@
     <string name="your_simplex_name">Numele tău NOX</string>
     <string name="set_simplex_name">Setează numele NOX</string>
     <string name="error_saving_simplex_name">Eroare la salvarea numelui</string>
-    <string name="simplex_name_owner_no_channel_link">Numele NOX %1$s este înregistrat fără link de canal. Adaugă linkul canalului la nume prin pagina de înregistrare.</string>
-    <string name="simplex_name_owner_no_address">Numele NOX %1$s este înregistrat fără adresă NOX. Adaugă adresa ta NOX la nume prin pagina de înregistrare.</string>
-    <string name="set_user_simplex_name_footer">Permite oamenilor să se conecteze cu tine prin numele înregistrat cu adresa ta NOX.</string>
-    <string name="set_channel_simplex_name_footer">Permite oamenilor să se alăture prin numele înregistrat cu acest link de canal.</string>
+    <string name="simplex_name_owner_no_channel_link">The name %1$s is registered without a channel link.</string>
+    <string name="simplex_name_owner_no_address">The name %1$s is registered without a NOX address.</string>
+    <string name="set_user_simplex_name_footer">Allow people to connect with you using your registered public name.</string>
+    <string name="set_channel_simplex_name_footer">Allow people to join this channel using its registered public name.</string>
     <string name="operator_use_for_names">Pentru rezolvarea numelor</string>
     <string name="error_prefix">Eroare</string>
     <string name="channel_will_start_with_relays">Canalul va porni cu %1$d din %2$d relee. Continui?</string>

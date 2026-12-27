@@ -243,8 +243,8 @@
   <string name="simplex_name_no_longer_registered">Name no longer registered</string>
   <string name="simplex_name_available_desc">%1$s is available for registration for %2$s.</string>
   <string name="simplex_name_price_for_years">%1$s for %2$d years</string>
-  <string name="simplex_name_available_registration_desc">%1$s is available for registration.</string>
-  <string name="simplex_name_own_available_registration_desc">Your name %1$s is no longer registered. It is available for registration.</string>
+  <string name="simplex_name_available_registration_desc">%1$s is not registered.</string>
+  <string name="simplex_name_own_available_registration_desc">Your name %1$s is no longer registered.</string>
   <string name="simplex_name_reserved_community_desc">%1$s is reserved for community. Please contact the developers if you are interested in using it.</string>
   <string name="simplex_name_register">Register</string>
   <string name="simplex_name_re_register">Re-register</string>
@@ -1040,10 +1040,12 @@
   <string name="your_simplex_name">Your NOX name</string>
   <string name="set_simplex_name">Set NOX name</string>
   <string name="error_saving_simplex_name">Error saving name</string>
-  <string name="simplex_name_owner_no_channel_link">The NOX name %1$s is registered without channel link. Add channel link to the name via the registration page.</string>
-  <string name="simplex_name_owner_no_address">The NOX name %1$s is registered without NOX address. Add your NOX address to the name via the registration page.</string>
-  <string name="set_user_simplex_name_footer">Let people connect to you via name registered with your NOX address.</string>
-  <string name="set_channel_simplex_name_footer">Let people join via name registered with this channel link.</string>
+  <string name="simplex_name_owner_no_channel_link">The name %1$s is registered without a channel link.</string>
+  <string name="simplex_name_owner_no_address">The name %1$s is registered without a NOX address.</string>
+  <string name="set_user_simplex_name_footer">Allow people to connect with you using your registered public name.</string>
+  <string name="set_channel_simplex_name_footer">Allow people to join this channel using its registered public name.</string>
+  <string name="enter_registered_name">Enter your registered name</string>
+  <string name="enter_registered_channel_name">Enter the registered channel name</string>
   <string name="or_show_this_qr_code">Or show this code</string>
   <string name="full_link_button_text">Full link</string>
   <string name="short_link_button_text">Short link</string>

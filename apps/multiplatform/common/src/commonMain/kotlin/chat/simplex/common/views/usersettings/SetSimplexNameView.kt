@@ -14,7 +14,6 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.focus.FocusRequester
 import androidx.compose.ui.platform.LocalClipboardManager
-import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.text.*
 import androidx.compose.ui.unit.*
 import chat.simplex.common.platform.*
@@ -48,7 +47,6 @@ fun SetSimplexDomainView(
   val name = rememberSaveable { mutableStateOf(simplexName) }
   val saving = remember { mutableStateOf(false) }
   val editing = rememberSaveable { mutableStateOf(simplexName.isBlank()) }
-  val uriHandler = LocalUriHandler.current
   val clipboard = LocalClipboardManager.current
 
   fun addSimplexTLD(s: String): String {
@@ -164,7 +162,7 @@ fun SetSimplexDomainView(
           SectionItemView({ if (broadcastWarning != null && !unchanged) AlertManager.shared.showAlertDialog(title = broadcastWarning, confirmText = generalGetString(MR.strings.save_verb), onConfirm = { doSave(close) }) else doSave(close) }, disabled = unchanged || saving.value || !isValid) {
             Text(
               stringResource(MR.strings.save_verb),
-              color = if (unchanged || saving.value || !isValid) MaterialTheme.colors.secondary else MaterialTheme.colors.primary
+              color = if (unchanged || saving.value || !isValid) MaterialTheme.colors.onBackground.copy(alpha = 0.45f) else MaterialTheme.colors.primary
             )
           }
         } else {
@@ -173,7 +171,6 @@ fun SetSimplexDomainView(
           }
         }
       }
-      SectionTextFooter(stringResource(MR.strings.names_registration_unavailable))
       SectionBottomSpacer()
     }
   }
@@ -186,7 +183,7 @@ fun PreviewSetSimplexDomainView() {
     SetSimplexDomainView(
       title = generalGetString(MR.strings.set_simplex_name),
       footer = generalGetString(MR.strings.set_user_simplex_name_footer),
-      placeholder = "@yourname.simplex",
+      placeholder = generalGetString(MR.strings.enter_registered_name),
       simplexName = "@alice.simplex",
       save = { true },
       close = {}
@@ -201,7 +198,7 @@ fun PreviewSetSimplexDomainViewNoName() {
     SetSimplexDomainView(
       title = generalGetString(MR.strings.set_simplex_name),
       footer = generalGetString(MR.strings.set_user_simplex_name_footer),
-      placeholder = "@yourname.simplex",
+      placeholder = generalGetString(MR.strings.enter_registered_name),
       simplexName = "",
       save = { true },
       close = {}

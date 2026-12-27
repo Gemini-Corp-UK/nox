@@ -2500,10 +2500,10 @@
     <string name="your_simplex_name">Votre nom NOX</string>
     <string name="set_simplex_name">Définir un nom NOX</string>
     <string name="error_saving_simplex_name">Erreur lors de l\'enregistrement du nom</string>
-    <string name="simplex_name_owner_no_channel_link">Le nom NOX %1$s est enregistré sans lien de canal. Ajoutez un lien de canal au nom via la page d\'enregistrement.</string>
-    <string name="simplex_name_owner_no_address">Le nom NOX %1$s est enregistré sans adresse NOX. Ajoutez votre adresse NOX au nom via la page d\'enregistrement.</string>
-    <string name="set_user_simplex_name_footer">Permettez aux personnes de se connecter à vous via un nom enregistré avec votre adresse NOX.</string>
-    <string name="set_channel_simplex_name_footer">Permettez aux personnes de rejoindre via un nom enregistré avec ce lien de canal.</string>
+    <string name="simplex_name_owner_no_channel_link">The name %1$s is registered without a channel link.</string>
+    <string name="simplex_name_owner_no_address">The name %1$s is registered without a NOX address.</string>
+    <string name="set_user_simplex_name_footer">Allow people to connect with you using your registered public name.</string>
+    <string name="set_channel_simplex_name_footer">Allow people to join this channel using its registered public name.</string>
     <string name="full_link_button_text">Lien complet</string>
     <string name="loading_profile">Chargement du profil…</string>
     <string name="context_user_picker_your_profile">Votre profil</string>

@@ -2613,10 +2613,10 @@
     <string name="your_simplex_name">Ваше ім\'я NOX</string>
     <string name="set_simplex_name">Встановити ім\'я NOX</string>
     <string name="error_saving_simplex_name">Помилка збереження імені</string>
-    <string name="simplex_name_owner_no_channel_link">Ім\'я NOX %1$s зареєстроване без посилання на канал. Додайте посилання на канал до імені на сторінці реєстрації.</string>
-    <string name="simplex_name_owner_no_address">Ім\'я NOX %1$s зареєстроване без адреси NOX. Додайте свою адресу NOX до імені на сторінці реєстрації.</string>
-    <string name="set_user_simplex_name_footer">Дозвольте людям підключатися до вас через ім\'я, зареєстроване з вашою адресою NOX.</string>
-    <string name="set_channel_simplex_name_footer">Дозвольте людям приєднуватися через ім\'я, зареєстроване з цим посиланням на канал.</string>
+    <string name="simplex_name_owner_no_channel_link">The name %1$s is registered without a channel link.</string>
+    <string name="simplex_name_owner_no_address">The name %1$s is registered without a NOX address.</string>
+    <string name="set_user_simplex_name_footer">Allow people to connect with you using your registered public name.</string>
+    <string name="set_channel_simplex_name_footer">Allow people to join this channel using its registered public name.</string>
     <string name="action_button_channel_link">Посилання</string>
     <string name="operator_use_for_names">Для розпізнавання імен</string>
     <string name="badge_supports_simplex">%s has a verified badge.</string>
