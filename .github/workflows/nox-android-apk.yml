@@ -125,6 +125,7 @@ jobs:
               -Dorg.gradle.jvmargs="-Xmx4096m -Dfile.encoding=UTF-8" \
               -Psimplex.assets.dir=../../assets \
               -Pandroid.injected.build.abi=arm64-v8a \
+              -Pandroid.injected.testOnly=false \
               "$task" 2>&1 | tee "$gradle_log"
             gradle_status=${PIPESTATUS[0]}
             set -e
@@ -155,6 +156,14 @@ jobs:
           echo "apk_path=$RUNNER_TEMP/apk/$out_name" >> "$GITHUB_OUTPUT"
           ls -la "$RUNNER_TEMP/apk"
           unzip -l "$RUNNER_TEMP/apk/$out_name" | grep -E ' lib/'
+          aapt="$(find "$ANDROID_HOME/build-tools" -name aapt | sort -V | tail -n 1)"
+          badging="$("$aapt" dump badging "$RUNNER_TEMP/apk/$out_name")"
+          echo "$badging" | grep -E "package:|sdkVersion:|targetSdkVersion:|native-code:|testOnly="
+          if echo "$badging" | grep -q "testOnly='-1'"; then
+            echo "APK is marked testOnly and cannot be sideloaded"
+            exit 1
+          fi
+          "$(find "$ANDROID_HOME/build-tools" -name apksigner | sort -V | tail -n 1)" verify --verbose --print-certs "$RUNNER_TEMP/apk/$out_name"
 
       - name: Save Gradle cache
         if: steps.android-build.outcome == 'success' && steps.gradle-cache.outputs.cache-hit != 'true'
