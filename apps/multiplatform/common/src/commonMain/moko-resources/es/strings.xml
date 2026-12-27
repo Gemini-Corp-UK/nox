@@ -887,7 +887,7 @@
     <string name="your_simplex_contact_address">Mi dirección NOX</string>
     <string name="smp_servers_your_server_address">Dirección de tu servidor</string>
     <string name="your_current_profile">Tu perfil actual</string>
-    <string name="your_profile_is_stored_on_device_and_shared_only_with_contacts_simplex_cannot_see_it">Tu perfil se almacena en tu dispositivo y se comparte sólo con tus contactos. Los servidores SimpleX no pueden ver tu perfil.</string>
+    <string name="your_profile_is_stored_on_device_and_shared_only_with_contacts_simplex_cannot_see_it">Your profile is stored on your device and shared only with your contacts. Servers cannot see your profile.</string>
     <string name="language_system">Sistema</string>
     <string name="button_add_welcome_message">Añadir mensaje de bienvenida</string>
     <string name="v4_6_audio_video_calls">Llamadas y videollamadas</string>
@@ -2088,7 +2088,7 @@
     <string name="operator_in_order_to_use_accept_conditions"><![CDATA[Para usar los servidores de <b>%s</b>, debes aceptar las condiciones de uso.]]></string>
     <string name="xftp_servers_per_user">Servidores para enviar archivos en tu perfil</string>
     <string name="v6_2_network_decentralization_descr">¡Segundo operador predefinido!</string>
-    <string name="onboarding_network_operators_configure_via_settings">Puedes configurar los servidores a través de su configuración.</string>
+    <string name="onboarding_network_operators_configure_via_settings">You can configure servers via Settings.</string>
     <string name="to_protect_against_your_link_replaced_compare_codes">Para protegerte contra una sustitución del enlace, puedes comparar los códigos de seguridad con tu contacto.</string>
     <string name="operator_same_conditions_will_apply_to_operators"><![CDATA[Las mismas condiciones se aplican a el/los operador(es) <b>%s</b>.]]></string>
     <string name="operator_conditions_will_be_applied"><![CDATA[Estas condiciones también se aplican para: <b>%s</b>.]]></string>
@@ -2261,7 +2261,7 @@
     <string name="restore_passphrase_can_not_be_read_desc">La frase de contraseña no se ha podido leer en Keystore. Puede deberse a alguna actualización del sistema incompatible con la aplicación. Si no es así, por favor, ponte en contacto con los desarrolladores.</string>
     <string name="restore_passphrase_can_not_be_read_enter_manually_desc">La frase de contraseña no se ha podido leer en Keystore. Por favor, introdúcela manualmente. Puede deberse a alguna actualización del sistema incompatible con la aplicación. Si no es así, por favor, ponte en contacto con los desarrolladores.</string>
     <string name="onboarding_conditions_accept">Aceptar</string>
-    <string name="onboarding_conditions_privacy_policy_and_conditions_of_use">Política de privacidad y condiciones de uso.</string>
+    <string name="onboarding_conditions_privacy_policy_and_conditions_of_use">Conditions of use.</string>
     <string name="onboarding_conditions_private_chats_not_accessible">Los operadores se comprometen a:\n- Ser independientes\n- Minimizar el tratamiento de metadatos\n- Ejecutar código open-source verificado</string>
     <string name="onboarding_conditions_by_using_you_agree">Te comprometes a:\n- Sólo contenido legal en grupos públicos \n- Respetar a los demás usuarios — no hacer spam</string>
     <string name="simplex_link_channel">Enlace de canal NOX</string>
@@ -2640,7 +2640,7 @@
     <string name="members_can_chat_with_admins">Los miembros pueden chatear con los administradores</string>
     <string name="migrate">Migrar</string>
     <string name="network_error">Error de red</string>
-    <string name="onboarding_network_routers_cannot_know">Los routers de la red no pueden saber\nquién se comunica con quién</string>
+    <string name="onboarding_network_routers_cannot_know">Your network is designed to minimise what servers can learn about your connections.</string>
     <string name="new_1_time_link">Nuevo enlace de 1 solo uso</string>
     <string name="onboarding_no_account">Sin cuenta. Sin teléfono. Sin email. Sin ID.\nEl cifrado más seguro.</string>
     <string name="relay_bar_no_active_relays">Sin servidores activos</string>
@@ -2662,8 +2662,8 @@
     <string name="v6_5_security">Seguridad: los propietarios tienen la llave del canal.</string>
     <string name="link_previews_alert_desc">Enviar una previsualización del enlace puede revelar tu dirección IP al sitio web. Puedes cambiarlo más tarde en los ajustes de privacidad.</string>
     <string name="onboarding_send_1_time_link">Envía el enlace con cualquier mensajero, es seguro. El contacto debe pegarlo en NOX.</string>
-    <string name="onboarding_configure_notifications">Configurar notificaciones</string>
-    <string name="onboarding_configure_routers">Configurar routers</string>
+    <string name="onboarding_configure_notifications">Configure notifications</string>
+    <string name="onboarding_configure_routers">Configure servers</string>
     <string name="share_channel">Compartir canal…</string>
     <string name="share_via_chat">Compartir en chat</string>
     <string name="owner_verification_failed">⚠️ Verificación de firma fallida: %s.</string>

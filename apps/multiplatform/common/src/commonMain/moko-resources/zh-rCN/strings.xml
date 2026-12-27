@@ -581,7 +581,7 @@
     <string name="icon_descr_profile_image_placeholder">资料图片占位符</string>
     <string name="smp_servers_per_user">你当前聊天资料的新连接服务器</string>
     <string name="your_current_profile">你当前的资料</string>
-    <string name="your_profile_is_stored_on_device_and_shared_only_with_contacts_simplex_cannot_see_it">你的资料存储在你的设备上并且仅与你的联系人共享。SimpleX 服务器无法看见你的资料。</string>
+    <string name="your_profile_is_stored_on_device_and_shared_only_with_contacts_simplex_cannot_see_it">Your profile is stored on your device and shared only with your contacts. Servers cannot see your profile.</string>
     <string name="your_profile_is_stored_on_your_device">你的资料、联系人和发送的消息存储在你的设备上。</string>
     <string name="profile_is_only_shared_with_your_contacts">该资料仅与你的联系人共享。</string>
     <string name="chat_preferences_on">开启</string>
@@ -2038,7 +2038,7 @@
     <string name="onboarding_choose_server_operators">服务器运营方</string>
     <string name="onboarding_network_operators">网络运营方</string>
     <string name="onboarding_network_operators_continue">继续</string>
-    <string name="onboarding_network_operators_configure_via_settings">你可以通过设置配置服务器。</string>
+    <string name="onboarding_network_operators_configure_via_settings">You can configure servers via Settings.</string>
     <string name="operators_conditions_will_be_accepted_for"><![CDATA[将接受运营方的条款: <b>%s</b>.]]></string>
     <string name="operator_conditions_accepted_for_enabled_operators_on">将于下列日期自动接受已启用的运营方的条款：%s。</string>
     <string name="network_preset_servers_title">预设服务器</string>
@@ -2267,7 +2267,7 @@
     <string name="unblock_members_for_all_question">为所有其他成员解封这些成员吗？</string>
     <string name="feature_roles_moderators">协管</string>
     <string name="members_will_be_removed_from_chat_cannot_be_undone">将从聊天中移除这些成员 — 此操作无法撤销！</string>
-    <string name="onboarding_conditions_privacy_policy_and_conditions_of_use">隐私政策和使用条款。</string>
+    <string name="onboarding_conditions_privacy_policy_and_conditions_of_use">Conditions of use.</string>
     <string name="onboarding_conditions_accept">接受</string>
     <string name="onboarding_conditions_by_using_you_agree">您承诺：\n- 在公开群中只发送合法内容\n- 尊重其他用户—无垃圾信息</string>
     <string name="onboarding_conditions_private_chats_not_accessible">运营者承诺：\n- 独立\n- 最小化元数据使用\n- 运行经验证的开源代码</string>
@@ -2658,7 +2658,7 @@
     <string name="e2ee_info_no_e2ee"><![CDATA[此频道中的消息 <b>非端到端加密</b>。聊天中继可以看到这些消息。]]></string>
     <string name="migrate">迁移</string>
     <string name="onboarding_network_commitments">网络承诺</string>
-    <string name="onboarding_network_routers_cannot_know">网络路由器无法\n知道谁和谁交谈</string>
+    <string name="onboarding_network_routers_cannot_know">Your network is designed to minimise what servers can learn about your connections.</string>
     <string name="onboarding_no_account">无账户。无手机号。无电子邮箱。无 ID。\n最安全的加密。</string>
     <string name="onboarding_on_your_phone">在您的手机上，不在服务器上。</string>
     <string name="open_external_link_title">打开外部链接？</string>
@@ -2666,8 +2666,8 @@
     <string name="prohibit_chat_with_admins">禁止和管理员聊天。</string>
     <string name="prohibit_direct_messages_channel">禁止发送私信给订阅者。</string>
     <string name="enable_sending_recent_history_channel">发送最多 100 条最近消息给新订阅者。</string>
-    <string name="onboarding_configure_notifications">通知设置</string>
-    <string name="onboarding_configure_routers">路由器设置</string>
+    <string name="onboarding_configure_notifications">Configure notifications</string>
+    <string name="onboarding_configure_routers">Configure servers</string>
     <string name="group_reports_subscriber_reports">订阅者举报</string>
     <string name="group_members_can_add_message_reactions_channel">订阅者可以添加消息回应。</string>
     <string name="members_can_chat_with_admins_channel">订阅者可以和管理员聊天。</string>

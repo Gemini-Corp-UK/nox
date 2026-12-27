@@ -635,7 +635,7 @@
     <string name="hidden_profile_password">کلمه عبور پروفایل پنهان</string>
     <string name="add_address_to_your_profile">به پروفایل خود نشانی اضافه کنید، تا مخاطبانتان بتوانند آن را با اشخاص دیگر به اشتراک بگذارند. به‌روزرسانی پروفایل به مخاطبانتان ارسال خواهد شد.</string>
     <string name="share_address_with_contacts_question">نشانی با مخاطبان به اشتراک گذاشته شود؟</string>
-    <string name="your_profile_is_stored_on_device_and_shared_only_with_contacts_simplex_cannot_see_it">پروفایل شما روی دستگاهتان ذخیره شده و فقط با مخاطبانتان به اشتراک گذاشته می‌شود. سرورهای SimpleX قادر به دیدن پروفایل شما نیستند.</string>
+    <string name="your_profile_is_stored_on_device_and_shared_only_with_contacts_simplex_cannot_see_it">Your profile is stored on your device and shared only with your contacts. Servers cannot see your profile.</string>
     <string name="error_saving_user_password">خطا در ذخیره کردن کلمه عبور کاربر</string>
     <string name="settings_audio_video_calls">تماس‌های صوتی و تصویری</string>
     <string name="your_calls">تماس‌های شما</string>
@@ -1929,7 +1929,7 @@
     <string name="network_smp_web_port_preset">سرورهای از پیش تنظیم شده</string>
     <string name="servers_info_previously_connected_servers_section_header">سرورهای متصل قبلی</string>
     <string name="v6_2_business_chats_descr">حریم خصوصی برای مشتریان شما.</string>
-    <string name="onboarding_conditions_privacy_policy_and_conditions_of_use">سیاست حریم خصوصی و شرایط استفاده.</string>
+    <string name="onboarding_conditions_privacy_policy_and_conditions_of_use">Conditions of use.</string>
     <string name="onboarding_conditions_private_chats_not_accessible">چت‌های خصوصی، گروه‌ها و مخاطبین شما برای اپراتورهای سرور قابل دسترسی نیستند.</string>
     <string name="v6_3_private_media_file_names">نام‌های فایل‌های رسانه‌ای خصوصی.</string>
     <string name="private_routing_timeout">وقفه در مسیردهی خصوصی</string>
@@ -2362,7 +2362,7 @@
     <string name="snd_group_event_member_accepted">شما این عضو را پذیرفتید</string>
     <string name="servers_info_proxied_servers_section_footer">شما به این سرورها متصل نیستید. از مسیریابی خصوصی برای ارسال پیام‌ها به آن‌ها استفاده می‌شود.</string>
     <string name="one_hand_ui_change_instruction">شما می‌توانید آن را در تنظیمات ظاهر تغییر دهید.</string>
-    <string name="onboarding_network_operators_configure_via_settings">شما می‌توانید سرورها را از طریق تنظیمات پیکربندی کنید.</string>
+    <string name="onboarding_network_operators_configure_via_settings">You can configure servers via Settings.</string>
     <string name="maximum_message_size_reached_forwarding">شما می‌توانید پیام را کپی کرده و اندازه آن را کاهش دهید تا ارسال شود.</string>
     <string name="max_group_mentions_per_message_reached">شما می‌توانید در هر پیام تا %1$s عضو را منشن کنید!</string>
     <string name="you_can_still_send_messages_to_contact">شما می‌توانید به %1$s از مخاطبان بایگانی‌شده پیام ارسال کنید.</string>

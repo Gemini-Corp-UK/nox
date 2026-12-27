@@ -603,7 +603,7 @@
     <string name="delete_address__question">Smazat adresu?</string>
     <string name="all_your_contacts_will_remain_connected">Všechny vaše kontakty zůstanou připojeny.</string>
     <string name="display_name__field">Profilové jméno:</string>
-    <string name="your_profile_is_stored_on_device_and_shared_only_with_contacts_simplex_cannot_see_it">Váš profil je uložen v zařízení a je sdílen pouze s vašimi kontakty. SimpleX servery váš profil vidět nemohou.</string>
+    <string name="your_profile_is_stored_on_device_and_shared_only_with_contacts_simplex_cannot_see_it">Your profile is stored on your device and shared only with your contacts. Servers cannot see your profile.</string>
     <string name="save_preferences_question">Uložit předvolby?</string>
     <string name="save_and_notify_contact">Uložit a upozornit kontakt</string>
     <string name="save_and_notify_contacts">Uložit a upozornit kontakty</string>
@@ -2220,7 +2220,7 @@
     <string name="contact_list_header_title">Vaše kontakty</string>
     <string name="servers_info_private_data_disclaimer">Od %s.\nJsou všechna data uchovávána ve vašem zařízení.</string>
     <string name="onboarding_choose_server_operators">Serverový operátoři</string>
-    <string name="onboarding_network_operators_configure_via_settings">Můžete nakonfigurovat servery v nastavení.</string>
+    <string name="onboarding_network_operators_configure_via_settings">You can configure servers via Settings.</string>
     <string name="icon_descr_sound_muted">Zvuk ztlumen</string>
     <string name="v6_0_reachable_chat_toolbar_descr">Používat aplikaci jednou rukou.</string>
     <string name="v6_1_better_security_descr">SinpleX protokoly přezkoumány Trail Bits.</string>
@@ -2267,7 +2267,7 @@
     <string name="members_will_be_removed_from_chat_cannot_be_undone">Členové budou odstraněny z chatu - toto nelze zvrátit!</string>
     <string name="onboarding_conditions_by_using_you_agree">Použitím NOXu souhlasíte že:\n- ve veřejných skupinách budete zasílat pouze legální obsah.\n- budete respektovat ostatní uživatele – žádný spam.</string>
     <string name="onboarding_conditions_accept">Přijmout</string>
-    <string name="onboarding_conditions_privacy_policy_and_conditions_of_use">Zásady ochrany soukromí a podmínky používání.</string>
+    <string name="onboarding_conditions_privacy_policy_and_conditions_of_use">Conditions of use.</string>
     <string name="onboarding_conditions_private_chats_not_accessible">Soukromé konverzace, skupiny a kontakty nejsou přístupné provozovatelům serverů.</string>
     <string name="unsupported_connection_link">Nepodporovaný odkaz k připojení</string>
     <string name="link_requires_newer_app_version_please_upgrade">Tento odkaz vyžaduje novější verzi aplikace. Prosím aktualizujte aplikaci nebo požádejte kontakt o odeslání kompatibilního odkazu.</string>
@@ -2634,8 +2634,8 @@
     <string name="save_channel_profile">Uložit profil kanálu</string>
     <string name="select_relays">Vybrat relé</string>
     <string name="server_warning">Varování serveru</string>
-    <string name="onboarding_configure_notifications">Nastavit oznamování</string>
-    <string name="onboarding_configure_routers">Nastavit routery</string>
+    <string name="onboarding_configure_notifications">Configure notifications</string>
+    <string name="onboarding_configure_routers">Configure servers</string>
     <string name="share_channel">Sdílet kanál…</string>
     <string name="share_relay_address">Sdílet adresu relé</string>
     <string name="share_via_chat">Sdílet pomocí chatu</string>

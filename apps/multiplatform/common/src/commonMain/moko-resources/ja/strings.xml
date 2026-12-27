@@ -767,7 +767,7 @@
     <string name="this_string_is_not_a_connection_link">このストリングは接続リンクではありません！</string>
     <string name="chat_with_the_founder">質問やアイデアを送る</string>
     <string name="star_on_github">GithubでStar</string>
-    <string name="your_profile_is_stored_on_device_and_shared_only_with_contacts_simplex_cannot_see_it">あなたのプロフィールはご自分の端末に保存され、あなたの連絡先のみに共有されます。 SimpleXのサーバには開示されません。</string>
+    <string name="your_profile_is_stored_on_device_and_shared_only_with_contacts_simplex_cannot_see_it">Your profile is stored on your device and shared only with your contacts. Servers cannot see your profile.</string>
     <string name="your_calls">あなたの通話</string>
     <string name="integrity_msg_skipped">%1$dスキップしたメッセージ</string>
     <string name="send_link_previews">リンクのプレビューを送信</string>
@@ -1879,7 +1879,7 @@
     <string name="smp_server">SMPサーバ</string>
     <string name="info_view_message_button">メッセージ</string>
     <string name="info_view_video_button">ビデオ</string>
-    <string name="onboarding_network_operators_configure_via_settings">設定画面からサーバを構成できます。</string>
+    <string name="onboarding_network_operators_configure_via_settings">You can configure servers via Settings.</string>
     <string name="operator_open_changes">改定履歴を開く</string>
     <string name="delete_chat_list_warning">全てのチャットが %s から削除され、リスト自体も削除されます</string>
     <string name="appearance_app_toolbars">アプリのツールバー</string>
@@ -1927,7 +1927,7 @@
     <string name="select_verb">選択</string>
     <string name="v6_3_better_privacy_and_security">プライバシーとセキュリティの向上</string>
     <string name="accept_pending_member_button">承諾</string>
-    <string name="onboarding_conditions_privacy_policy_and_conditions_of_use">プライバシーポリシーと利用条件</string>
+    <string name="onboarding_conditions_privacy_policy_and_conditions_of_use">Conditions of use.</string>
     <string name="onboarding_conditions_accept">承諾</string>
     <string name="onboarding_conditions_private_chats_not_accessible">サーバオペレータは、プライベートチャット・グループ・連絡先にはアクセスできません。</string>
     <string name="onboarding_conditions_by_using_you_agree">NOX を利用することで、以下の事項に同意したものと見なされます：\n- パブリックグループでは合法なコンテンツのみを送信すること。\n- 他のユーザを尊重すること、またスパムメッセージを送信しないこと。</string>
@@ -2288,9 +2288,9 @@
     <string name="onboarding_network_operators_app_will_use_for_routing">例えば、あなたの連絡先がSimpleX Chatのサーバ経由でメッセージを受信する場合、あなたのアプリはFluxのサーバ経由でそれらを配信します。</string>
     <string name="how_it_helps_privacy">プライバシーにどう役立つか</string>
     <string name="onboarding_your_network">あなたのネットワーク</string>
-    <string name="onboarding_network_routers_cannot_know">ネットワークのルーターは\n誰が誰と話しているかを知ることができません</string>
-    <string name="onboarding_configure_routers">ルーターを設定</string>
-    <string name="onboarding_configure_notifications">通知を設定</string>
+    <string name="onboarding_network_routers_cannot_know">Your network is designed to minimise what servers can learn about your connections.</string>
+    <string name="onboarding_configure_routers">Configure servers</string>
+    <string name="onboarding_configure_notifications">Configure notifications</string>
     <string name="onboarding_network_commitments">ネットワークの取り組み</string>
     <string name="call_desktop_permission_denied_title">通話するにはマイクの使用を許可してください。通話を終了して、もう一度かけ直してください。</string>
     <string name="call_desktop_permission_denied_safari">Safariの「設定」/「Webサイト」/「マイク」を開き、localhost に対して「許可」を選択してください。</string>

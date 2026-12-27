@@ -1112,7 +1112,7 @@
     <string name="you_can_hide_or_mute_user_profile">Podeu amagar o silenciar un perfil d\'usuari; manteniu-lo premut per al menú.</string>
     <string name="connect_plan_you_are_already_connecting_via_this_one_time_link">Ja esteu connectant mitjançant aquest enllaç d\'un sol ús!</string>
     <string name="you_can_share_group_link_anybody_will_be_able_to_connect">Pots compartir un enllaç o un codi QR; qualsevol es podrà unir al grup. No perdràs membres del grup si més tard el suprimeixes.</string>
-    <string name="onboarding_network_operators_configure_via_settings">Podeu configurar servidors mitjançant la configuració.</string>
+    <string name="onboarding_network_operators_configure_via_settings">You can configure servers via Settings.</string>
     <string name="migrate_to_device_try_again">Pots intentar-ho un altre cop.</string>
     <string name="your_current_chat_database_will_be_deleted_and_replaced_with_the_imported_one">La vostra base de dades de xat actual s\'ELIMINARÀ i SUBSTITUÏRÀ per la importada.\nAquesta acció no es pot desfer: el vostre perfil, contactes, missatges i fitxers es perdran de manera irreversible.</string>
     <string name="description_you_shared_one_time_link_incognito">has compartit enllaç d\'un sol ús en mode incògnit</string>
@@ -1162,7 +1162,7 @@
     <string name="display_name__field">Nom del perfil:</string>
     <string name="save_and_notify_contact">Desa i notifica el contacte</string>
     <string name="your_current_profile">El teu perfil actual</string>
-    <string name="your_profile_is_stored_on_device_and_shared_only_with_contacts_simplex_cannot_see_it">El teu perfil s\'emmagatzema al teu dispositiu i només es comparteix amb els teus contactes, els servidors SimpleX no poden veure\'l.</string>
+    <string name="your_profile_is_stored_on_device_and_shared_only_with_contacts_simplex_cannot_see_it">Your profile is stored on your device and shared only with your contacts. Servers cannot see your profile.</string>
     <string name="save_and_notify_contacts">Desa i notifica els contactes</string>
     <string name="save_and_notify_group_members">Desa i notifica als membres del grup</string>
     <string name="hide_profile">Amagar el perfil</string>
@@ -2264,7 +2264,7 @@
     <string name="members_will_be_removed_from_group_cannot_be_undone">Els/les membres s\'eliminaran del grup; això no es pot desfer!</string>
     <string name="restore_passphrase_can_not_be_read_enter_manually_desc">La frase de contrasenya a Keystore no es pot llegir, introduïu-la manualment. Això pot haver passat després que l\'actualització del sistema sigui incompatible amb l\'aplicació. Si no és el cas, poseu-vos en contacte amb els desenvolupadors.</string>
     <string name="button_remove_members_question">Expulsar membres?</string>
-    <string name="onboarding_conditions_privacy_policy_and_conditions_of_use">Política de privadesa i condicions d\'ús.</string>
+    <string name="onboarding_conditions_privacy_policy_and_conditions_of_use">Conditions of use.</string>
     <string name="onboarding_conditions_private_chats_not_accessible">Els xats privats, els grups i els vostres contactes no són accessibles per als operadors de servidor.</string>
     <string name="onboarding_conditions_accept">Acceptar</string>
     <string name="onboarding_conditions_by_using_you_agree">En utilitzar NOX accepteu:\n- enviar només contingut legal en grups públics.\n- Respectar els altres usuaris, sense correu brossa.</string>

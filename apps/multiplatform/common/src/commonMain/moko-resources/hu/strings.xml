@@ -1316,7 +1316,7 @@
     <string name="you_will_be_connected_when_your_contacts_device_is_online">Akkor lesz kapcsolódva, amikor a partnerének az eszköze online lesz, várjon, vagy ellenőrizze később!</string>
     <string name="v5_4_block_group_members_descr">Kéretlen üzenetek elrejtése.</string>
     <string name="disable_onion_hosts_when_not_supported"><![CDATA[Állítsa az <i>Onion kiszolgálók használata</i> beállítást „Nemre”, ha a SOCKS proxy nem támogatja őket.]]></string>
-    <string name="your_profile_is_stored_on_device_and_shared_only_with_contacts_simplex_cannot_see_it">A profilja az eszközén van tárolva és csak a partnereivel van megosztva. A SimpleX kiszolgálók nem láthatják a profilját.</string>
+    <string name="your_profile_is_stored_on_device_and_shared_only_with_contacts_simplex_cannot_see_it">Your profile is stored on your device and shared only with your contacts. Servers cannot see your profile.</string>
     <string name="snd_group_event_changed_member_role">Ön a következőre módosította %s szerepkörét: „%s”</string>
     <string name="you_rejected_group_invitation">Csoportmeghívó elutasítva</string>
     <string name="you_sent_group_invitation">Csoportmeghívó elküldve</string>
@@ -2047,7 +2047,7 @@
     <string name="onboarding_network_operators">Hálózatüzemeltetők</string>
     <string name="onboarding_network_operators_app_will_use_different_operators">Az alkalmazás úgy védi az adatait, hogy minden egyes beszélgetéshez más-más üzemeltetőt használ.</string>
     <string name="onboarding_network_operators_app_will_use_for_routing">Például, ha a partnere egy SimpleX Chat kiszolgálón keresztül fogadja az üzeneteket, akkor az Ön alkalmazása egy Flux kiszolgálón keresztül fogja azokat kézbesíteni.</string>
-    <string name="onboarding_network_operators_configure_via_settings">A kiszolgálókat a „Hálózat és kiszolgálók” menüben konfigurálhatja.</string>
+    <string name="onboarding_network_operators_configure_via_settings">You can configure servers via Settings.</string>
     <string name="onboarding_network_operators_continue">Folytatás</string>
     <string name="operator_review_conditions">Feltételek felülvizsgálata</string>
     <string name="operator_conditions_accepted">Elfogadott feltételek</string>
@@ -2267,7 +2267,7 @@
     <string name="feature_roles_moderators">moderátorok</string>
     <string name="onboarding_conditions_accept">Elfogadás</string>
     <string name="onboarding_conditions_by_using_you_agree">Ön kijelenti, hogy:\n- nyilvános csoportokban kizárólag megengedett tartalmakat oszt meg\n- tiszteletben tartja a többi felhasználót – nem küld senkinek kéretlen tartalmat</string>
-    <string name="onboarding_conditions_privacy_policy_and_conditions_of_use">Adatvédelmi szabályzat és felhasználási feltételek.</string>
+    <string name="onboarding_conditions_privacy_policy_and_conditions_of_use">Conditions of use.</string>
     <string name="onboarding_conditions_private_chats_not_accessible">Az üzemeltetők kijelentik, hogy:\n- függetlenek maradnak\n- minimálisra csökkentik a metaadatok használatát\n- ellenőrzött, nyílt forráskódú szoftvereket futtatnak</string>
     <string name="unsupported_connection_link">Nem támogatott kapcsolattartási hivatkozás</string>
     <string name="short_link_button_text">Rövid hivatkozás</string>
@@ -2670,14 +2670,14 @@
     <string name="e2ee_info_no_e2ee"><![CDATA[Ebben a csatornában az üzenetek <b>nem rendelkeznek végpontok közötti titkosítással</b>. A csevegési átjátszók láthatják ezeket az üzeneteket.]]></string>
     <string name="migrate">Átköltöztetés</string>
     <string name="onboarding_network_commitments">Hálózati kötelezettségvállalások</string>
-    <string name="onboarding_network_routers_cannot_know">A hálózati útválasztók nem tudhatják,\nhogy ki kivel beszélget</string>
+    <string name="onboarding_network_routers_cannot_know">Your network is designed to minimise what servers can learn about your connections.</string>
     <string name="onboarding_no_account">Nincs fiók. Nincs telefonszám. Nincs e-mail-cím. Nincs személyazonosító.\nA legbiztonságosabb titkosítás.</string>
     <string name="onboarding_on_your_phone">Az eszközön, nem pedig kiszolgálókon.</string>
     <string name="open_external_link_title">Megnyitja a külső hivatkozást?</string>
     <string name="onboarding_private_and_secure">Privát és biztonságos üzenetváltás.</string>
     <string name="prohibit_chat_with_admins">A csevegés az adminisztrátorokkal le van tiltva.</string>
-    <string name="onboarding_configure_notifications">Értesítések beállítása</string>
-    <string name="onboarding_configure_routers">Útválasztók beállítása</string>
+    <string name="onboarding_configure_notifications">Configure notifications</string>
+    <string name="onboarding_configure_routers">Configure servers</string>
     <string name="members_can_chat_with_admins_channel">A feliratkozók cseveghetnek az adminisztrátorokkal.</string>
     <string name="why_simplex_is_built">Miért jött létre a NOX.</string>
     <string name="onboarding_your_network">Saját hálózat</string>

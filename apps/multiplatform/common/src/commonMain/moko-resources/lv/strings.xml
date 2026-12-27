@@ -1479,7 +1479,7 @@
     <string name="short_descr__field">Īsa apraksts</string>
     <string name="bio_too_large">Biogrāfija ir pārāk liela</string>
     <string name="your_current_profile">Jūsu pašreizējais profils</string>
-    <string name="your_profile_is_stored_on_device_and_shared_only_with_contacts_simplex_cannot_see_it">Jūsu profils tiek glabāts ierīcē un tiek dalīts tikai ar kontaktiem, Simplex to neredz</string>
+    <string name="your_profile_is_stored_on_device_and_shared_only_with_contacts_simplex_cannot_see_it">Your profile is stored on your device and shared only with your contacts. Servers cannot see your profile.</string>
     <string name="edit_image">Rediģēt attēlu</string>
     <string name="delete_image">Dzēst attēlu</string>
     <string name="save_admission_question">Saglabāt uzņemšanu?</string>
@@ -1556,7 +1556,7 @@
     <string name="use_random_passphrase">Izmantot nejaušu paroli</string>
     <string name="onboarding_conditions_private_chats_not_accessible">Ievada nosacījumi privātās sarunas nav pieejamas</string>
     <string name="onboarding_conditions_by_using_you_agree">Ievada nosacījumi, izmantojot jūs piekrītat</string>
-    <string name="onboarding_conditions_privacy_policy_and_conditions_of_use">Ievada nosacījumi privātuma politika un lietošanas noteikumi</string>
+    <string name="onboarding_conditions_privacy_policy_and_conditions_of_use">Conditions of use.</string>
     <string name="onboarding_conditions_accept">Ievada nosacījumi pieņemt</string>
     <string name="onboarding_choose_server_operators">Ievada izvēlēties servera operatorus</string>
     <string name="onboarding_network_operators">Ievada tīkla operatori</string>
@@ -1566,7 +1566,7 @@
     <string name="onboarding_network_operators_app_will_use_for_routing">Ievada tīkla operatori lietotne izmantos maršrutēšanai</string>
     <string name="onboarding_network_about_operators">Ievada tīkls par operatoriem</string>
     <string name="how_it_helps_privacy">Kā tas palīdz privātumam</string>
-    <string name="onboarding_network_operators_configure_via_settings">Ievada tīkla operatori konfigurēt caur iestatījumiem</string>
+    <string name="onboarding_network_operators_configure_via_settings">You can configure servers via Settings.</string>
     <string name="onboarding_network_operators_continue">Ievada tīkla operatori turpināt</string>
     <string name="incoming_video_call">Ienākošais video zvans</string>
     <string name="incoming_audio_call">Ienākošais audio zvans</string>

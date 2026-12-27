@@ -757,7 +757,7 @@
     <string name="smp_servers_your_server_address">Sunucu adresiniz</string>
     <string name="configure_ICE_servers">ICE sunucularını yapılandır</string>
     <string name="email_invite_subject">Hadi NOX\'te konuşalım</string>
-    <string name="your_profile_is_stored_on_device_and_shared_only_with_contacts_simplex_cannot_see_it">Profiliniz cihazınızda saklanır ve sadece kişilerinizle paylaşılır. SimpleX sunucuları profilinizi göremez.</string>
+    <string name="your_profile_is_stored_on_device_and_shared_only_with_contacts_simplex_cannot_see_it">Your profile is stored on your device and shared only with your contacts. Servers cannot see your profile.</string>
     <string name="integrity_msg_bad_id">kötü mesaj kimliği</string>
     <string name="your_privacy">Gizliliğiniz</string>
     <string name="chat_is_running">Sohbet çalışıyor</string>
@@ -2254,7 +2254,7 @@
     <string name="set_member_admission">Üye kabulü</string>
     <string name="v6_2_network_decentralization_descr">Uygulamadaki ikinci önceden ayarlanmış operatör!</string>
     <string name="add_short_link">Adresi güncelle</string>
-    <string name="onboarding_conditions_privacy_policy_and_conditions_of_use">Gizlilik politikası ve kullanım koşulları.</string>
+    <string name="onboarding_conditions_privacy_policy_and_conditions_of_use">Conditions of use.</string>
     <string name="onboarding_choose_server_operators">Sunucu operatörleri</string>
     <string name="onboarding_network_operators_simplex_flux_agreement">SimpleX Chat ve Flux, Flux tarafından işletilen sunucuların uygulamaya dahil edilmesi konusunda bir anlaşma yaptı.</string>
     <string name="privacy_chat_list_open_links">Sohbet listesinden bağlantıları aç</string>
@@ -2294,7 +2294,7 @@
     <string name="report_compose_reason_header_other">Diğerlerini bildir: Yalnızca grup moderatörleri bunu görebilir.</string>
     <string name="report_sent_alert_title">Moderatörlere gönderilen rapor</string>
     <string name="report_sent_alert_msg_view_in_support_chat">Raporlarınızı yöneticilerle sohbet bölümünde görüntüleyebilirsiniz.</string>
-    <string name="onboarding_network_operators_configure_via_settings">Ayarlar aracılığıyla sunucuları yapılandırabilirsiniz.</string>
+    <string name="onboarding_network_operators_configure_via_settings">You can configure servers via Settings.</string>
     <string name="member_criteria_off">kapalı</string>
     <string name="admission_stage_review">İnceleme üyeleri</string>
     <string name="admission_stage_review_descr">Kabul etmeden önce üyeleri inceleyin (kapıyı çalın).</string>
@@ -2589,7 +2589,7 @@
     <string name="simplex_name_not_found">Ad bulunamadı</string>
     <string name="onboarding_network_commitments">Ağ taahhütleri</string>
     <string name="network_error">Ağ hatası</string>
-    <string name="onboarding_network_routers_cannot_know">Ağ yönlendiricileri şunları bilemez\nkim kiminle konuşuyor</string>
+    <string name="onboarding_network_routers_cannot_know">Your network is designed to minimise what servers can learn about your connections.</string>
     <string name="relay_status_new">yeni</string>
     <string name="new_1_time_link">Yeni 1 kerelik bağlantı</string>
     <string name="new_chat_relay">Yeni sohbet aktarıcısı</string>
@@ -2674,8 +2674,8 @@
     <string name="server_warning">Sunucu uyarısı</string>
     <string name="v6_4_1_welcome_contacts_descr">Profil biyografisini ve hoş geldiniz mesajını ayarlayın.</string>
     <string name="set_simplex_name">NOX adını ayarla</string>
-    <string name="onboarding_configure_notifications">Bildirimleri ayarla</string>
-    <string name="onboarding_configure_routers">Yönlendiricileri kurun</string>
+    <string name="onboarding_configure_notifications">Configure notifications</string>
+    <string name="onboarding_configure_routers">Configure servers</string>
     <string name="share_channel">Kanalı paylaş…</string>
     <string name="share_old_address_alert_button">Eski adresi paylaş</string>
     <string name="share_old_link_alert_button">Eski bağlantıyı paylaş</string>

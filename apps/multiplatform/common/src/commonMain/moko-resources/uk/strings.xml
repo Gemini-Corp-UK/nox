@@ -420,7 +420,7 @@
     <string name="v5_0_app_passcode_descr">Встановіть його замість системної аутентифікації.</string>
     <string name="shutdown_alert_question">Вимкнути?</string>
     <string name="share_with_contacts">Поділитися з контактами NOX</string>
-    <string name="your_profile_is_stored_on_device_and_shared_only_with_contacts_simplex_cannot_see_it">Ваш профіль зберігається на вашому пристрої та ділиться лише з вашими контактами. Серверам SimpleX профіль недоступний.</string>
+    <string name="your_profile_is_stored_on_device_and_shared_only_with_contacts_simplex_cannot_see_it">Your profile is stored on your device and shared only with your contacts. Servers cannot see your profile.</string>
     <string name="save_and_notify_contacts">Зберегти та сповістити контакти</string>
     <string name="save_and_notify_group_members">Зберегти та сповістити учасників</string>
     <string name="exit_without_saving">Вийти без збереження</string>
@@ -2033,7 +2033,7 @@
     <string name="onboarding_choose_server_operators">Оператори серверів</string>
     <string name="onboarding_network_operators">Мережеві оператори</string>
     <string name="onboarding_network_operators_app_will_use_for_routing">Наприклад, якщо ваш контакт отримує повідомлення через сервер SimpleX Chat, ваш додаток доставлятиме їх через сервер Flux.</string>
-    <string name="onboarding_network_operators_configure_via_settings">Ви можете налаштувати сервери за допомогою налаштувань.</string>
+    <string name="onboarding_network_operators_configure_via_settings">You can configure servers via Settings.</string>
     <string name="operator_conditions_accepted">Прийняті умови</string>
     <string name="operator_conditions_accepted_for_enabled_operators_on">Умови будуть автоматично прийняті для увімкнених операторів: %s.</string>
     <string name="operator_info_title">Оператор мережі</string>
@@ -2269,7 +2269,7 @@
     <string name="onboarding_conditions_private_chats_not_accessible">Оператори зобов’язуються:\n- Бути незалежними\n- Мінімізувати використання метаданих\n- Використовувати перевірений код з відкритим кодом</string>
     <string name="onboarding_conditions_accept">Прийняти</string>
     <string name="onboarding_conditions_by_using_you_agree">Ви зобов’язуєтеся:\n- розміщувати у публічних групах лише законний контент\n- поважати інших користувачів — не розсилати спам</string>
-    <string name="onboarding_conditions_privacy_policy_and_conditions_of_use">Політика конфіденційності та умови використання</string>
+    <string name="onboarding_conditions_privacy_policy_and_conditions_of_use">Conditions of use.</string>
     <string name="link_requires_newer_app_version_please_upgrade">Це посилання вимагає новішої версії додатку. Будь ласка, оновіть додаток або попросіть вашого контакту надіслати сумісне посилання.</string>
     <string name="full_link_button_text">Повне посилання</string>
     <string name="short_link_button_text">Коротке посилання</string>

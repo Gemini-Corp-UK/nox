@@ -216,7 +216,7 @@
     <string name="onboarding_notifications_mode_periodic">Her serê pêlekê</string>
     <string name="onboarding_notifications_mode_service">Di cih de</string>
     <string name="onboarding_notifications_mode_battery">Notîfîkasyon û pîl</string>
-    <string name="onboarding_network_operators_configure_via_settings">Tu karî serveran ji eyaran eyar bikî.</string>
+    <string name="onboarding_network_operators_configure_via_settings">You can configure servers via Settings.</string>
     <string name="onboarding_network_operators_continue">Dewam bike</string>
     <string name="accept">Qebûl bike</string>
     <string name="reject">Red bike</string>

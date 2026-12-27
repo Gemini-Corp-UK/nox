@@ -388,7 +388,7 @@
     <string name="delete_address">Supprimer l\'adresse</string>
     <string name="display_name__field">Nom du profil :</string>
     <string name="full_name__field">Nom complet :</string>
-    <string name="your_profile_is_stored_on_device_and_shared_only_with_contacts_simplex_cannot_see_it">Votre profil est stocké sur votre appareil et partagé uniquement avec vos contacts. Les serveurs SimpleX ne peuvent pas voir votre profil.</string>
+    <string name="your_profile_is_stored_on_device_and_shared_only_with_contacts_simplex_cannot_see_it">Your profile is stored on your device and shared only with your contacts. Servers cannot see your profile.</string>
     <string name="delete_image">Supprimer l\'image</string>
     <string name="save_preferences_question">Enregistrer les préférences ?</string>
     <string name="create_profile">Créer le profil</string>
@@ -2178,7 +2178,7 @@
     <string name="report_reason_alert_title">Motif du signalement ?</string>
     <string name="report_reason_illegal">Contenu inapproprié</string>
     <string name="smp_servers_new_server">Nouveau serveur</string>
-    <string name="onboarding_network_operators_configure_via_settings">Vous pouvez configurer les serveurs via les paramètres.</string>
+    <string name="onboarding_network_operators_configure_via_settings">You can configure servers via Settings.</string>
     <string name="operator_use_for_sending">Pour envoyer</string>
     <string name="report_reason_profile">Profil inapproprié</string>
     <string name="list_menu">Liste</string>
@@ -2299,7 +2299,7 @@
     <string name="preset_relay_address">Adresse de relais prédéfinie</string>
     <string name="preset_relay_name">Nom de relais prédéfini</string>
     <string name="network_smp_web_port_preset">Serveurs prédéfinis</string>
-    <string name="onboarding_conditions_privacy_policy_and_conditions_of_use">Politique de confidentialité et conditions d\'utilisation.</string>
+    <string name="onboarding_conditions_privacy_policy_and_conditions_of_use">Conditions of use.</string>
     <string name="reject_pending_member_button">Rejeter</string>
     <string name="reject_contact_request">Rejeter la demande de contact</string>
     <string name="group_preview_rejected">rejeté</string>
@@ -2552,9 +2552,9 @@
     <string name="why_built_tagline">Soyez libre dans votre réseau.</string>
     <string name="onboarding_conditions_by_using_you_agree">Vous vous engagez à :\n- Ne publier que du contenu légal dans les groupes publics\n- Respecter les autres utilisateurs — pas de spam</string>
     <string name="onboarding_conditions_accept">Accepter</string>
-    <string name="onboarding_network_routers_cannot_know">Les routeurs du réseau ne peuvent savoir\nqui parle à qui</string>
-    <string name="onboarding_configure_routers">Configurer les routeurs</string>
-    <string name="onboarding_configure_notifications">Configurer les notifications</string>
+    <string name="onboarding_network_routers_cannot_know">Your network is designed to minimise what servers can learn about your connections.</string>
+    <string name="onboarding_configure_routers">Configure servers</string>
+    <string name="onboarding_configure_notifications">Configure notifications</string>
     <string name="onboarding_network_commitments">Engagements réseau</string>
     <string name="open_external_link_title">Ouvrir le lien externe ?</string>
     <string name="rcv_msg_error_dropped">abandonné (%1$d tentatives)</string>

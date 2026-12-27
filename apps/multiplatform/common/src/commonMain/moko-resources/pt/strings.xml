@@ -817,7 +817,7 @@
     <string name="snd_group_event_member_unblocked">desbloqueou %s</string>
     <string name="you_will_be_connected_when_your_connection_request_is_accepted">Será ligado quando o seu pedido de ligação for aceite. Aguarde ou verifique mais tarde!</string>
     <string name="your_current_profile">O seu perfil atual</string>
-    <string name="your_profile_is_stored_on_device_and_shared_only_with_contacts_simplex_cannot_see_it">O seu perfil é armazenado no seu dispositivo e partilhado apenas com os seus contactos. Os servidores do SimpleX não conseguem ver o seu perfil.</string>
+    <string name="your_profile_is_stored_on_device_and_shared_only_with_contacts_simplex_cannot_see_it">Your profile is stored on your device and shared only with your contacts. Servers cannot see your profile.</string>
     <string name="you_must_use_the_most_recent_version_of_database">Tem de utilizar a versão mais recente da base de dados de conversas em APENAS UM dispositivo, caso contrário poderá deixar de receber mensagens de alguns contactos.</string>
     <string name="database_will_be_encrypted_and_passphrase_stored_in_settings">A base de dados será encriptada e a frase-chave armazenada nas definições.</string>
     <string name="youve_accepted_group_invitation_connecting_to_inviting_group_member">Juntou-se a este grupo. A ligar ao membro que o convidou.</string>
@@ -1879,7 +1879,7 @@
     <string name="use_random_passphrase">Usar frase-chave aleatória</string>
     <string name="onboarding_conditions_private_chats_not_accessible">Os operadores comprometem-se a:\n- Ser independentes\n- Minimizar a utilização de metadados\n- Executar código aberto verificado</string>
     <string name="onboarding_conditions_by_using_you_agree">Compromete-se a:\n- Publicar apenas conteúdo legal em grupos públicos\n- Respeitar os outros utilizadores — sem spam</string>
-    <string name="onboarding_conditions_privacy_policy_and_conditions_of_use">Política de privacidade e condições de utilização.</string>
+    <string name="onboarding_conditions_privacy_policy_and_conditions_of_use">Conditions of use.</string>
     <string name="onboarding_choose_server_operators">Operadores de servidores</string>
     <string name="onboarding_network_operators">Operadores de rede</string>
     <string name="onboarding_network_operators_simplex_flux_agreement">O SimpleX Chat e a Flux fizeram um acordo para incluir servidores operados pela Flux na aplicação.</string>
@@ -1887,11 +1887,11 @@
     <string name="onboarding_network_operators_cant_see_who_talks_to_whom">Quando mais do que um operador está ativado, nenhum deles tem metadados para saber quem comunica com quem.</string>
     <string name="onboarding_network_operators_app_will_use_for_routing">Por exemplo, se o seu contacto receber mensagens através de um servidor SimpleX Chat, a sua aplicação entregá-las-á através de um servidor Flux.</string>
     <string name="how_it_helps_privacy">Como ajuda a privacidade</string>
-    <string name="onboarding_network_operators_configure_via_settings">Pode configurar os servidores nas definições.</string>
+    <string name="onboarding_network_operators_configure_via_settings">You can configure servers via Settings.</string>
     <string name="onboarding_your_network">A sua rede</string>
-    <string name="onboarding_network_routers_cannot_know">Os routers da rede não podem saber\nquem fala com quem</string>
-    <string name="onboarding_configure_routers">Configurar routers</string>
-    <string name="onboarding_configure_notifications">Configurar notificações</string>
+    <string name="onboarding_network_routers_cannot_know">Your network is designed to minimise what servers can learn about your connections.</string>
+    <string name="onboarding_configure_routers">Configure servers</string>
+    <string name="onboarding_configure_notifications">Configure notifications</string>
     <string name="onboarding_network_commitments">Compromissos da rede</string>
     <string name="incoming_video_call">Videochamada recebida</string>
     <string name="incoming_audio_call">Chamada de voz recebida</string>

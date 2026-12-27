@@ -1796,7 +1796,7 @@
     <string name="group_welcome_preview">Προεπισκόπηση</string>
     <string name="servers_info_previously_connected_servers_section_header">Προηγούμενοι συνδεδεμένοι διακομιστές</string>
     <string name="v6_2_business_chats_descr">Προστασία της ιδιωτικότητας των πελατών σου.</string>
-    <string name="onboarding_conditions_privacy_policy_and_conditions_of_use">Πολιτική απορρήτου και όροι χρήσης.</string>
+    <string name="onboarding_conditions_privacy_policy_and_conditions_of_use">Conditions of use.</string>
     <string name="privacy_and_security">Απόρρητο &amp; ασφάλεια</string>
     <string name="onboarding_conditions_private_chats_not_accessible">Οι ιδιωτικές συνομιλίες, οι ομάδες και οι επαφές σου δεν είναι προσβάσιμες στους χειριστές του διακομιστή.</string>
     <string name="v4_5_private_filenames">Ιδιωτικά ονόματα αρχείων</string>
@@ -2364,7 +2364,7 @@
     <string name="observer_cant_send_message_title">είσαι παρατηρητής</string>
     <string name="snd_group_event_member_blocked">μπλόκαρες %s</string>
     <string name="one_hand_ui_change_instruction">Μπορείς να το αλλάξεις στις ρυθμίσεις Εμφάνισης.</string>
-    <string name="onboarding_network_operators_configure_via_settings">Μπορείς να διαμορφώσεις τους διακομιστές μέσω των ρυθμίσεων.</string>
+    <string name="onboarding_network_operators_configure_via_settings">You can configure servers via Settings.</string>
     <string name="maximum_message_size_reached_forwarding">Μπορείς να αντιγράψεις και να μειώσεις το μέγεθος του μηνύματος για να το στείλεις.</string>
     <string name="you_can_enable_delivery_receipts_later">Μπορείς να το ενεργοποιήσεις αργότερα μέσω των Ρυθμίσεων.</string>
     <string name="you_can_enable_delivery_receipts_later_alert">Μπορείς να τις ενεργοποιήσεις αργότερα μέσω των ρυθμίσεων απορρήτου και ασφάλειας της εφαρμογής.</string>
@@ -2419,7 +2419,7 @@
     <string name="alert_title_cant_invite_contacts_descr">Χρησιμοποιείς ένα ανώνυμο προφίλ για αυτήν την ομάδα - για να αποφύγεις την κοινή χρήση του κύριου προφίλ σου, δεν επιτρέπεται η πρόσκληση επαφών.</string>
     <string name="chat_banner_your_group">Η ομάδα σου</string>
     <string name="context_user_picker_your_profile">Το προφίλ σου</string>
-    <string name="your_profile_is_stored_on_device_and_shared_only_with_contacts_simplex_cannot_see_it">Το προφίλ σου αποθηκεύεται στη συσκευή σου και κοινοποιείται μόνο στις επαφές σου. Οι διακομιστές της SimpleX δεν μπορούν να δουν το προφίλ σου.</string>
+    <string name="your_profile_is_stored_on_device_and_shared_only_with_contacts_simplex_cannot_see_it">Your profile is stored on your device and shared only with your contacts. Servers cannot see your profile.</string>
     <string name="your_servers">Οι διακομιστές σου</string>
     <string name="description_you_shared_one_time_link">διαμοιράστηκες ένα σύνδεσμο 1-χρήσης</string>
     <string name="description_you_shared_one_time_link_incognito">διαμοιράστηκες ένα σύνδεσμο 1-χρήσης ανώνυμα</string>

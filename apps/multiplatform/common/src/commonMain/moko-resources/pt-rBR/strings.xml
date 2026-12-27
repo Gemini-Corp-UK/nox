@@ -761,7 +761,7 @@
     <string name="network_use_onion_hosts_no">Não</string>
     <string name="network_disable_socks">Usar conexão direta com a internet?</string>
     <string name="hide_dev_options">Ocultar:</string>
-    <string name="your_profile_is_stored_on_device_and_shared_only_with_contacts_simplex_cannot_see_it">Seu perfil é guardado no seu dispositivo e é compartilhado somente com seus contatos. Servidores SimpleX não podem ver seu perfil.</string>
+    <string name="your_profile_is_stored_on_device_and_shared_only_with_contacts_simplex_cannot_see_it">Your profile is stored on your device and shared only with your contacts. Servers cannot see your profile.</string>
     <string name="save_preferences_question">Salvar preferências?</string>
     <string name="save_and_notify_group_members">Salvar e notificar membros do grupo</string>
     <string name="error_saving_user_password">Erro ao salvar a senha do usuário</string>
@@ -2255,7 +2255,7 @@
     <string name="view_conditions">Ver condições</string>
     <string name="operator_use_for_messages">Usar para mensagens</string>
     <string name="you_can_set_connection_name_to_remember">Você pode definir o nome da conexão para lembrar com quem o link foi compartilhado.</string>
-    <string name="onboarding_network_operators_configure_via_settings">É possível ajustar os servidores através das configurações.</string>
+    <string name="onboarding_network_operators_configure_via_settings">You can configure servers via Settings.</string>
     <string name="use_servers_of_operator_x">Usar %s</string>
     <string name="operator_use_operator_toggle_description">Usar servidores</string>
     <string name="max_group_mentions_per_message_reached">Você pode mencionar até %1$s membros por mensagem!</string>
@@ -2270,7 +2270,7 @@
     <string name="onboarding_conditions_private_chats_not_accessible">Os operadores se comprometem com:\n- Independência\n- Uso mínimo de metadados\n- Execução de código aberto verificado</string>
     <string name="onboarding_conditions_accept">Aceitar</string>
     <string name="onboarding_conditions_by_using_you_agree">Ao usar o NOX, você concorda em:\n- enviar apenas conteúdo lícito em grupos públicos\n- respeitar outros usuários – sem spam</string>
-    <string name="onboarding_conditions_privacy_policy_and_conditions_of_use">Política de privacidade e condições de uso.</string>
+    <string name="onboarding_conditions_privacy_policy_and_conditions_of_use">Conditions of use.</string>
     <string name="accept_pending_member_alert_confirmation_as_member">Aceitar como membro</string>
     <string name="add_short_link">Atualizar endereço</string>
     <string name="group_new_support_chat_one">1 conversa com um membro</string>
@@ -2569,7 +2569,7 @@
     <string name="simplex_name_not_found">Nome não encontrado</string>
     <string name="onboarding_network_commitments">Compromissos de rede</string>
     <string name="network_error">Erro de rede</string>
-    <string name="onboarding_network_routers_cannot_know">Roteadores de rede não podem saber\nquem fala com quem</string>
+    <string name="onboarding_network_routers_cannot_know">Your network is designed to minimise what servers can learn about your connections.</string>
     <string name="relay_status_new">novo</string>
     <string name="new_1_time_link">Novo link de uso único</string>
     <string name="new_chat_relay">Novo relay de chat</string>
@@ -2680,8 +2680,8 @@
     <string name="error_relay_test_server_auth">O servidor requer autorização para se conectar ao relay; verifique a senha.</string>
     <string name="server_warning">Aviso do servidor</string>
     <string name="v6_4_1_welcome_contacts_descr">Definir biografia do perfil e mensagem de boas-vindas.</string>
-    <string name="onboarding_configure_notifications">Configurar notificações</string>
-    <string name="onboarding_configure_routers">Configurar roteadores</string>
+    <string name="onboarding_configure_notifications">Configure notifications</string>
+    <string name="onboarding_configure_routers">Configure servers</string>
     <string name="share_channel">Compartilhar canal…</string>
     <string name="share_old_address_alert_button">Compartilhar endereço antigo</string>
     <string name="share_old_link_alert_button">Compartilhar link antigo</string>

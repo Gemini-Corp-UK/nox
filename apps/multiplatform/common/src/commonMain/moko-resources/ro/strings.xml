@@ -1597,7 +1597,7 @@
     <string name="proxied">Prin proxy</string>
     <string name="users_delete_with_connections">Conexiuni de profil și server</string>
     <string name="callstate_received_answer">răspuns primit…</string>
-    <string name="onboarding_conditions_privacy_policy_and_conditions_of_use">Politica de confidențialitate și condițiile de utilizare.</string>
+    <string name="onboarding_conditions_privacy_policy_and_conditions_of_use">Conditions of use.</string>
     <string name="settings_section_title_private_message_routing">Rutarea mesajelor private</string>
     <string name="store_passphrase_securely">Te rugăm să stochezi parola în siguranță, altfel NU o vei putea schimba dacă o pierzi.</string>
     <string name="restore_passphrase_not_found_desc">Parola nu a fost găsită în Keystore. Te rugăm să o introduci manual. Acest lucru s-ar putea întâmpla dacă ai restaurat datele aplicației folosind un instrument de backup. Dacă nu este cazul, te rugăm să contactezi dezvoltatorii.</string>
@@ -2073,7 +2073,7 @@
     <string name="app_check_for_updates_button_skip">Omiteți această versiune</string>
     <string name="profile_is_only_shared_with_your_contacts">Profilul este partajat doar cu contactele tale.</string>
     <string name="to_reveal_profile_enter_password">Pentru a-ți dezvălui profilul ascuns, introdu parola completă în câmpul de căutare de pe pagina Profilurile tale de conversație.</string>
-    <string name="onboarding_network_operators_configure_via_settings">Puteți configura serverele prin intermediul setărilor.</string>
+    <string name="onboarding_network_operators_configure_via_settings">You can configure servers via Settings.</string>
     <string name="icon_descr_video_call">apel video</string>
     <string name="icon_descr_video_off">Video dezactivat</string>
     <string name="wrong_passphrase">Parolă greșită pentru baza de date</string>
@@ -2287,7 +2287,7 @@
     <string name="you_wont_lose_your_contacts_if_delete_address">Nu îți vei pierde contactele dacă ulterior îți ștergi adresa.</string>
     <string name="connection_security">Securitatea conexiunii</string>
     <string name="network_smp_web_port_all">Toate serverele</string>
-    <string name="your_profile_is_stored_on_device_and_shared_only_with_contacts_simplex_cannot_see_it">Profilul tău este stocat pe dispozitiv și este partajat doar cu contactele tale. Serverele SimpleX nu pot vedea profilul tău.</string>
+    <string name="your_profile_is_stored_on_device_and_shared_only_with_contacts_simplex_cannot_see_it">Your profile is stored on your device and shared only with your contacts. Servers cannot see your profile.</string>
     <string name="your_current_chat_database_will_be_deleted_and_replaced_with_the_imported_one">Baza ta de date actuală de chat va fi ȘTERSĂ și ÎNLOCUITĂ cu cea importată.\nAceastă acțiune nu poate fi anulată - profilul, contactele, mesajele și fișierele tale vor fi pierdute iremediabil.</string>
     <string name="button_support_chat">Convorbire cu administratori</string>
     <string name="you_can_share_this_address_with_your_contacts">Poți partaja această adresă cu contactele tale pentru a le permite să se conecteze cu %s.</string>

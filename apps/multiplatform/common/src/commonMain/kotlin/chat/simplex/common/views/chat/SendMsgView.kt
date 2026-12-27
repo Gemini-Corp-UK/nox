@@ -480,16 +480,18 @@ private fun SendMsgButton(
       .onRightClick { onLongClick?.invoke() },
     contentAlignment = Alignment.Center
   ) {
+    val buttonBackground = if (enabled) sendButtonColor else MaterialTheme.colors.onBackground.copy(alpha = 0.18f)
+    val iconTint = if (enabled) contrastingContentColor(sendButtonColor) else MaterialTheme.colors.onBackground.copy(alpha = 0.62f)
     Icon(
       icon,
       stringResource(MR.strings.icon_descr_send_message),
-      tint = Color.White,
+      tint = iconTint,
       modifier = Modifier
         .size(sizeDp.value.dp)
         .padding(4.dp)
         .alpha(alpha.value)
         .clip(CircleShape)
-        .background(if (enabled) sendButtonColor else MaterialTheme.colors.secondary.copy(alpha = 0.75f))
+        .background(buttonBackground)
         .padding(3.dp)
     )
   }

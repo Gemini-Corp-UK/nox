@@ -1248,7 +1248,7 @@
     <string name="you_can_connect_to_simplex_chat_founder"><![CDATA[Можете да <font color="#0088ff">се свържете с разработчиците на NOX, за да задавате въпроси и да получавате актуализации</font>;.]]></string>
     <string name="contact_wants_to_connect_with_you">иска да се свърже с вас!</string>
     <string name="your_current_profile">Вашият текущ профил</string>
-    <string name="your_profile_is_stored_on_device_and_shared_only_with_contacts_simplex_cannot_see_it">Вашият профил се съхранява на вашето устройство и се споделя само с вашите контакти. SimpleX сървърите не могат да видят вашия профил.</string>
+    <string name="your_profile_is_stored_on_device_and_shared_only_with_contacts_simplex_cannot_see_it">Your profile is stored on your device and shared only with your contacts. Servers cannot see your profile.</string>
     <string name="icon_descr_video_off">Видеото е изключено</string>
     <string name="icon_descr_video_on">Видеото е включено</string>
     <string name="webrtc_ice_servers">WebRTC ICE сървъри</string>
@@ -2082,7 +2082,7 @@
     <string name="onboarding_notifications_mode_periodic_desc_short">Проверявай за съобщения на всеки 10 минути</string>
     <string name="onboarding_notifications_mode_service_desc_short">Приложението винаги работи във фонов режим</string>
     <string name="onboarding_notifications_mode_battery">Известия и батерия</string>
-    <string name="onboarding_network_operators_configure_via_settings">Можете да конфигурирате сървърите през настройките.</string>
+    <string name="onboarding_network_operators_configure_via_settings">You can configure servers via Settings.</string>
     <string name="operator_conditions_will_be_accepted_for_some"><![CDATA[Ще се приемат условия за оператора(ите): <b>%s</b>.]]></string>
     <string name="operator_use_for_messages">Използвай за съобщения</string>
     <string name="direct_messages_are_prohibited">Личните съобщения между членовете са забранени.</string>
@@ -2314,7 +2314,7 @@
     <string name="group_member_status_pending_review">чакащо преглед</string>
     <string name="snd_group_event_user_pending_review">Моля, изчакайте модераторите на групата да прегледат заявката ви за присъединяване към групата.</string>
     <string name="network_smp_web_port_preset">Предварително зададени сървъри</string>
-    <string name="onboarding_conditions_privacy_policy_and_conditions_of_use">Политика за поверителност и условия за ползване.</string>
+    <string name="onboarding_conditions_privacy_policy_and_conditions_of_use">Conditions of use.</string>
     <string name="onboarding_conditions_private_chats_not_accessible">Личните чатове, групи и вашите контакти не са достъпни от операторите на сървърите.</string>
     <string name="v6_3_private_media_file_names">Имена на лични медийни файлове.</string>
     <string name="private_routing_timeout">Време за изчакване на поверително рутиране</string>

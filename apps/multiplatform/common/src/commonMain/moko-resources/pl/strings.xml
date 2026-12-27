@@ -961,7 +961,7 @@
     <string name="your_current_chat_database_will_be_deleted_and_replaced_with_the_imported_one">Twoja obecna baza danych czatu zostanie USUNIĘTA i ZASTĄPIONA zaimportowaną. \nTej czynności nie można cofnąć - Twój profil, kontakty, wiadomości i pliki zostaną nieodwracalnie utracone.</string>
     <string name="contact_sent_large_file">Twój kontakt wysłał plik, który jest większy niż obecnie obsługiwany maksymalny rozmiar (%1$s).</string>
     <string name="snd_group_event_member_deleted">usunąłeś %1$s</string>
-    <string name="your_profile_is_stored_on_device_and_shared_only_with_contacts_simplex_cannot_see_it">Twój profil jest przechowywany na Twoim urządzeniu i udostępniany tylko Twoim kontaktom. Serwery SimpleX nie widzą Twojego profilu.</string>
+    <string name="your_profile_is_stored_on_device_and_shared_only_with_contacts_simplex_cannot_see_it">Your profile is stored on your device and shared only with your contacts. Servers cannot see your profile.</string>
     <string name="description_you_shared_one_time_link_incognito">udostępniłeś jednorazowy link incognito</string>
     <string name="you_will_join_group">Zostaniesz połączony ze wszystkimi członkami grupy.</string>
     <string name="you_will_be_connected_when_your_connection_request_is_accepted">Zostaniesz połączony, gdy Twoje żądanie połączenia zostanie zaakceptowane, proszę czekać lub sprawdzić później!</string>
@@ -2303,7 +2303,7 @@
     <string name="network_preset_servers_title">Domyślne serwery</string>
     <string name="network_smp_web_port_preset">Domyślne serwery</string>
     <string name="v6_2_business_chats_descr">Prywatność dla Twoich klientów.</string>
-    <string name="onboarding_conditions_privacy_policy_and_conditions_of_use">Polityka prywatności i warunki korzystania.</string>
+    <string name="onboarding_conditions_privacy_policy_and_conditions_of_use">Conditions of use.</string>
     <string name="onboarding_conditions_private_chats_not_accessible">Prywatne czaty, grupy i Twoje kontakty nie są dostępne dla operatorów serwerów.</string>
     <string name="v6_3_private_media_file_names">Nazwy prywatnych plików multimedialnych.</string>
     <string name="private_routing_timeout">Limit czasu routingu prywatnego</string>
@@ -2446,7 +2446,7 @@
     <string name="channel_simplex_name">Nazwa NOX kanału</string>
     <string name="names_registered_at">Nazwy można zarejestrować na stronie</string>
     <string name="remove_name">Usuń nazwę</string>
-    <string name="onboarding_network_operators_configure_via_settings">Serwery można skonfigurować w ustawieniach.</string>
+    <string name="onboarding_network_operators_configure_via_settings">You can configure servers via Settings.</string>
     <string name="maximum_message_size_reached_forwarding">Możesz skopiować i zmniejszyć rozmiar wiadomości, aby ją wysłać.</string>
     <string name="max_group_mentions_per_message_reached">Możesz wzmiankować do %1$s członków na wiadomość!</string>
     <string name="you_can_set_connection_name_to_remember">Możesz ustawić nazwę połączenia, aby zapamiętać, z kim link został udostępniony.</string>

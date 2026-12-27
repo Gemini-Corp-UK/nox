@@ -20,6 +20,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalClipboardManager
 import androidx.compose.ui.platform.LocalUriHandler
+import androidx.compose.ui.text.AnnotatedString
 import androidx.compose.ui.text.style.TextAlign
 import dev.icerock.moko.resources.compose.painterResource
 import dev.icerock.moko.resources.compose.stringResource
@@ -327,7 +328,10 @@ private fun UserAddressLayout(
             Modifier.fillMaxWidth().padding(horizontal = DEFAULT_PADDING, vertical = DEFAULT_PADDING_HALF),
             style = MaterialTheme.typography.body1
           )
-          LinkTextView(userAddress.connLinkContact.simplexChatUri(short = showShortLink.value), true)
+          ContactAddressLinkActions(
+            link = userAddress.connLinkContact.simplexChatUri(short = showShortLink.value),
+            share = { share(userAddress.connLinkContact.simplexChatUri(short = showShortLink.value)) }
+          )
           Text(
             stringResource(MR.strings.onboarding_or_use_qr_code),
             Modifier.fillMaxWidth().padding(horizontal = DEFAULT_PADDING, vertical = DEFAULT_PADDING_HALF),
@@ -346,13 +350,16 @@ private fun UserAddressLayout(
             if (userAddress.shouldBeUpgraded) {
               AddShortLinkButton(text = stringResource(MR.strings.add_short_link)) { showAddShortLinkAlert(null) }
             }
-            ShareAddressButton {
-              if (userAddress.shouldBeUpgraded) {
-                showAddShortLinkAlert { share(userAddress.connLinkContact.simplexChatUri(short = showShortLink.value)) }
-              } else {
-                share(userAddress.connLinkContact.simplexChatUri(short = showShortLink.value))
+            ContactAddressLinkActions(
+              link = userAddress.connLinkContact.simplexChatUri(short = showShortLink.value),
+              share = {
+                if (userAddress.shouldBeUpgraded) {
+                  showAddShortLinkAlert { share(userAddress.connLinkContact.simplexChatUri(short = showShortLink.value)) }
+                } else {
+                  share(userAddress.connLinkContact.simplexChatUri(short = showShortLink.value))
+                }
               }
-            }
+            )
             ShareViaChatButton {
               val shareViaChat = {
                 chatModel.sharedContent.value = SharedContent.MyAddress
@@ -420,6 +427,44 @@ private fun UserAddressLayout(
       }
     }
     SectionBottomSpacer()
+  }
+}
+
+@Composable
+private fun ContactAddressLinkActions(link: String, share: () -> Unit) {
+  val clipboard = LocalClipboardManager.current
+  val showLink = rememberSaveable { mutableStateOf(false) }
+  SettingsActionItem(
+    painterResource(MR.images.ic_content_copy),
+    stringResource(MR.strings.copy_link),
+    click = {
+      clipboard.setText(AnnotatedString(link))
+      showToast(generalGetString(MR.strings.link_copied))
+    },
+    iconColor = MaterialTheme.colors.primary,
+    textColor = MaterialTheme.colors.primary,
+  )
+  SettingsActionItem(
+    painterResource(MR.images.ic_share),
+    stringResource(MR.strings.share_link),
+    click = share,
+    iconColor = MaterialTheme.colors.primary,
+    textColor = MaterialTheme.colors.primary,
+  )
+  SettingsActionItem(
+    painterResource(if (showLink.value) MR.images.ic_visibility_off else MR.images.ic_visibility),
+    stringResource(if (showLink.value) MR.strings.hide_link else MR.strings.show_link),
+    click = { showLink.value = !showLink.value },
+    iconColor = MaterialTheme.colors.primary,
+    textColor = MaterialTheme.colors.primary,
+  )
+  if (showLink.value) {
+    Text(
+      link,
+      Modifier.fillMaxWidth().padding(horizontal = DEFAULT_PADDING, vertical = DEFAULT_PADDING_HALF),
+      style = MaterialTheme.typography.body2,
+      color = MaterialTheme.colors.onBackground
+    )
   }
 }
 

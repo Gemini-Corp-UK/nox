@@ -789,6 +789,7 @@ fun UsageConditionsView(
     when (val conditionsAction = chatModel.conditions.value.conditionsAction) {
       is UsageConditionsAction.Review -> {
         AppBarTitle(stringResource(MR.strings.operator_updated_conditions), enableAlphaChanges = false, withPadding = false, bottomPadding = DEFAULT_PADDING)
+        NoxConditionsIntro()
         if (conditionsAction.operators.isNotEmpty()) {
           ReadableText(MR.strings.operators_conditions_will_be_accepted_for, args = conditionsAction.operators.joinToString(", ") { it.legalName_ })
         }
@@ -809,6 +810,7 @@ fun UsageConditionsView(
 
       is UsageConditionsAction.Accepted -> {
         AppBarTitle(stringResource(MR.strings.operator_conditions_of_use), enableAlphaChanges = false, withPadding = false, bottomPadding = DEFAULT_PADDING)
+        NoxConditionsIntro()
         if (conditionsAction.operators.isNotEmpty()) {
           ReadableText(MR.strings.operators_conditions_accepted_for, args = conditionsAction.operators.joinToString(", ") { it.legalName_ })
         }
@@ -819,6 +821,7 @@ fun UsageConditionsView(
 
       else -> {
         AppBarTitle(stringResource(MR.strings.operator_conditions_of_use), enableAlphaChanges = false, withPadding = false, bottomPadding = DEFAULT_PADDING)
+        NoxConditionsIntro()
         Column(modifier = Modifier.weight(1f).padding(bottom = DEFAULT_PADDING, top = DEFAULT_PADDING_HALF)) {
           ConditionsTextView(rhId)
         }
@@ -834,6 +837,7 @@ fun SimpleConditionsView(
 ) {
   ColumnWithScrollBar(modifier = Modifier.fillMaxSize().padding(horizontal = DEFAULT_PADDING)) {
     AppBarTitle(stringResource(MR.strings.operator_conditions_of_use), enableAlphaChanges = false, withPadding = false, bottomPadding = DEFAULT_PADDING)
+    NoxConditionsIntro()
     Column(modifier = Modifier.weight(1f).padding(bottom = DEFAULT_PADDING, top = DEFAULT_PADDING_HALF)) {
       ConditionsTextView(rhId)
     }

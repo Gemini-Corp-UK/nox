@@ -194,13 +194,6 @@ fun ModalData.ChooseServerOperators(
           AppBarTitle(stringResource(MR.strings.onboarding_choose_server_operators), bottomPadding = DEFAULT_PADDING)
         }
 
-        Column(Modifier.fillMaxWidth().padding(horizontal = DEFAULT_PADDING), horizontalAlignment = Alignment.CenterHorizontally) {
-          OnboardingInformationButton(
-            stringResource(MR.strings.how_it_helps_privacy),
-            onClick = { ModalManager.fullscreen.showModal { ChooseServerOperatorsInfoView() } }
-          )
-        }
-
         Spacer(Modifier.weight(1f))
         Column((
             if (appPlatform.isDesktop) Modifier.width(600.dp).align(Alignment.CenterHorizontally) else Modifier)
@@ -216,8 +209,7 @@ fun ModalData.ChooseServerOperators(
           }
           Spacer(Modifier.height(DEFAULT_PADDING_HALF))
 
-          SectionTextFooter(annotatedStringResource(MR.strings.onboarding_network_operators_simplex_flux_agreement), textAlign = TextAlign.Center)
-          SectionTextFooter(annotatedStringResource(MR.strings.onboarding_network_operators_configure_via_settings), textAlign = TextAlign.Center)
+          SectionTextFooter(annotatedStringResource(MR.strings.onboarding_network_operators_nox_summary), textAlign = TextAlign.Center)
         }
         Spacer(Modifier.weight(1f))
 
@@ -244,7 +236,18 @@ private fun OperatorCheckView(serverOperator: ServerOperator, selectedOperatorId
     shape = RoundedCornerShape(18.dp)
   ) {
     Row(Modifier.padding(DEFAULT_PADDING_HALF), verticalAlignment = Alignment.CenterVertically) {
-      Image(painterResource(serverOperator.largeLogo), null, Modifier.height(48.dp))
+      Image(
+        painterResource(serverOperator.largeLogo),
+        serverOperator.tradeName,
+        Modifier.height(if (serverOperator.operatorTag == OperatorTag.Flux) 48.dp else 28.dp)
+      )
+      Spacer(Modifier.width(DEFAULT_PADDING_HALF))
+      Text(
+        serverOperator.tradeName,
+        style = MaterialTheme.typography.body1,
+        fontWeight = FontWeight.Medium,
+        color = MaterialTheme.colors.onBackground
+      )
       Spacer(Modifier.width(DEFAULT_PADDING_HALF).weight(1f))
       CircleCheckbox(checked)
     }

@@ -388,7 +388,7 @@
     <string name="display_name__field">Profilname:</string>
     <string name="full_name__field">Vollständiger Name:</string>
     <string name="your_current_profile">Mein aktuelles Chat-Profil</string>
-    <string name="your_profile_is_stored_on_device_and_shared_only_with_contacts_simplex_cannot_see_it">Ihr Profil wird auf Ihrem Gerät gespeichert und nur mit Ihren Kontakten geteilt. SimpleX-Server können Ihr Profil nicht sehen.</string>
+    <string name="your_profile_is_stored_on_device_and_shared_only_with_contacts_simplex_cannot_see_it">Your profile is stored on your device and shared only with your contacts. Servers cannot see your profile.</string>
     <string name="edit_image">Bild bearbeiten</string>
     <string name="delete_image">Bild löschen</string>
     <string name="save_preferences_question">Präferenzen speichern?</string>
@@ -2122,7 +2122,7 @@
     <string name="onboarding_network_operators">Netzwerk-Betreiber</string>
     <string name="onboarding_network_operators_app_will_use_different_operators">Die App verwendet für jede Unterhaltung Server von unterschiedlichen Betreibern, um Ihre Privatsphäre zu schützen.</string>
     <string name="onboarding_network_operators_app_will_use_for_routing">Wenn Ihr Kontakt beispielsweise Nachrichten über einen SimpleX-Chat-Server empfängt, wird Ihre App diese über einen Flux-Server versenden.</string>
-    <string name="onboarding_network_operators_configure_via_settings">Sie können die Server über die Einstellungen konfigurieren.</string>
+    <string name="onboarding_network_operators_configure_via_settings">You can configure servers via Settings.</string>
     <string name="onboarding_network_operators_continue">Weiter</string>
     <string name="network_preset_servers_title">Voreingestellte Server</string>
     <string name="operator_review_conditions">Nutzungsbedingungen einsehen</string>
@@ -2350,7 +2350,7 @@
     <string name="block_members_for_all_question">Mitglieder für Alle blockieren?</string>
     <string name="block_members_desc">Alle neuen Nachrichten dieser Mitglieder werden nicht angezeigt!</string>
     <string name="onboarding_conditions_by_using_you_agree">Sie verpflichten sich dazu:\n- nur legale Inhalte in öffentlichen Gruppen zu versenden.\n- andere Nutzer zu respektieren - kein Spam.</string>
-    <string name="onboarding_conditions_privacy_policy_and_conditions_of_use">Datenschutz- und Nutzungsbedingungen.</string>
+    <string name="onboarding_conditions_privacy_policy_and_conditions_of_use">Conditions of use.</string>
     <string name="onboarding_conditions_accept">Annehmen</string>
     <string name="onboarding_conditions_private_chats_not_accessible">Betreiber verpflichten sich:\n- Unabhängig zu bleiben\n- Metadaten auf ein Minimum zu reduzieren\n- Geprüften Open‑Source‑Code einzusetzen</string>
     <string name="unsupported_connection_link">Verbindungs-Link wird nicht unterstützt</string>
@@ -2753,14 +2753,14 @@
     <string name="e2ee_info_no_e2ee"><![CDATA[Nachrichten in diesem Kanal sind <b>nicht Ende‑zu‑Ende‑verschlüsselt</b>. Chat‑Relais können sie einsehen.]]></string>
     <string name="migrate">Migrieren</string>
     <string name="onboarding_network_commitments">Netzwerk‑Verpflichtungen</string>
-    <string name="onboarding_network_routers_cannot_know">Netzwerk‑Router können nicht erkennen,\nwer mit wem kommuniziert</string>
+    <string name="onboarding_network_routers_cannot_know">Your network is designed to minimise what servers can learn about your connections.</string>
     <string name="onboarding_no_account">Kein Benutzerkonto. Keine Telefonnummer. Keine E‑Mail. Keine ID.\nDie sicherste Verschlüsselung.</string>
     <string name="onboarding_on_your_phone">Auf Ihrem Gerät, nicht auf Servern.</string>
     <string name="open_external_link_title">Externen Link öffnen?</string>
     <string name="onboarding_private_and_secure">Private und sichere Kommunikation.</string>
     <string name="prohibit_chat_with_admins">Chat mit Administratoren nicht erlauben.</string>
-    <string name="onboarding_configure_notifications">Benachrichtigungen einrichten</string>
-    <string name="onboarding_configure_routers">Router einrichten</string>
+    <string name="onboarding_configure_notifications">Configure notifications</string>
+    <string name="onboarding_configure_routers">Configure servers</string>
     <string name="members_can_chat_with_admins_channel">Abonnenten können mit Administratoren chatten.</string>
     <string name="onboarding_first_network">Das erste Netzwerk,\nin dem Sie Ihre Kontakte und Gruppen besitzen.</string>
     <string name="why_simplex_is_built">Warum NOX entwickelt wurde.</string>

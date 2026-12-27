@@ -1246,6 +1246,10 @@
   <string name="all_your_contacts_will_remain_connected">All your contacts will remain connected.</string>
   <string name="all_your_contacts_will_remain_connected_update_sent">All your contacts will remain connected. Profile update will be sent to your contacts.</string>
   <string name="share_link">Share link</string>
+  <string name="copy_link">Copy link</string>
+  <string name="show_link">Show link</string>
+  <string name="hide_link">Hide link</string>
+  <string name="link_copied">Link copied</string>
   <string name="add_address_to_your_profile">Add address to your profile, so that your NOX contacts can share it with other people. Profile update will be sent to your NOX contacts.</string>
   <string name="create_simplex_address">Create NOX address</string>
   <string name="share_with_contacts">Share with NOX contacts</string>
@@ -1299,7 +1303,7 @@
   <string name="edit_description">Edit description</string>
   <string name="enter_description_optional">Enter description (optional)</string>
   <string name="your_current_profile">Your current profile</string>
-  <string name="your_profile_is_stored_on_device_and_shared_only_with_contacts_simplex_cannot_see_it">Your profile is stored on your device and shared only with your contacts. SimpleX servers cannot see your profile.</string>
+  <string name="your_profile_is_stored_on_device_and_shared_only_with_contacts_simplex_cannot_see_it">Your profile is stored on your device and shared only with your contacts. Servers cannot see your profile.</string>
   <string name="edit_image">Edit image</string>
   <string name="delete_image">Delete image</string>
   <string name="save_admission_question">Save admission settings?</string>
@@ -1430,24 +1434,29 @@
   <!-- ChooseServerOperators.kt -->
   <string name="onboarding_conditions_private_chats_not_accessible">Operators commit to:\n- Be independent\n- Minimize metadata usage\n- Run verified open-source code</string>
   <string name="onboarding_conditions_by_using_you_agree">You commit to:\n- Only legal content in public groups\n- Respect other users — no spam</string>
-  <string name="onboarding_conditions_privacy_policy_and_conditions_of_use">Privacy policy and conditions of use.</string>
+  <string name="onboarding_conditions_privacy_policy_and_conditions_of_use">Conditions of use.</string>
+  <string name="nox_conditions_application_title">NOX application</string>
+  <string name="nox_conditions_application_body">NOX is the application used to send and receive messages. Official NOX application terms have not yet been published and must be prepared before public release.</string>
+  <string name="nox_conditions_operator_title">Network operator conditions</string>
+  <string name="nox_conditions_operator_body">The conditions below are the original terms of the network operators. NOX does not operate these servers and does not replace those agreements. Accepting continues to record the existing operator conditions.</string>
   <string name="onboarding_conditions_accept">Accept</string>
   <string name="onboarding_choose_server_operators">Server operators</string>
   <string name="onboarding_network_operators">Network operators</string>
   <string name="onboarding_network_operators_simplex_flux_agreement">SimpleX Chat and Flux made an agreement to include Flux-operated servers into the app.</string>
+  <string name="onboarding_network_operators_nox_summary">NOX supports independently operated messaging servers, including servers operated by Flux.\n\nYou can configure servers via Settings.</string>
   <string name="onboarding_network_operators_app_will_use_different_operators">The app protects your privacy by using different operators in each conversation.</string>
   <string name="onboarding_network_operators_cant_see_who_talks_to_whom">When more than one operator is enabled, none of them has metadata to learn who communicates with whom.</string>
   <string name="onboarding_network_operators_app_will_use_for_routing">For example, if your contact receives messages via a SimpleX Chat server, your app will deliver them via a Flux server.</string>
   <string name="onboarding_network_about_operators">About operators</string>
   <string name="how_it_helps_privacy">How it helps privacy</string>
-  <string name="onboarding_network_operators_configure_via_settings">You can configure servers via settings.</string>
+  <string name="onboarding_network_operators_configure_via_settings">You can configure servers via Settings.</string>
   <string name="onboarding_network_operators_continue">Continue</string>
 
   <!-- Onboarding Step 3: Your Network -->
   <string name="onboarding_your_network">Your network</string>
-  <string name="onboarding_network_routers_cannot_know">Network routers cannot know\nwho talks to whom</string>
-  <string name="onboarding_configure_routers">Setup routers</string>
-  <string name="onboarding_configure_notifications">Setup notifications</string>
+  <string name="onboarding_network_routers_cannot_know">Your network is designed to minimise what servers can learn about your connections.</string>
+  <string name="onboarding_configure_routers">Configure servers</string>
+  <string name="onboarding_configure_notifications">Configure notifications</string>
 
   <!-- Onboarding Step 4: Network Commitments -->
   <string name="onboarding_network_commitments">Network commitments</string>

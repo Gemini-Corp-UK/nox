@@ -773,6 +773,15 @@ fun contentColorOn(background: Color): Color =
   }
 
 @Composable
+fun contrastingContentColor(background: Color): Color {
+  val onPrimary = MaterialTheme.colors.onPrimary
+  val onBackground = MaterialTheme.colors.onBackground
+  val dark = if (onPrimary.luminance() <= onBackground.luminance()) onPrimary else onBackground
+  val light = if (onPrimary.luminance() >= onBackground.luminance()) onPrimary else onBackground
+  return if (background.luminance() > 0.5f) dark else light
+}
+
+@Composable
 expect fun isSystemInDarkTheme(): Boolean
 
 internal val LocalAppColors = staticCompositionLocalOf { LightColorPaletteApp }

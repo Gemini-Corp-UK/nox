@@ -25,8 +25,8 @@ fun SimpleXCreatedLinkQRCode(
   short: Boolean,
   modifier: Modifier = Modifier,
   padding: PaddingValues = PaddingValues(horizontal = DEFAULT_PADDING * 2f, vertical = DEFAULT_PADDING_HALF),
-  tintColor: Color = Color(0xff062d56),
-  withLogo: Boolean = true,
+  tintColor: Color = Color.Black,
+  withLogo: Boolean = false,
   onShare: (() -> Unit)? = null,
 ) {
   QRCode(
@@ -45,8 +45,8 @@ fun SimpleXLinkQRCode(
   connReq: String,
   modifier: Modifier = Modifier,
   padding: PaddingValues = PaddingValues(horizontal = DEFAULT_PADDING * 2f, vertical = DEFAULT_PADDING_HALF),
-  tintColor: Color = Color(0xff062d56),
-  withLogo: Boolean = true,
+  tintColor: Color = Color.Black,
+  withLogo: Boolean = false,
   onShare: (() -> Unit)? = null,
 ) {
   QRCode(
@@ -68,8 +68,8 @@ fun QRCode(
   small: Boolean = false,
   modifier: Modifier = Modifier,
   padding: PaddingValues = PaddingValues(horizontal = DEFAULT_PADDING * 2f, vertical = DEFAULT_PADDING_HALF),
-  tintColor: Color = Color(0xff062d56),
-  withLogo: Boolean = true,
+  tintColor: Color = Color.Black,
+  withLogo: Boolean = false,
   onShare: (() -> Unit)? = null,
 ) {
   val scope = rememberCoroutineScope()
@@ -89,6 +89,7 @@ fun QRCode(
         .widthIn(max = 400.dp)
         .fillMaxWidth(if (small) 0.63f else 1f)
         .aspectRatio(1f)
+        .background(Color.White)
         .then(modifier)
         .clickable {
           scope.launch {
@@ -114,9 +115,8 @@ fun qrCodeBitmap(content: String, size: Int = 1024, errorLevel: QrCode.ErrorLeve
   }
   /** See [QrCodeGeneratorImage.initialize] and [FiducialImageEngine.configure] for size calculation */
   val numModules = QrCode.totalModules(qrCode.version)
-  // Hide border on light themes to make it fit to the same place as camera in QRCodeScanner.
-  // On dark themes better to show the border
-  val borderModule = if (CurrentColors.value.colors.isLight) 0 else 1
+  // Keep a white quiet zone so the code scans reliably on every theme.
+  val borderModule = 1
   // val calculatedFinalWidth = (pixelsPerModule * numModules) + 2 * (borderModule * pixelsPerModule)
   // size = (x * numModules) + 2 * (borderModule * x)
   // size / x = numModules + 2 * borderModule

@@ -1239,7 +1239,7 @@
     <string name="you_need_to_allow_to_send_voice">تحتاج إلى السماح لجهة اتصالك بإرسال رسائل صوتية لتتمكن من إرسالها.</string>
     <string name="contact_sent_large_file">أرسلت جهة اتصالك ملفًا أكبر من الحجم الأقصى المعتمد حاليًا (%1$s).</string>
     <string name="you_can_connect_to_simplex_chat_founder"><![CDATA[يمكنك <font color="#0088ff">الاتصال بمطوِّري NOX لطرح أي أسئلة وتلقي التحديثات</font>.]]></string>
-    <string name="your_profile_is_stored_on_device_and_shared_only_with_contacts_simplex_cannot_see_it">يُخزن ملف تعريفك على جهازك ومشاركته فقط مع جهات اتصالك. لا تستطيع خوادم SimpleX رؤية ملف تعريفك.</string>
+    <string name="your_profile_is_stored_on_device_and_shared_only_with_contacts_simplex_cannot_see_it">Your profile is stored on your device and shared only with your contacts. Servers cannot see your profile.</string>
     <string name="icon_descr_video_off">الفيديو مقفل</string>
     <string name="icon_descr_video_on">الفيديو مُشغَّل</string>
     <string name="v4_2_auto_accept_contact_requests_desc">مع رسالة ترحيب اختيارية.</string>
@@ -2031,7 +2031,7 @@
     <string name="create_1_time_link">أنشئ رابط لمرة واحدة</string>
     <string name="simplex_address_or_1_time_link">عنوان NOX أو رابط لمرة واحدة؟</string>
     <string name="onboarding_network_operators">مُشغلي الشبكة</string>
-    <string name="onboarding_network_operators_configure_via_settings">يمكنك تضبيط الخوادم عبر الإعدادات.</string>
+    <string name="onboarding_network_operators_configure_via_settings">You can configure servers via Settings.</string>
     <string name="onboarding_network_operators_continue">تابع</string>
     <string name="operator_conditions_accepted">الشروط المتفق عليها</string>
     <string name="operator_review_conditions">راجع الشروط</string>
@@ -2266,7 +2266,7 @@
     <string name="feature_roles_moderators">المُشرفين</string>
     <string name="restore_passphrase_can_not_be_read_desc">لا يمكن قراءة عبارة المرور في Keystore. قد يكون هذا قد حدث بعد تحديث النظام غير متوافق مع التطبيق. إذا لم يكن الأمر كذلك، فيُرجى التواصل مع المطوِّرين.</string>
     <string name="group_member_status_pending_approval">موافقة الانتظار</string>
-    <string name="onboarding_conditions_privacy_policy_and_conditions_of_use">سياسة الخصوصية وشروط الاستخدام.</string>
+    <string name="onboarding_conditions_privacy_policy_and_conditions_of_use">Conditions of use.</string>
     <string name="onboarding_conditions_private_chats_not_accessible">يلتزم المشغلون بما يلي:\n- الاستقلالية\n- تقليل استخدام البيانات الوصفية\n- تشغيل برمجيات مفتوحة المصدر وموثقة</string>
     <string name="onboarding_conditions_by_using_you_agree">أنت تلتزم بـ:\n- المحتوى القانوني فقط في المجموعات العامة\n- احترام المستخدمين الآخرين — لا للرسائل المزعجة</string>
     <string name="onboarding_conditions_accept">اقبل</string>
@@ -2623,7 +2623,7 @@
     <string name="migrate">رحّل</string>
     <string name="onboarding_network_commitments">التزامات الشبكة</string>
     <string name="network_error">خطأ في الشبكة</string>
-    <string name="onboarding_network_routers_cannot_know">لا يمكن لموجّهات الشبكة معرفة مَن يتحدث مع مَن</string>
+    <string name="onboarding_network_routers_cannot_know">Your network is designed to minimise what servers can learn about your connections.</string>
     <string name="new_1_time_link">رابط جديد لمرة واحدة</string>
     <string name="onboarding_no_account">لا حساب. لا هاتف. لا بريد إلكتروني. لا هوية. التعمية الأكثر أمانًا.</string>
     <string name="relay_bar_no_active_relays">لا مُرحلات نشطة</string>
@@ -2651,8 +2651,8 @@
     <string name="link_previews_alert_desc">قد يؤدي إرسال معاينة للرابط إلى كشف عنوان IP الخاص بك للموقع الإلكتروني. يمكنك تغيير هذا الإعداد لاحقًا من إعدادات الخصوصية.</string>
     <string name="onboarding_send_1_time_link">أرسل الرابط عبر أي تطبيق مُراسلة - فهو آمن. واطلب منه لصقه في NOX.</string>
     <string name="enable_sending_recent_history_channel">أرسل ما يصل إلى آخر 100 رسالة للمشتركين الجدد.</string>
-    <string name="onboarding_configure_notifications">أعِدّ الإشعارات</string>
-    <string name="onboarding_configure_routers">أعِدّ أجهزة التوجيه</string>
+    <string name="onboarding_configure_notifications">Configure notifications</string>
+    <string name="onboarding_configure_routers">Configure servers</string>
     <string name="share_channel">شارك القناة…</string>
     <string name="share_via_chat">شارك عبر الدردشة</string>
     <string name="owner_verification_failed">⚠️ فشل التحقق من التوقيع: %s.</string>
