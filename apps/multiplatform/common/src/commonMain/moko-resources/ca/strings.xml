@@ -317,8 +317,8 @@
     <string name="feature_roles_admins">administradors</string>
     <string name="delete_contact_question">Voleu suprimir el contacte?</string>
     <string name="share_text_disappears_at">Desapareixerà a: %s</string>
-    <string name="auth_device_authentication_is_disabled_turning_off">L\'autenticació del dispositiu està desactivada. S\'està desactivant el bloqueig SimpleX.</string>
-    <string name="auth_device_authentication_is_not_enabled_you_can_turn_on_in_settings_once_enabled">L\'autenticació del dispositiu no està activada. Podeu activar SimpleX Lock mitjançant Configuració, un cop hàgiu activat l\'autenticació del dispositiu.</string>
+    <string name="auth_device_authentication_is_disabled_turning_off">L\'autenticació del dispositiu està desactivada. S\'està desactivant el bloqueig NOX.</string>
+    <string name="auth_device_authentication_is_not_enabled_you_can_turn_on_in_settings_once_enabled">L\'autenticació del dispositiu no està activada. Podeu activar NOX Lock mitjançant Configuració, un cop hàgiu activat l\'autenticació del dispositiu.</string>
     <string name="send_receipts_disabled">desactivat</string>
     <string name="connect_plan_you_are_already_connected_with_vName"><![CDATA[Ja esteu connectat amb <b>%1$s</b>.]]></string>
     <string name="connect_plan_you_are_already_connecting_to_vName"><![CDATA[Ja us esteu connectant a <b>%1$s</b>.]]></string>
@@ -335,12 +335,12 @@
     <string name="decryption_error">Error de desxifrat</string>
     <string name="smp_server_test_delete_queue">Suprimeix la cua</string>
     <string name="smp_server_test_delete_file">Esborrar fitxer</string>
-    <string name="to_preserve_privacy_simplex_has_background_service_instead_of_push_notifications_it_uses_a_few_pc_battery"><![CDATA[Per millorar la privadesa, <b>SimpleX s\'executa en segon pla</b> en lloc d\'utilitzar notificacions push.]]></string>
+    <string name="to_preserve_privacy_simplex_has_background_service_instead_of_push_notifications_it_uses_a_few_pc_battery"><![CDATA[Per millorar la privadesa, <b>NOX s\'executa en segon pla</b> en lloc d\'utilitzar notificacions push.]]></string>
     <string name="disable_notifications_button">Desactivar notificacions</string>
     <string name="system_restricted_background_warn"><![CDATA[Per habilitar les notificacions, seleccioneu <b>Ús de la bateria de l\'aplicació</b> / <b>Sense restriccions</b> a la configuració de l\'aplicació.]]></string>
     <string name="system_restricted_background_in_call_warn"><![CDATA[Per fer trucades en segon pla, seleccioneu <b>Ús de la bateria de l\'aplicació</b> / <b>Sense restriccions</b> a la configuració de l\'aplicació.]]></string>
     <string name="la_minutes">%d minuts</string>
-    <string name="auth_disable_simplex_lock">Desactiva el bloqueig SimpleX</string>
+    <string name="auth_disable_simplex_lock">Desactiva el bloqueig NOX</string>
     <string name="snd_error_relay">Error del servidor de destinació: %1$s</string>
     <string name="delete_message__question">Voleu suprimir el missatge?</string>
     <string name="delete_messages__question">Voleu suprimir els %d missatges?</string>
@@ -535,7 +535,7 @@
     <string name="chunks_downloaded">Blocs descarregats</string>
     <string name="error_saving_file">Error en desar el fitxer</string>
     <string name="switch_receiving_address_question">Canviar l\'adreça de recepció?</string>
-    <string name="you_can_connect_to_simplex_chat_founder"><![CDATA[Podeu <font color="#0088ff">connectar amb els desenvolupadors de SimpleX Chat per fer qualsevol pregunta i rebre actualitzacions</font>.]]></string>
+    <string name="you_can_connect_to_simplex_chat_founder"><![CDATA[Podeu <font color="#0088ff">connectar amb els desenvolupadors de NOX per fer qualsevol pregunta i rebre actualitzacions</font>.]]></string>
     <string name="error_saving_ICE_servers">Error en desar els servidors ICE</string>
     <string name="network_proxy_incorrect_config_title">Error en desar el servidor intermediari</string>
     <string name="chat_database_section">Base de dades dels xats</string>
@@ -719,9 +719,9 @@
     <string name="toolbar_settings">Configuració</string>
     <string name="settings_shutdown">Tanca</string>
     <string name="contact_connection_pending">s\'està connectant…</string>
-    <string name="system_restricted_background_desc">SimpleX no pot funcionar en segon pla. Només rebreu les notificacions quan obriu l\'aplicació.</string>
-    <string name="ntf_channel_calls">Trucades de SimpleX Chat</string>
-    <string name="ntf_channel_messages">Missatges de xat de SimpleX</string>
+    <string name="system_restricted_background_desc">NOX no pot funcionar en segon pla. Només rebreu les notificacions quan obriu l\'aplicació.</string>
+    <string name="ntf_channel_calls">Trucades de NOX</string>
+    <string name="ntf_channel_messages">Missatges de xat de NOX</string>
     <string name="icon_descr_sent_msg_status_sent">enviat</string>
     <string name="icon_descr_received_msg_status_unread">per llegir</string>
     <string name="send_disappearing_message_send">Envia</string>
@@ -759,7 +759,7 @@
     <string name="hide_dev_options">Amaga:</string>
     <string name="theme_simplex">SimpleX</string>
     <string name="v4_2_security_assessment_desc">La seguretat de SimpleX Chat ha estat auditada per Trail of Bits.</string>
-    <string name="email_invite_subject">Parlem a SimpleX Chat</string>
+    <string name="email_invite_subject">Parlem a NOX</string>
     <string name="invalid_name">El nom no és vàlid!</string>
     <string name="italic_text">cursiva</string>
     <string name="make_private_connection">Crea una connexió privada</string>
@@ -983,7 +983,7 @@
     <string name="wallpaper_preview_hello_alice">Bona tarda!</string>
     <string name="migrate_from_device_exported_file_doesnt_exist">El fitxer exportat no existeix</string>
     <string name="v5_7_forward">Reenvia i desa missatges</string>
-    <string name="email_invite_body">Hola!\nConnecteu-vos amb mi mitjançant SimpleX Chat: %s</string>
+    <string name="email_invite_body">Hola!\nConnecteu-vos amb mi mitjançant NOX: %s</string>
     <string name="settings_experimental_features">Característiques experimentals</string>
     <string name="alert_text_encryption_renegotiation_failed">La renegociació del xifratge ha fallat.</string>
     <string name="conn_event_ratchet_sync_allowed">renegociació de xifratge permesa</string>
@@ -997,7 +997,7 @@
     <string name="smp_proxy_error_broker_version">La versió del servidor de reenviament és incompatible amb la configuració de xarxa: %1$s.</string>
     <string name="possible_slow_function_desc">L\'execució de la funció triga massa temps: %1$d segons: %2$s</string>
     <string name="call_service_notification_end_call">Trucada finalitzada</string>
-    <string name="auth_enable_simplex_lock">Activar Bloqueig SimpleX</string>
+    <string name="auth_enable_simplex_lock">Activar Bloqueig NOX</string>
     <string name="snd_error_proxy">Servidor de reenviament: %1$s\nError: %2$s</string>
     <string name="snd_error_proxy_relay">Servidor de reenviament: %1$s\nError del servidor de destinació: %2$s</string>
     <string name="file_error_no_file">No s\'ha trobat el fitxer: el més probable és que s\'hagi suprimit o cancel·lat.</string>
@@ -1585,7 +1585,7 @@
     <string name="enter_passphrase_notification_title">Cal contrasenya</string>
     <string name="enter_passphrase_notification_desc">Per rebre notificacions introduïu la contrasenya de la base de dades</string>
     <string name="simplex_service_notification_text">Rebent missatges…</string>
-    <string name="simplex_service_notification_title">Servei de SimpleX Xat</string>
+    <string name="simplex_service_notification_title">Servei de NOX Xat</string>
     <string name="database_initialization_error_desc">La base de dades no funciona correctament. Toca per obtenir més informació</string>
     <string name="call_service_notification_video_call">Videotrucada</string>
     <string name="settings_notifications_mode_title">Servei de notificacions</string>
@@ -1600,14 +1600,14 @@
     <string name="notification_preview_mode_contact_desc">Mostrar només el contacte</string>
     <string name="la_no_app_password">Sense codi d\'accés de l\'aplicació</string>
     <string name="la_lock_mode_passcode">Camp de codi d\'accés</string>
-    <string name="la_notice_title_simplex_lock">Bloqueig SimpleX</string>
-    <string name="la_lock_mode">Mode de Bloqueig SimpleX</string>
+    <string name="la_notice_title_simplex_lock">Bloqueig NOX</string>
+    <string name="la_lock_mode">Mode de Bloqueig NOX</string>
     <string name="la_lock_mode_system">Autenticació del sistema</string>
-    <string name="la_notice_to_protect_your_information_turn_on_simplex_lock_you_will_be_prompted_to_complete_authentication_before_this_feature_is_enabled">Per protegir la vostra informació activeu SimpleX Lock.\nSe us demanarà que completeu l\'autenticació abans que aquesta funció estigui habilitada.</string>
+    <string name="la_notice_to_protect_your_information_turn_on_simplex_lock_you_will_be_prompted_to_complete_authentication_before_this_feature_is_enabled">Per protegir la vostra informació activeu NOX Lock.\nSe us demanarà que completeu l\'autenticació abans que aquesta funció estigui habilitada.</string>
     <string name="la_notice_turn_on">Activar</string>
     <string name="la_could_not_be_verified">No has pogut ser verificat; si us plau, torna-ho a provar.</string>
     <string name="la_please_remember_to_store_password">Recordeu-la o emmagatzemeu-la de manera segura: no hi ha manera de recuperar una contrasenya perduda!</string>
-    <string name="auth_simplex_lock_turned_on">Bloqueig SimpleX habilitat</string>
+    <string name="auth_simplex_lock_turned_on">Bloqueig NOX habilitat</string>
     <string name="auth_you_will_be_required_to_authenticate_when_you_start_or_resume">Se us demanarà que us autentiqueu quan inicieu o reinicieu l\'aplicació després de 30 segons en segon pla.</string>
     <string name="auth_log_in_using_credential">Inicieu sessió amb la vostra credencial</string>
     <string name="message_delivery_warning_title">Avís d\'entrega de missatge</string>
@@ -1615,9 +1615,9 @@
     <string name="message_deleted_or_not_received_error_title">Cap missatge</string>
     <string name="auth_open_chat_console">Obrir consola de xat</string>
     <string name="auth_open_migration_to_another_device">Obrir pantalla de migració</string>
-    <string name="lock_not_enabled">Bloqueig SimpleX no habilitat!</string>
+    <string name="lock_not_enabled">Bloqueig NOX no habilitat!</string>
     <string name="auth_stop_chat">Aturar SimpleX</string>
-    <string name="you_can_turn_on_lock">Podeu activar el Bloqueig SimpleX mitjançant Configuració.</string>
+    <string name="you_can_turn_on_lock">Podeu activar el Bloqueig NOX mitjançant Configuració.</string>
     <string name="message_deleted_or_not_received_error_desc">Aquest missatge s\'ha suprimit o encara no s\'ha rebut.</string>
     <string name="snd_error_expired">Problemes de xarxa: el missatge ha caducat després de molts intents d\'enviar-lo.</string>
     <string name="snd_error_auth">Clau incorrecta o connexió desconeguda: el més probable és que aquesta connexió s\'hagi suprimit.</string>
@@ -1730,11 +1730,11 @@
     <string name="send_live_message">Envia missatge en directe</string>
     <string name="tap_to_scan">Toqueu per escanejar</string>
     <string name="voice_messages_prohibited">Missatges de veu prohibits!</string>
-    <string name="thank_you_for_installing_simplex">Gràcies per instal·lar SimpleX Xat!</string>
+    <string name="thank_you_for_installing_simplex">Gràcies per instal·lar NOX Xat!</string>
     <string name="to_start_a_new_chat_help_header">Per iniciar un xat nou</string>
     <string name="chat_help_tap_button">Toqueu el botó</string>
     <string name="if_you_choose_to_reject_the_sender_will_not_be_notified">Si decideixes rebutjar, el remitent NO rebrà notificació.</string>
-    <string name="if_you_received_simplex_invitation_link_you_can_open_in_browser">Si heu rebut l\'enllaç d\'invitació de SimpleX Chat, podeu obrir-lo al vostre navegador:</string>
+    <string name="if_you_received_simplex_invitation_link_you_can_open_in_browser">Si heu rebut l\'enllaç d\'invitació de NOX, podeu obrir-lo al vostre navegador:</string>
     <string name="reject_contact_button">Rebutjar</string>
     <string name="to_connect_via_link_title">Per connectar-se mitjançant enllaç</string>
     <string name="image_descr_link_preview">vista prèvia de l\'enllaç</string>
@@ -1792,7 +1792,7 @@
     <string name="chat_with_the_founder">Preguntes i idees</string>
     <string name="send_us_an_email">Contacta via email</string>
     <string name="smp_servers_test_failed">La prova del servidor ha fallat!</string>
-    <string name="chat_lock">Bloqueig SimpleX</string>
+    <string name="chat_lock">Bloqueig NOX</string>
     <string name="is_not_verified">%s no està verificat</string>
     <string name="is_verified">%s està verificat</string>
     <string name="smp_servers_test_some_failed">Alguns servidors han fallat la prova:</string>
@@ -1871,7 +1871,7 @@
     <string name="onboarding_choose_server_operators">Operadors de servidor</string>
     <string name="setup_database_passphrase">Configura la contrasenya de la base de dades</string>
     <string name="use_random_passphrase">Utilitzar contrasenya aleatòria</string>
-    <string name="open_simplex_chat_to_accept_call">Obrir SimpleX Chat per acceptar la trucada</string>
+    <string name="open_simplex_chat_to_accept_call">Obrir NOX per acceptar la trucada</string>
     <string name="relay_server_protects_ip">El servidor de retransmissió protegeix la vostra adreça IP, però pot veure la durada de la trucada.</string>
     <string name="webrtc_ice_servers">Servidors WebRTC ICE</string>
     <string name="privacy_and_security">Privacitat i seguretat</string>
@@ -2104,7 +2104,7 @@
     <string name="info_view_search_button">cerca</string>
     <string name="scan_QR_code">Escaneja un codi QR</string>
     <string name="add_contact_or_create_group">Comença una conversa nova</string>
-    <string name="image_descr_simplex_logo">Logo de SimpleX</string>
+    <string name="image_descr_simplex_logo">Logo de NOX</string>
     <string name="icon_descr_simplex_team">Equip SimpleX</string>
     <string name="you_accepted_connection">Heu acceptat la connexió</string>
     <string name="scan_paste_link">Escaneja / Enganxa un enllaç</string>
@@ -2267,7 +2267,7 @@
     <string name="onboarding_conditions_privacy_policy_and_conditions_of_use">Política de privadesa i condicions d\'ús.</string>
     <string name="onboarding_conditions_private_chats_not_accessible">Els xats privats, els grups i els vostres contactes no són accessibles per als operadors de servidor.</string>
     <string name="onboarding_conditions_accept">Acceptar</string>
-    <string name="onboarding_conditions_by_using_you_agree">En utilitzar SimpleX Chat accepteu:\n- enviar només contingut legal en grups públics.\n- Respectar els altres usuaris, sense correu brossa.</string>
+    <string name="onboarding_conditions_by_using_you_agree">En utilitzar NOX accepteu:\n- enviar només contingut legal en grups públics.\n- Respectar els altres usuaris, sense correu brossa.</string>
     <string name="simplex_link_channel">Enllaç al canal SimpleX</string>
     <string name="link_requires_newer_app_version_please_upgrade">Aquest enllaç requereix una versió de l\'aplicació més recent. Actualitzeu l\'aplicació o demaneu al vostre contacte que enviï un enllaç compatible.</string>
     <string name="unsupported_connection_link">Enllaç de connexió no compatible</string>

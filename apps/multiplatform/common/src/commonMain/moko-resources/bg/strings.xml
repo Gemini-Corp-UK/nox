@@ -47,7 +47,7 @@
     <string name="accept_feature">Приеми</string>
     <string name="color_primary_variant">Допълнителен акцент</string>
     <string name="v4_2_group_links_desc">Админите могат да създадат линкове за присъединяване към групи.</string>
-    <string name="open_simplex_chat_to_accept_call">Отворете SimpleX Chat, за да приемете повикването</string>
+    <string name="open_simplex_chat_to_accept_call">Отворете NOX, за да приемете повикването</string>
     <string name="v4_6_audio_video_calls_descr">Поддръжка на bluetooth и други подобрения.</string>
     <string name="relay_server_protects_ip">Relay сървърът защитава вашия IP адрес, но може да наблюдава продължителността на разговора.</string>
     <string name="periodic_notifications_desc">Приложението изтегля нови съобщения периодично - това използва няколко процента от батерията на ден. Приложението не използва push известия — данни от вашето устройство не се изпращат до сървърите.</string>
@@ -103,7 +103,7 @@
     <string name="callstatus_calling">повикване…</string>
     <string name="notifications_mode_service_desc">Услугата във фонов режим винаги работи – известията ще се показват веднага щом съобщенията са налични.</string>
     <string name="it_can_disabled_via_settings_notifications_still_shown"><![CDATA[<b>Може да бъде деактивирано през настройките</b> – известията ще продължат да се показват, докато приложението работи.]]></string>
-    <string name="ntf_channel_calls">SimpleX Chat разговори</string>
+    <string name="ntf_channel_calls">NOX разговори</string>
     <string name="notifications_mode_periodic">Започва периодично</string>
     <string name="database_initialization_error_title">Базата данни не може да се стартира</string>
     <string name="notification_preview_somebody">Контактът е скрит:</string>
@@ -209,9 +209,9 @@
     <string name="chat_is_stopped_indication">Чатът е спрян</string>
     <string name="v4_4_verify_connection_security_desc">Сравнете кодовете за сигурност с вашите контакти.</string>
     <string name="self_destruct_passcode_enabled">Кодът за достъп за самоунищожение е активиран!</string>
-    <string name="auth_device_authentication_is_disabled_turning_off">Идентификацията на устройството е деактивирано. Изключване на SimpleX заключване.</string>
-    <string name="auth_device_authentication_is_not_enabled_you_can_turn_on_in_settings_once_enabled">Идентификацията на устройството не е активирана. Можете да включите SimpleX заключване през Настройки, след като активирате идентификацията на устройството.</string>
-    <string name="auth_simplex_lock_turned_on">SimpleX заключване е включено</string>
+    <string name="auth_device_authentication_is_disabled_turning_off">Идентификацията на устройството е деактивирано. Изключване на NOX заключване.</string>
+    <string name="auth_device_authentication_is_not_enabled_you_can_turn_on_in_settings_once_enabled">Идентификацията на устройството не е активирана. Можете да включите NOX заключване през Настройки, след като активирате идентификацията на устройството.</string>
+    <string name="auth_simplex_lock_turned_on">NOX заключване е включено</string>
     <string name="connection_error_auth">Грешка при свързване</string>
     <string name="display_name_connecting">свързване…</string>
     <string name="switch_receiving_address">Промени адреса за получаване</string>
@@ -257,15 +257,15 @@
     <string name="la_enter_app_passcode">Въведете kодa за достъп</string>
     <string name="la_no_app_password">Приложението няма kод за достъп</string>
     <string name="la_lock_mode_passcode">Въвеждане на код за достъп</string>
-    <string name="la_notice_title_simplex_lock">SimpleX заключване</string>
+    <string name="la_notice_title_simplex_lock">NOX заключване</string>
     <string name="la_change_app_passcode">Промени kодa за достъп</string>
-    <string name="la_lock_mode">Режим на SimpleX заключване</string>
+    <string name="la_lock_mode">Режим на NOX заключване</string>
     <string name="la_lock_mode_system">Системна идентификация</string>
-    <string name="la_notice_to_protect_your_information_turn_on_simplex_lock_you_will_be_prompted_to_complete_authentication_before_this_feature_is_enabled">За да защитите информацията си, включете SimpleX заключване. \nЩе бъдете подканени да извършите идентификация, преди тази функция да бъде активирана.</string>
-    <string name="auth_disable_simplex_lock">Деактивирай SimpleX заключване</string>
-    <string name="auth_enable_simplex_lock">Активирай SimpleX заключване</string>
-    <string name="lock_not_enabled">SimpleX заключване не е активирано!</string>
-    <string name="you_can_turn_on_lock">Можете да включите SimpleX заключване през Настройки.</string>
+    <string name="la_notice_to_protect_your_information_turn_on_simplex_lock_you_will_be_prompted_to_complete_authentication_before_this_feature_is_enabled">За да защитите информацията си, включете NOX заключване. \nЩе бъдете подканени да извършите идентификация, преди тази функция да бъде активирана.</string>
+    <string name="auth_disable_simplex_lock">Деактивирай NOX заключване</string>
+    <string name="auth_enable_simplex_lock">Активирай NOX заключване</string>
+    <string name="lock_not_enabled">NOX заключване не е активирано!</string>
+    <string name="you_can_turn_on_lock">Можете да включите NOX заключване през Настройки.</string>
     <string name="auth_confirm_credential">Потвърдете вашите идентификационни данни</string>
     <string name="your_chats">Чатове</string>
     <string name="chat_with_developers">Чат с разработчиците</string>
@@ -283,7 +283,7 @@
     <string name="connection_request_sent">Заявката за връзка е изпратена!</string>
     <string name="smp_servers_check_address">Проверете адреса на сървъра и опитайте отново.</string>
     <string name="clear_verification">Изчисти проверката</string>
-    <string name="chat_lock">SimpleX заключване</string>
+    <string name="chat_lock">NOX заключване</string>
     <string name="chat_console">Конзола</string>
     <string name="network_session_mode_user">Чат профил</string>
     <string name="configure_ICE_servers">Конфигурирай ICE сървъри</string>
@@ -415,7 +415,7 @@
     <string name="v5_1_custom_themes_descr">Персонализирайте и споделяйте цветови теми.</string>
     <string name="custom_time_unit_days">дни</string>
     <string name="choose_file_title">Избери файл</string>
-    <string name="if_you_received_simplex_invitation_link_you_can_open_in_browser">Ако сте получили линк за покана за SimpleX Chat, можете да го отворите във вашия браузър:</string>
+    <string name="if_you_received_simplex_invitation_link_you_can_open_in_browser">Ако сте получили линк за покана за NOX, можете да го отворите във вашия браузър:</string>
     <string name="desktop_scan_QR_code_from_app_via_scan_QR_code"><![CDATA[💻 настолно устройство: сканирай показания QR код от приложението чрез <b>Сканирай QR код</b>.]]></string>
     <string name="delete_pending_connection__question">Изтрий линк за чакаща връзка?</string>
     <string name="icon_descr_email">Електронна поща</string>
@@ -623,7 +623,7 @@
     <string name="group_members_can_send_dms">Членовете могат да изпращат лични съобщения.</string>
     <string name="icon_descr_help">помощ</string>
     <string name="settings_section_title_help">Помощ</string>
-    <string name="email_invite_body">Здравей, \nСвържи се с мен през SimpleX Chat: %s</string>
+    <string name="email_invite_body">Здравей, \nСвържи се с мен през NOX: %s</string>
     <string name="group_members_can_add_message_reactions">Членовете могат да добавят реакции към съобщенията.</string>
     <string name="group_members_can_delete">Членовете могат необратимо да изтриват изпратените съобщения. (24 часа)</string>
     <string name="group_members_can_send_voice">Членовете могат да изпращат гласови съобщения.</string>
@@ -771,7 +771,7 @@
     <string name="network_use_onion_hosts_required_desc">За свързване ще са необходими Onion хостове. \nМоля, обърнете внимание: няма да можете да се свържете със сървърите без .onion адрес.</string>
     <string name="network_use_onion_hosts_prefer_desc">Ще се използват Onion хостове, когато са налични.</string>
     <string name="network_use_onion_hosts_no_desc">Няма се използват Onion хостове.</string>
-    <string name="email_invite_subject">Нека да поговорим в SimpleX Chat</string>
+    <string name="email_invite_subject">Нека да поговорим в NOX</string>
     <string name="password_to_show">Парола за показване</string>
     <string name="onboarding_notifications_mode_off">Когато приложението работи</string>
     <string name="onboarding_notifications_mode_periodic">Периодично</string>
@@ -918,7 +918,7 @@
     <string name="simplex_service_notification_text">Получаване на съобщения…</string>
     <string name="notifications_mode_off">Работи, когато приложението е отворено</string>
     <string name="simplex_service_notification_title">Simplex Chat услуга</string>
-    <string name="to_preserve_privacy_simplex_has_background_service_instead_of_push_notifications_it_uses_a_few_pc_battery"><![CDATA[За подобряване на поверителността <b>SimpleX работи във фонов режим</b> вместо да използва push известия.]]></string>
+    <string name="to_preserve_privacy_simplex_has_background_service_instead_of_push_notifications_it_uses_a_few_pc_battery"><![CDATA[За подобряване на поверителността <b>NOX работи във фонов режим</b> вместо да използва push известия.]]></string>
     <string name="enter_passphrase_notification_desc">За да получавате известия, моля, въведете паролата на базата данни</string>
     <string name="auth_log_in_using_credential">Влезте с вашите идентификационни данни</string>
     <string name="message_delivery_error_title">Грешка при доставката на съобщението</string>
@@ -995,7 +995,7 @@
     <string name="skip_inviting_button">Пропусни покана на членове</string>
     <string name="info_row_sent_at">Изпратено на</string>
     <string name="icon_descr_address">SimpleX Адрес</string>
-    <string name="image_descr_simplex_logo">SimpleX Лого</string>
+    <string name="image_descr_simplex_logo">NOX Лого</string>
     <string name="icon_descr_simplex_team">SimpleX Екип</string>
     <string name="share_address_with_contacts_question">Сподели адреса с контактите?</string>
     <string name="share_link">Сподели линк</string>
@@ -1073,7 +1073,7 @@
     <string name="sender_may_have_deleted_the_connection_request">Подателят може да е изтрил заявката за връзка.</string>
     <string name="error_smp_test_server_auth">Сървърът изисква оторизация за създаване на опашки, проверете паролата</string>
     <string name="error_xftp_test_server_auth">Сървърът изисква оторизация за качване, проверете паролата</string>
-    <string name="ntf_channel_messages">SimpleX Chat съобщения</string>
+    <string name="ntf_channel_messages">NOX съобщения</string>
     <string name="save_verb">Запази</string>
     <string name="search_verb">Търсене</string>
     <string name="sent_message">Изпратено съобщение</string>
@@ -1138,7 +1138,7 @@
     <string name="database_initialization_error_desc">Базата данни не работи правилно. Докоснете, за да научите повече</string>
     <string name="image_decoding_exception_desc">Изображението не може да бъде декодирано. Моля, опитайте с друго изображение или се свържете с разработчиците.</string>
     <string name="chat_help_tap_button">Докосни бутона</string>
-    <string name="thank_you_for_installing_simplex">Благодарим Ви, че инсталирахте SimpleX Chat!</string>
+    <string name="thank_you_for_installing_simplex">Благодарим Ви, че инсталирахте NOX!</string>
     <string name="save_and_notify_contacts">Запази и уведоми контактите</string>
     <string name="la_mode_system">Системна</string>
     <string name="alert_text_msg_bad_id">Неправилно ID на следващото съобщение (по-малко или еднакво с предишното). \nТова може да се случи поради някаква грешка или когато връзката е компрометирана.</string>
@@ -1245,7 +1245,7 @@
     <string name="connect_plan_you_are_admin">Вие сте админ</string>
     <string name="connect_plan_you_are_owner">Вие сте собственик</string>
     <string name="gallery_video_button">Видео</string>
-    <string name="you_can_connect_to_simplex_chat_founder"><![CDATA[Можете да <font color="#0088ff">се свържете с разработчиците на SimpleX Chat, за да задавате въпроси и да получавате актуализации</font>;.]]></string>
+    <string name="you_can_connect_to_simplex_chat_founder"><![CDATA[Можете да <font color="#0088ff">се свържете с разработчиците на NOX, за да задавате въпроси и да получавате актуализации</font>;.]]></string>
     <string name="contact_wants_to_connect_with_you">иска да се свърже с вас!</string>
     <string name="your_current_profile">Вашият текущ профил</string>
     <string name="your_profile_is_stored_on_device_and_shared_only_with_contacts_simplex_cannot_see_it">Вашият профил се съхранява на вашето устройство и се споделя само с вашите контакти. SimpleX сървърите не могат да видят вашия профил.</string>
@@ -1267,7 +1267,7 @@
     <string name="connect_via_member_address_alert_title">Свързване директно?</string>
     <string name="connect_use_current_profile">Използвай текущия профил</string>
     <string name="connect__your_profile_will_be_shared">Вашият профил %1$s ще бъде споделен.</string>
-    <string name="system_restricted_background_desc">SimpleX не може да работи във фонов режим. Ще получавате известията само когато приложението работи.</string>
+    <string name="system_restricted_background_desc">NOX не може да работи във фонов режим. Ще получавате известията само когато приложението работи.</string>
     <string name="system_restricted_background_in_call_desc">Приложението може да се затвори след 1 минута във фонов режим.</string>
     <string name="system_restricted_background_warn"><![CDATA[За да активирате известията, моля, изберете <b>Използване на батерията на приложението</b> / <b>Неограничено</b> в системните настройки на приложението.]]></string>
     <string name="connect_use_new_incognito_profile">Използвай нов инкогнито профил</string>
@@ -2213,7 +2213,7 @@
     <string name="bio_too_large">Биографията е твърде дълга</string>
     <string name="block_members_for_all_question">Блокиране на членовете за всички?</string>
     <string name="chat_banner_business_connection">Бизнес връзка</string>
-    <string name="onboarding_conditions_by_using_you_agree">С използването на SimpleX Chat вие се съгласявате със:\n- изпращане само на легално съдържание в публични групи.\n- уважение към другите потребители – без спам.</string>
+    <string name="onboarding_conditions_by_using_you_agree">С използването на NOX вие се съгласявате със:\n- изпращане само на легално съдържание в публични групи.\n- уважение към другите потребители – без спам.</string>
     <string name="context_user_picker_cant_change_profile_alert_title">Промяната на профила е невъзможна</string>
     <string name="cant_send_message_generic">съобщенията не могат да бъдат изпратени</string>
     <string name="v6_4_1_new_interface_languages_descr">Каталонски, индонезийски, румънски и виетнамски - благодарение на нашите потребители!</string>

@@ -668,45 +668,44 @@ val DEFAULT_END_MODAL_WIDTH = 388.dp
 val DEFAULT_MAX_IMAGE_WIDTH = 500.dp
 
 val DarkColorPalette = darkColors(
-  primary = SimplexBlue,  // If this value changes also need to update #0088ff in string resource files
-  primaryVariant = SimplexBlue,
+  primary = Color.White,
+  primaryVariant = Color(0xFFE6E6E6),
   secondary = HighOrLowlight,
   secondaryVariant = DarkGray,
-//  background = Color.Black,
-  surface = Color(0xFF222222),
-//  background = Color(0xFF121212),
+  background = Color.Black,
+  surface = Color(0xFF161616),
   error = Color.Red,
+  onPrimary = Color.Black,
   onBackground = Color(0xFFFFFBFA),
   onSurface = Color(0xFFFFFBFA),
-//  onError: Color = Color.Black,
 )
 val DarkColorPaletteApp = AppColors(
-  title = SimplexBlue,
-  primaryVariant2 = Color(0xFF18262E),
-  sentMessage = Color(0xFF18262E),
-  sentQuote = Color(0xFF1D3847),
-  receivedMessage = Color(0xff262627),
-  receivedQuote = Color(0xff373739),
+  title = Color.White,
+  primaryVariant2 = Color(0xFF2A2A2A),
+  sentMessage = Color(0xFF2A2A2A),
+  sentQuote = Color(0xFF3A3A3A),
+  receivedMessage = Color(0xff1C1C1C),
+  receivedQuote = Color(0xff2C2C2C),
 )
 
 val LightColorPalette = lightColors(
-  primary = SimplexBlue,  // If this value changes also need to update #0088ff in string resource files
-  primaryVariant = SimplexBlue,
+  primary = Color.Black,
+  primaryVariant = Color(0xFF222222),
   secondary = HighOrLowlight,
   secondaryVariant = LightGray,
   error = Color.Red,
-//  background = Color.White,
+  background = Color.White,
   surface = Color.White,
-//  onPrimary = Color.White,
-//  onSecondary = Color.Black,
-//  onBackground = Color.Black,
-//  onSurface = Color.Black,
+  onPrimary = Color.White,
+  onSecondary = Color.Black,
+  onBackground = Color.Black,
+  onSurface = Color.Black,
 )
 val LightColorPaletteApp = AppColors(
-  title = SimplexBlue,
-  primaryVariant2 = Color(0xFFE9F7FF),
-  sentMessage = Color(0xFFE9F7FF),
-  sentQuote = Color(0xFFD6F0FF),
+  title = Color.Black,
+  primaryVariant2 = Color(0xFFECECEC),
+  sentMessage = Color(0xFFECECEC),
+  sentQuote = Color(0xFFDADADA),
   receivedMessage = Color(0xfff5f5f6),
   receivedQuote = Color(0xffececee),
 )
@@ -735,24 +734,22 @@ val SimplexColorPaletteApp = AppColors(
 )
 
 val BlackColorPalette = darkColors(
-  primary = Color(0xff0077e0),  // If this value changes also need to update #0088ff in string resource files
-  primaryVariant = Color(0xff0077e0),
+  primary = Color.White,
+  primaryVariant = Color(0xFFE6E6E6),
   secondary = HighOrLowlight,
   secondaryVariant = DarkGray,
-  background = Color(0xff070707),
-  surface = Color(0xff161617),
-  //  background = Color(0xFF121212),
-  //  surface = Color(0xFF121212),
+  background = Color.Black,
+  surface = Color(0xFF121212),
   error = Color.Red,
+  onPrimary = Color.Black,
   onBackground = Color(0xFFFFFBFA),
   onSurface = Color(0xFFFFFBFA),
-  //  onError: Color = Color.Black,
 )
 val BlackColorPaletteApp = AppColors(
-  title = Color(0xff0077e0),
-  primaryVariant2 = Color(0xff243747),
-  sentMessage = Color(0xFF18262E),
-  sentQuote = Color(0xFF1D3847),
+  title = Color.White,
+  primaryVariant2 = Color(0xFF2A2A2A),
+  sentMessage = Color(0xFF242424),
+  sentQuote = Color(0xFF343434),
   receivedMessage = Color(0xff1b1b1b),
   receivedQuote = Color(0xff29292b),
 )

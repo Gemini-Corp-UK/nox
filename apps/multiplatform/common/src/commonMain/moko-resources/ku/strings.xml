@@ -123,7 +123,7 @@
     <string name="icon_descr_address">Adresa SimpleXê</string>
     <string name="icon_descr_help">arîkarî</string>
     <string name="icon_descr_simplex_team">Taximê SimpleXê</string>
-    <string name="image_descr_simplex_logo">Logoya SimpleXê</string>
+    <string name="image_descr_simplex_logo">Logoya NOXê</string>
     <string name="icon_descr_email">E-poste</string>
     <string name="icon_descr_more_button">Bêhtir</string>
     <string name="show_QR_code">Koda QRyê nîşan bide</string>
@@ -185,7 +185,7 @@
     <string name="save_auto_accept_settings">Eyarên adresa SimpleXê qeyd bike</string>
     <string name="delete_address">Adresê jê bibe</string>
     <string name="invite_friends">Hevalan dewet bike</string>
-    <string name="email_invite_subject">Em li SimpleX Chat qise bikin</string>
+    <string name="email_invite_subject">Em li NOX qise bikin</string>
     <string name="for_social_media">Ji bo medyaya sosyal</string>
     <string name="or_to_share_privately">Yan ji bo parvekirina şexsî</string>
     <string name="simplex_address_or_1_time_link">Adresa SimpleXê yan jî lînka 1-carê?</string>
@@ -304,7 +304,7 @@
     <string name="theme_simplex">SimpleX</string>
     <string name="simplex_address">Adresa SimpleXê</string>
     <string name="simplex_link_channel">Lînka qenala SimpleXê</string>
-    <string name="simplex_service_notification_title">Xizmeta SimpleX Chatê</string>
+    <string name="simplex_service_notification_title">Xizmeta NOXê</string>
     <string name="simplex_link_group">Lînka komê ya SimpleXê</string>
     <string name="simplex_link_mode">Lînkên SimpleXê</string>
     <string name="simplex_links">Lînkên SimpleXê</string>
@@ -597,7 +597,7 @@
     <string name="password_to_show">Şîfra nîşandanê</string>
     <string name="hidden_profile_password">Şîfra profîla veşartî</string>
     <string name="you_can_use_markdown_to_format_messages__prompt">Tu karî markdownê bişuxulînî ji bo formatkirina mesajan:</string>
-    <string name="onboarding_conditions_by_using_you_agree">Bi şuxulandina SimpleX Chatê tu qebûl dikî ku tu:\n- di komên vekirî tenê muhtewaya qanûnî bişînî.\n- hurmeta karberên dî bigirî – spam çênabe.</string>
+    <string name="onboarding_conditions_by_using_you_agree">Bi şuxulandina NOXê tu qebûl dikî ku tu:\n- di komên vekirî tenê muhtewaya qanûnî bişînî.\n- hurmeta karberên dî bigirî – spam çênabe.</string>
     <string name="open_verb">Veke</string>
     <string name="call_connection_via_relay">bi riya relayê</string>
     <string name="icon_descr_video_off">Vidyo girtî</string>
@@ -830,7 +830,7 @@
     <string name="feature_roles_owners">xwedî</string>
     <string name="relay_conn_status_removed">derxistî</string>
     <string name="relay_status_rejected">redkirî</string>
-    <string name="tray_tooltip">SimpleX</string>
+    <string name="tray_tooltip">NOX</string>
     <string name="thousand_abbreviation">hez.</string>
     <string name="connect_plan_you_are_member">Tu endamek î</string>
     <string name="deleted_description">jêbirî</string>

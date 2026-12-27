@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="auth_device_authentication_is_disabled_turning_off">Uwierzytelnianie urządzenia jest wyłączone. Wyłączanie blokady SimpleX.</string>
-    <string name="auth_device_authentication_is_not_enabled_you_can_turn_on_in_settings_once_enabled">Uwierzytelnianie urządzenia nie jest włączone. Możesz włączyć blokadę SimpleX w Ustawieniach po włączeniu uwierzytelniania urządzenia.</string>
+    <string name="auth_device_authentication_is_disabled_turning_off">Uwierzytelnianie urządzenia jest wyłączone. Wyłączanie blokady NOX.</string>
+    <string name="auth_device_authentication_is_not_enabled_you_can_turn_on_in_settings_once_enabled">Uwierzytelnianie urządzenia nie jest włączone. Możesz włączyć blokadę NOX w Ustawieniach po włączeniu uwierzytelniania urządzenia.</string>
     <string name="direct_messages">Bezpośrednie wiadomości</string>
     <string name="server_connected">połączony</string>
     <string name="server_connecting">łączenie</string>
@@ -27,7 +27,7 @@
     <string name="trying_to_connect_to_server_to_receive_messages">Próba połączenia z serwerem, który służył do odbierania wiadomości z tego połączenia.</string>
     <string name="error_connecting_to_server_to_receive_messages">Próbowanie połączenia z serwerem używanym do odbierania wiadomości od tego kontaktu (błąd: %1$s).</string>
     <string name="unknown_message_format">nieznany format wiadomości</string>
-    <string name="app_name" translatable="false">SimpleX</string>
+    <string name="app_name" translatable="false">NOX</string>
     <string name="sender_you_pronoun">Ty</string>
     <string name="connected_to_server_to_receive_messages_from_contact">Jesteś połączony z serwerem, który służył do odbierania wiadomości z tego połączenia.</string>
     <string name="profile_will_be_sent_to_contact_sending_link">Twój profil zostanie wysłany do kontaktu, od którego otrzymałeś ten link.</string>
@@ -96,8 +96,8 @@
     <string name="settings_notifications_mode_title">Usługa powiadomień</string>
     <string name="notifications_mode_off">Działa, gdy aplikacja jest otwarta</string>
     <string name="settings_notification_preview_mode_title">Pokaż podgląd</string>
-    <string name="ntf_channel_calls">Połączenia SimpleX Chat</string>
-    <string name="ntf_channel_messages">Wiadomości SimpleX Chat</string>
+    <string name="ntf_channel_calls">Połączenia NOX</string>
+    <string name="ntf_channel_messages">Wiadomości NOX</string>
     <string name="notifications_mode_periodic">Uruchamia się okresowo</string>
     <string name="notification_contact_connected">Połączony</string>
     <string name="notification_preview_somebody">Kontakt ukryty:</string>
@@ -107,13 +107,13 @@
     <string name="notification_preview_new_message">nowa wiadomość</string>
     <string name="notification_preview_mode_message_desc">Pokaż kontakt i wiadomość</string>
     <string name="notification_preview_mode_contact_desc">Pokaż tylko kontakt</string>
-    <string name="la_notice_title_simplex_lock">Blokada SimpleX</string>
-    <string name="la_notice_to_protect_your_information_turn_on_simplex_lock_you_will_be_prompted_to_complete_authentication_before_this_feature_is_enabled">Aby chronić swoje informacje, włącz funkcję blokady SimpleX. \nPrzed włączeniem tej funkcji zostanie wyświetlony monit uwierzytelniania.</string>
+    <string name="la_notice_title_simplex_lock">Blokada NOX</string>
+    <string name="la_notice_to_protect_your_information_turn_on_simplex_lock_you_will_be_prompted_to_complete_authentication_before_this_feature_is_enabled">Aby chronić swoje informacje, włącz funkcję blokady NOX. \nPrzed włączeniem tej funkcji zostanie wyświetlony monit uwierzytelniania.</string>
     <string name="la_notice_turn_on">Włącz</string>
-    <string name="auth_disable_simplex_lock">Wyłącz blokadę SimpleX</string>
-    <string name="auth_enable_simplex_lock">Włącz blokadę SimpleX</string>
+    <string name="auth_disable_simplex_lock">Wyłącz blokadę NOX</string>
+    <string name="auth_enable_simplex_lock">Włącz blokadę NOX</string>
     <string name="auth_log_in_using_credential">Zaloguj się przy użyciu swoich poświadczeń</string>
-    <string name="auth_simplex_lock_turned_on">Blokada SimpleX włączona</string>
+    <string name="auth_simplex_lock_turned_on">Blokada NOX włączona</string>
     <string name="auth_unlock">Odblokuj</string>
     <string name="auth_you_will_be_required_to_authenticate_when_you_start_or_resume">Uwierzytelnienie będzie wymagane przy uruchamianiu lub wznawianiu aplikacji po 30 sekundach w tle.</string>
     <string name="message_delivery_error_title">Błąd dostarczenia wiadomości</string>
@@ -276,7 +276,7 @@
     <string name="is_verified">%s jest zweryfikowany</string>
     <string name="this_string_is_not_a_connection_link">Ten ciąg nie jest linkiem połączenia!</string>
     <string name="icon_descr_address">Adres SimpleX</string>
-    <string name="image_descr_simplex_logo">Logo SimpleX</string>
+    <string name="image_descr_simplex_logo">Logo NOX</string>
     <string name="you_will_be_connected_when_group_host_device_is_online">Zostaniesz połączony do grupy, gdy urządzenie gospodarza grupy będzie online, proszę czekać lub sprawdzić później!</string>
     <string name="you_will_be_connected_when_your_contacts_device_is_online">Zostaniesz połączony, gdy urządzenie Twojego kontaktu będzie online, proszę czekać lub sprawdzić później!</string>
     <string name="smp_servers_add">Dodaj serwer</string>
@@ -301,7 +301,7 @@
     <string name="chat_with_the_founder">Wyślij pytania i pomysły</string>
     <string name="send_us_an_email">Wyślij do nas email</string>
     <string name="smp_servers_test_failed">Test serwera nie powiódł się!</string>
-    <string name="chat_lock">Blokada SimpleX</string>
+    <string name="chat_lock">Blokada NOX</string>
     <string name="is_not_verified">%s nie jest zweryfikowany</string>
     <string name="star_on_github">Daj gwiazdkę na GitHub</string>
     <string name="smp_servers_test_server">Przetestuj serwer</string>
@@ -445,7 +445,7 @@
     <string name="icon_descr_call_missed">Nieodebrane połączenie</string>
     <string name="status_no_e2e_encryption">brak szyfrowania e2e</string>
     <string name="open_verb">Otwórz</string>
-    <string name="open_simplex_chat_to_accept_call">Otwórz SimpleX Chat, aby przyjąć połączenie.</string>
+    <string name="open_simplex_chat_to_accept_call">Otwórz NOX, aby przyjąć połączenie.</string>
     <string name="call_connection_peer_to_peer">peer-to-peer</string>
     <string name="icon_descr_call_pending_sent">Oczekujące połączenie</string>
     <string name="icon_descr_call_rejected">Odrzucone połączenie</string>
@@ -906,7 +906,7 @@
     <string name="how_to_use_your_servers">Jak korzystać z Twoich serwerów</string>
     <string name="if_you_choose_to_reject_the_sender_will_not_be_notified">Jeśli odrzucisz nadawca NIE zostanie powiadomiony.</string>
     <string name="description_via_contact_address_link_incognito">incognito poprzez link adresu kontaktowego</string>
-    <string name="if_you_received_simplex_invitation_link_you_can_open_in_browser">Jeśli otrzymałeś link do zaproszenia SimpleX Chat, możesz go otworzyć w swojej przeglądarce:</string>
+    <string name="if_you_received_simplex_invitation_link_you_can_open_in_browser">Jeśli otrzymałeś link do zaproszenia NOX, możesz go otworzyć w swojej przeglądarce:</string>
     <string name="import_database_question">Zaimportować bazę danych czatu?</string>
     <string name="incognito_info_protects">Tryb incognito chroni Twoją prywatność używając nowego losowego profilu dla każdego kontaktu.</string>
     <string name="conn_level_desc_indirect">pośrednie (%1$s)</string>
@@ -936,12 +936,12 @@
     <string name="simplex_link_contact">Adres kontaktowy SimpleX</string>
     <string name="stop_chat_to_export_import_or_delete_chat_database">Zatrzymaj czat, aby wyeksportować, zaimportować lub usunąć bazę danych czatu. Podczas zatrzymania chatu nie będzie można odbierać ani wysyłać wiadomości.</string>
     <string name="smp_servers_test_some_failed">Niektóre serwery nie przeszły testu:</string>
-    <string name="thank_you_for_installing_simplex">Dziękujemy za zainstalowanie SimpleX Chat!</string>
+    <string name="thank_you_for_installing_simplex">Dziękujemy za zainstalowanie NOX!</string>
     <string name="moderate_message_will_be_marked_warning">Wiadomość zostanie oznaczona jako zmoderowana dla wszystkich członków.</string>
     <string name="member_role_will_be_changed_with_notification">Rola zostanie zmieniona na %s. Wszyscy w grupie zostaną powiadomieni.</string>
     <string name="delete_files_and_media_desc">Tego działania nie można cofnąć - wszystkie odebrane i wysłane pliki oraz media zostaną usunięte. Obrazy o niskiej rozdzielczości pozostaną.</string>
     <string name="switch_receiving_address_desc">Adres odbiorczy zostanie zmieniony na inny serwer. Zmiana adresu zostanie zakończona gdy nadawca będzie online.</string>
-    <string name="to_preserve_privacy_simplex_has_background_service_instead_of_push_notifications_it_uses_a_few_pc_battery"><![CDATA[Aby poprawić prywatność, <b>SimpleX działa w tle</b> zamiast korzystać z powiadomień push.]]></string>
+    <string name="to_preserve_privacy_simplex_has_background_service_instead_of_push_notifications_it_uses_a_few_pc_battery"><![CDATA[Aby poprawić prywatność, <b>NOX działa w tle</b> zamiast korzystać z powiadomień push.]]></string>
     <string name="to_verify_compare">Aby zweryfikować szyfrowanie end-to-end z Twoim kontaktem porównaj (lub zeskanuj) kod na waszych urządzeniach.</string>
     <string name="smp_servers_use_server_for_new_conn">Użyj dla nowych połączeń</string>
     <string name="connection_error_auth_desc">O ile Twój kontakt nie usunął połączenia lub ten link był już użyty, może to być błąd - zgłoś go. \nAby się połączyć, poproś Twój kontakt o utworzenie kolejnego linku połączenia i sprawdź, czy masz stabilne połączenie z siecią.</string>
@@ -950,10 +950,10 @@
     <string name="network_use_onion_hosts_prefer">Gdy dostępny</string>
     <string name="v4_2_auto_accept_contact_requests_desc">Z opcjonalną wiadomością powitalną.</string>
     <string name="group_info_section_title_num_members">%1$s CZŁONKÓW</string>
-    <string name="simplex_service_notification_title">serwis SimpleX Chat</string>
+    <string name="simplex_service_notification_title">serwis NOX</string>
     <string name="contact_wants_to_connect_via_call">%1$s chce się z Tobą połączyć przez</string>
     <string name="you_are_already_connected_to_vName_via_this_link">Jesteś już połączony z %1$s.</string>
-    <string name="you_can_connect_to_simplex_chat_founder"><![CDATA[Możesz <font color="#0088ff">połączyć się z deweloperami SimpleX Chat aby zadać wszelkie pytania i otrzymywać aktualizacje</font>.]]></string>
+    <string name="you_can_connect_to_simplex_chat_founder"><![CDATA[Możesz <font color="#0088ff">połączyć się z deweloperami NOX aby zadać wszelkie pytania i otrzymywać aktualizacje</font>.]]></string>
     <string name="you_can_share_group_link_anybody_will_be_able_to_connect">Możesz udostępnić link lub kod QR - każdy będzie mógł dołączyć do grupy. Nie stracisz członków grupy, jeśli później ją usuniesz.</string>
     <string name="you_must_use_the_most_recent_version_of_database">Musisz używać najnowszej wersji bazy danych czatu TYLKO na jednym urządzeniu, w przeciwnym razie możesz przestać otrzymywać wiadomości od niektórych kontaktów.</string>
     <string name="you_can_start_chat_via_setting_or_by_restarting_the_app">Możesz rozpocząć czat poprzez Ustawienia aplikacji / Bazę danych lub poprzez ponowne uruchomienie aplikacji.</string>
@@ -979,7 +979,7 @@
     <string name="network_socks_toggle_use_socks_proxy">Użyj proxy SOCKS</string>
     <string name="la_auth_failed">Uwierzytelnianie nie powiodło się</string>
     <string name="la_lock_mode_passcode">Wpis pinu</string>
-    <string name="la_lock_mode">Tryb blokady SimpleX</string>
+    <string name="la_lock_mode">Tryb blokady NOX</string>
     <string name="la_lock_mode_system">Uwierzytelnianie systemu</string>
     <string name="la_could_not_be_verified">Nie można zweryfikować użytkownika; proszę spróbować ponownie.</string>
     <string name="la_change_app_passcode">Zmień pin</string>
@@ -988,8 +988,8 @@
     <string name="la_seconds">%d sekund</string>
     <string name="la_enter_app_passcode">Wprowadź Pin</string>
     <string name="la_no_app_password">Brak pinu aplikacji</string>
-    <string name="lock_not_enabled">Blokada SimpleX wyłączona!</string>
-    <string name="you_can_turn_on_lock">Możesz włączyć blokadę SimpleX poprzez Ustawienia.</string>
+    <string name="lock_not_enabled">Blokada NOX wyłączona!</string>
+    <string name="you_can_turn_on_lock">Możesz włączyć blokadę NOX poprzez Ustawienia.</string>
     <string name="enable_lock">Włącz blokadę</string>
     <string name="authentication_cancelled">Uwierzytelnianie anulowane</string>
     <string name="confirm_passcode">Potwierdź pin</string>
@@ -1064,9 +1064,9 @@
     <string name="save_settings_question">Zapisać ustawienia?</string>
     <string name="stop_sharing">Przestań udostępniać</string>
     <string name="continue_to_next_step">Kontynuuj</string>
-    <string name="email_invite_body">Cześć! \nPołącz się ze mną za pomocą SimpleX Chat: %s</string>
+    <string name="email_invite_body">Cześć! \nPołącz się ze mną za pomocą NOX: %s</string>
     <string name="invite_friends">Zaproś znajomych</string>
-    <string name="email_invite_subject">Porozmawiajmy w SimpleX Chat</string>
+    <string name="email_invite_subject">Porozmawiajmy w NOX</string>
     <string name="group_welcome_preview">Podgląd</string>
     <string name="opening_database">Otwieranie bazy danych…</string>
     <string name="error_setting_address">Błąd ustawiania adresu</string>
@@ -1270,7 +1270,7 @@
     <string name="disable_notifications_button">Wyłącz powiadomienia</string>
     <string name="turn_off_system_restriction_button">Otwórz ustawienia aplikacji</string>
     <string name="system_restricted_background_in_call_title">Brak rozmów w tle</string>
-    <string name="system_restricted_background_desc">SimpleX nie może działać w tle. Otrzymasz powiadomienia gdy aplikacja jest uruchomiona.</string>
+    <string name="system_restricted_background_desc">NOX nie może działać w tle. Otrzymasz powiadomienia gdy aplikacja jest uruchomiona.</string>
     <string name="connect__a_new_random_profile_will_be_shared">Nowy losowy profil zostanie udostępniony.</string>
     <string name="connect__your_profile_will_be_shared">Twój profil %1$s zostanie udostępniony.</string>
     <string name="system_restricted_background_in_call_desc">Aplikacja może zostać zamknięta po 1 minucie w tle.</string>
@@ -2117,7 +2117,7 @@
     <string name="chat_banner_bot">Bot</string>
     <string name="both_you_and_your_contact_can_send_files">Ty i twój kontakt możecie wysyłać pliki i media.</string>
     <string name="chat_banner_business_connection">Kontakt służbowy</string>
-    <string name="onboarding_conditions_by_using_you_agree">Uzywając SimpleX Chat zgadzasz się na:\n- wysyłanie tylko prawnie dopuszczonych treści na publicznych grupach.\n- szanowanie innych użytkowników - nie wysyłanie SPAM-u</string>
+    <string name="onboarding_conditions_by_using_you_agree">Uzywając NOX zgadzasz się na:\n- wysyłanie tylko prawnie dopuszczonych treści na publicznych grupach.\n- szanowanie innych użytkowników - nie wysyłanie SPAM-u</string>
     <string name="context_user_picker_cant_change_profile_alert_title">Nie mogę zmienić profilu</string>
     <string name="cant_send_message_generic">nie mogę wysłać wiadomości</string>
     <string name="v6_4_1_new_interface_languages">4 nowe języki interfejsu</string>

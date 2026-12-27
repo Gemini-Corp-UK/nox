@@ -1152,7 +1152,7 @@
     <string name="icon_descr_help">pomoc</string>
     <string name="settings_section_title_help">Pomoc</string>
     <string name="help_and_support">Pomoc a podpora</string>
-    <string name="email_invite_body">Ahoj!\nSpoj sa so mnou cez SimpleX Chat: %s</string>
+    <string name="email_invite_body">Ahoj!\nSpoj sa so mnou cez NOX: %s</string>
     <string name="notification_preview_mode_hidden">Skryté</string>
     <string name="hide_notification">Skryť</string>
     <string name="hide_verb">Skryť</string>
@@ -1377,14 +1377,14 @@
     <string name="open_external_link_title">Otvoriť externý odkaz?</string>
     <string name="privacy_chat_list_open_full_web_link">Otvoriť celý odkaz</string>
     <string name="permissions_open_settings">Otvoriť nastavenia</string>
-    <string name="open_simplex_chat_to_accept_call">Otvorte SimpleX Chat na prijatie hovoru</string>
+    <string name="open_simplex_chat_to_accept_call">Otvorte NOX na prijatie hovoru</string>
     <string name="privacy_chat_list_open_web_link_question">Otvoriť webový odkaz?</string>
     <string name="open_with_app">Otvoriť pomocou %s</string>
     <string name="or_scan_qr_code">Alebo naskenovať QR kód</string>
     <string name="or_paste_archive_link">Alebo vložiť odkaz archívu</string>
     <string name="file_error">Chyba súboru</string>
     <string name="if_you_cant_meet_in_person">Ak sa nemôžte stretnúť osobne, ukážte QR kód vo video hovore, alebo zdieľajte odkaz.</string>
-    <string name="if_you_received_simplex_invitation_link_you_can_open_in_browser">Ak ste dostali SimpleX Chat pozvánku, môžete ju otvoriť v prehliadači:</string>
+    <string name="if_you_received_simplex_invitation_link_you_can_open_in_browser">Ak ste dostali NOX pozvánku, môžete ju otvoriť v prehliadači:</string>
     <string name="incorrect_code">Nesprávny bezpečnostný kód</string>
     <string name="theme_colors_section_title">Farby rozhrania</string>
     <string name="custom_time_unit_months">mesiacov</string>
