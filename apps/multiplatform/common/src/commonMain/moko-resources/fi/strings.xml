@@ -184,7 +184,7 @@
     <string name="configure_ICE_servers">Määritä ICE-palvelimet</string>
     <string name="add_address_to_your_profile">Lisää osoite profiiliisi, jotta kontaktisi voivat jakaa sen muiden kanssa. Profiilipäivitys lähetetään kontakteillesi.</string>
     <string name="all_your_contacts_will_remain_connected_update_sent">Kaikki kontaktisi pysyvät yhteydessä. Profiilipäivitys lähetetään kontakteillesi.</string>
-    <string name="create_simplex_address">Luo SimpleX-osoite</string>
+    <string name="create_simplex_address">Luo NOX-osoite</string>
     <string name="accept_call_on_lock_screen">Hyväksy</string>
     <string name="settings_audio_video_calls">Ääni- ja videopuhelut</string>
     <string name="call_on_lock_screen">Puhelut lukitusnäytöllä:</string>
@@ -196,7 +196,7 @@
     <string name="connection_local_display_name">yhteys %1$d</string>
     <string name="smp_server_test_compare_file">Vertaa tiedostoa</string>
     <string name="alert_title_contact_connection_pending">Kontaktia ei ole vielä yhdistetty!</string>
-    <string name="learn_more_about_address">Tietoja SimpleX osoitteesta</string>
+    <string name="learn_more_about_address">Tietoja NOX osoitteesta</string>
     <string name="chat_console">Keskustelukonsoli</string>
     <string name="contribute">Osallistu</string>
     <string name="appearance_settings">Ulkonäkö</string>
@@ -605,8 +605,8 @@
     <string name="image_descr_profile_image">profiilikuva</string>
     <string name="reject">Hylkää</string>
     <string name="set_passcode">Aseta pääsykoodi</string>
-    <string name="simplex_link_mode">SimpleX-linkit</string>
-    <string name="simplex_link_mode_browser_warning">Linkin avaaminen selaimessa voi heikentää yhteyden yksityisyyttä ja turvallisuutta. Epäluotetut SimpleX-linkit näkyvät punaisina.</string>
+    <string name="simplex_link_mode">NOX-linkit</string>
+    <string name="simplex_link_mode_browser_warning">Linkin avaaminen selaimessa voi heikentää yhteyden yksityisyyttä ja turvallisuutta. Epäluotetut NOX-linkit näkyvät punaisina.</string>
     <string name="sender_cancelled_file_transfer">Lähettäjä peruutti tiedoston siirron.</string>
     <string name="periodic_notifications">Säännölliset ilmoitukset</string>
     <string name="simplex_service_notification_text">Viestejä vastaanotetaan…</string>
@@ -764,9 +764,9 @@
     <string name="sending_files_not_yet_supported">tiedostojen lähettämistä ei vielä tueta</string>
     <string name="live">LIVE</string>
     <string name="moderated_description">moderoitu</string>
-    <string name="simplex_link_contact">SimpleX-yhteystiedot</string>
-    <string name="simplex_link_group">SimpleX-ryhmän linkki</string>
-    <string name="simplex_link_invitation">SimpleX-kertakutsu</string>
+    <string name="simplex_link_contact">NOX-yhteystiedot</string>
+    <string name="simplex_link_group">NOX-ryhmän linkki</string>
+    <string name="simplex_link_invitation">NOX-kertakutsu</string>
     <string name="contact_developers">Päivitä sovellus ja ota yhteyttä kehittäjiin.</string>
     <string name="network_error_desc">Tarkista verkkoyhteytesi %1$s ja yritä uudelleen.</string>
     <string name="error_smp_test_server_auth">Palvelin vaatii valtuutuksen jonojen luomiseen, tarkista salasana</string>
@@ -779,9 +779,9 @@
     <string name="connection_you_accepted_will_be_cancelled">Hyväksymäsi yhteys peruuntuu!</string>
     <string name="read_more_in_user_guide_with_link"><![CDATA[Lue lisää <font color="#0088ff">Käyttöoppaasta</font>.]]></string>
     <string name="mark_code_verified">Merkitse vahvistetuksi</string>
-    <string name="simplex_address">SimpleX-osoite</string>
+    <string name="simplex_address">NOX-osoite</string>
     <string name="chat_with_the_founder">Lähetä kysymyksiä ja ideoita</string>
-    <string name="chat_lock">Simplex Lock</string>
+    <string name="chat_lock">NOX Lock</string>
     <string name="is_not_verified">%s ei ole vahvistettu</string>
     <string name="smp_servers_test_server">Testipalvelin</string>
     <string name="smp_servers_test_servers">Testipalvelimet</string>
@@ -940,7 +940,7 @@
     <string name="muted_when_inactive">Mykistetty ei-aktiivisena!</string>
     <string name="chat_preferences_off">pois</string>
     <string name="chat_preferences_on">päällä</string>
-    <string name="theme_simplex">SimpleX</string>
+    <string name="theme_simplex">Blue</string>
     <string name="language_system">Järjestelmä</string>
     <string name="tap_to_activate_profile">Aktivoi profiili napauttamalla.</string>
     <string name="feature_off">pois</string>
@@ -1102,7 +1102,7 @@
     <string name="you_can_turn_on_lock">Voit ottaa NOX Lockin käyttöön Asetusten kautta.</string>
     <string name="icon_descr_received_msg_status_unread">lukematon</string>
     <string name="image_descr_simplex_logo">NOX Logo</string>
-    <string name="icon_descr_simplex_team">SimpleX Tiimi</string>
+    <string name="icon_descr_simplex_team">NOX Tiimi</string>
     <string name="your_chat_profiles">Keskusteluprofiilisi</string>
     <string name="smp_server_test_upload_file">Lataa tiedosto</string>
     <string name="to_preserve_privacy_simplex_has_background_service_instead_of_push_notifications_it_uses_a_few_pc_battery"><![CDATA[Yksityisyytesi säilyttämiseksi sovelluksessa on push-ilmoitusten sijaan <b>NOX-taustapalvelu</b> – se kuluttaa muutaman prosentin akusta päivässä.]]></string>
@@ -1121,7 +1121,7 @@
     <string name="you_will_be_connected_when_group_host_device_is_online">Sinut yhdistetään ryhmään, kun ryhmän isännän laite on online-tilassa, odota tai tarkista myöhemmin!</string>
     <string name="you_will_be_connected_when_your_connection_request_is_accepted">Sinut yhdistetään, kun yhteyspyyntösi on hyväksytty, odota tai tarkista myöhemmin!</string>
     <string name="you_will_be_connected_when_your_contacts_device_is_online">Sinut yhdistetään, kun kontaktisi laite on online-tilassa, odota tai tarkista myöhemmin!</string>
-    <string name="your_simplex_contact_address">SimpleX-osoitteesi</string>
+    <string name="your_simplex_contact_address">NOX-osoitteesi</string>
     <string name="smp_servers_use_server_for_new_conn">Käytä uusiin yhteyksiin</string>
     <string name="network_socks_toggle_use_socks_proxy">Käytä SOCKS-välityspalvelinta</string>
     <string name="network_session_mode_transport_isolation">Kuljetuksen eristäminen</string>
@@ -1142,7 +1142,7 @@
     <string name="you_invited_a_contact">Kutsuit kontaktisi</string>
     <string name="call_connection_via_relay">releellä</string>
     <string name="database_downgrade_warning">Varoitus: saatat menettää joitain tietoja!</string>
-    <string name="icon_descr_address">SimpleX Osoite</string>
+    <string name="icon_descr_address">NOX Osoite</string>
     <string name="callstate_waiting_for_answer">odottaa vastaamista…</string>
     <string name="callstate_waiting_for_confirmation">odottaa vahvistusta…</string>
     <string name="alert_text_decryption_error_too_many_skipped">%1$d viestit ohitettu.</string>
@@ -1305,10 +1305,10 @@
     <string name="session_code">Istuntokoodi</string>
     <string name="migrate_from_device_verify_database_passphrase">Vahvista tietokannan tunnuslause</string>
     <string name="connect_plan_this_is_your_link_for_group_vName"><![CDATA[Tämä on linkkisi ryhmään <b>%1$s</b>!]]></string>
-    <string name="connect_plan_this_is_your_own_simplex_address">Tämä on oma SimpleX-osoitteesi!</string>
+    <string name="connect_plan_this_is_your_own_simplex_address">Tämä on oma NOX-osoitteesi!</string>
     <string name="migrate_from_device_verify_passphrase">Vahvista tunnuslause</string>
     <string name="connect_plan_you_are_already_in_group_vName"><![CDATA[Olet jo ryhmässä <b>%1$s</b>.]]></string>
-    <string name="allow_to_send_simplex_links">Salli SimpleX-linkkien lähettäminen.</string>
+    <string name="allow_to_send_simplex_links">Salli NOX-linkkien lähettäminen.</string>
     <string name="add_contact_tab">Lisää kontakti</string>
     <string name="or_show_this_qr_code">Tai näytä tämä koodi</string>
     <string name="migrate_to_device_download_failed">Lataus epäonnistui</string>
@@ -1346,10 +1346,10 @@
     <string name="verify_connections">Vahvista yhteydet</string>
     <string name="theme_destination_app_theme">Sovelluksen teema</string>
     <string name="chat_theme_apply_to_all_modes">Kaikki väritilat</string>
-    <string name="group_members_can_send_simplex_links">Ryhmäjäsenet voivat lähettää SimpleX-linkkejä.</string>
+    <string name="group_members_can_send_simplex_links">Ryhmäjäsenet voivat lähettää NOX-linkkejä.</string>
     <string name="new_desktop"><![CDATA[<i>(uusi)</i>]]></string>
     <string name="cannot_share_message_alert_title">VIestiä ei voi lähettää</string>
-    <string name="simplex_links_not_allowed">SimpleX-linkit eivät ole sallittuja</string>
+    <string name="simplex_links_not_allowed">NOX-linkit eivät ole sallittuja</string>
     <string name="loading_remote_file_title">Ladataan tiedostoa</string>
     <string name="clear_note_folder_warning">Kaikki viestit poistetaan - tätä ei voi perua!</string>
     <string name="invalid_name">Virheellinen nimi!</string>
@@ -1400,7 +1400,7 @@
     <string name="settings_section_title_profile_images">Profiilikuvat</string>
     <string name="group_member_status_unknown_short">tuntematon</string>
     <string name="remove_member_button">Poista jäsen</string>
-    <string name="simplex_links">SimpleX-linkit</string>
+    <string name="simplex_links">NOX-linkit</string>
     <string name="v5_6_quantum_resistant_encryption">Kvanttiturvallinen salaus</string>
     <string name="v5_7_network">Verkon hallinta</string>
     <string name="enter_this_device_name">Kirjoita tämän laitteen nimi…</string>

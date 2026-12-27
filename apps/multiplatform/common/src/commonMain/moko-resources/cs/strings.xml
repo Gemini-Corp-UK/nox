@@ -105,15 +105,15 @@
     <string name="description_via_contact_address_link_incognito">inkognito přes odkaz</string>
     <string name="description_via_one_time_link">jednorázovým odkazem</string>
     <string name="description_via_one_time_link_incognito">inkognito jednorázovým odkazem</string>
-    <string name="simplex_link_contact">SimpleX adresa</string>
-    <string name="simplex_link_invitation">Jednorázová pozvánka SimpleX</string>
-    <string name="simplex_link_group">Skupinový odkaz SimpleX</string>
+    <string name="simplex_link_contact">NOX adresa</string>
+    <string name="simplex_link_invitation">Jednorázová pozvánka NOX</string>
+    <string name="simplex_link_group">Skupinový odkaz NOX</string>
     <string name="simplex_link_connection">prostřednictvím %1$s</string>
-    <string name="simplex_link_mode">Odkazy na SimpleX</string>
+    <string name="simplex_link_mode">Odkazy na NOX</string>
     <string name="simplex_link_mode_description">Popis</string>
     <string name="simplex_link_mode_full">Úplný odkaz</string>
     <string name="simplex_link_mode_browser">Prostřednictvím prohlížeče</string>
-    <string name="simplex_link_mode_browser_warning">Otevření odkazu v prohlížeči může snížit soukromí a bezpečnost připojení. Nedůvěryhodné odkazy SimpleX budou červené.</string>
+    <string name="simplex_link_mode_browser_warning">Otevření odkazu v prohlížeči může snížit soukromí a bezpečnost připojení. Nedůvěryhodné odkazy NOX budou červené.</string>
     <string name="error_setting_network_config">Chyba změny konfigurace sítě</string>
     <string name="failed_to_parse_chat_title">Nepodařilo se načíst chat</string>
     <string name="failed_to_parse_chats_title">Nepodařilo se načíst chaty</string>
@@ -196,8 +196,8 @@
     <string name="contact_you_shared_link_with_wont_be_able_to_connect">Kontakt, se kterým jste tento odkaz sdíleli, se NEBUDE moci připojit!</string>
     <string name="connection_you_accepted_will_be_cancelled">Připojení, které jste přijali, bude zrušeno!</string>
     <string name="icon_descr_help">help</string>
-    <string name="icon_descr_simplex_team">SimpleX Tým</string>
-    <string name="icon_descr_address">SimpleX Adresa</string>
+    <string name="icon_descr_simplex_team">NOX Tým</string>
+    <string name="icon_descr_address">NOX Adresa</string>
     <string name="you_will_be_connected_when_group_host_device_is_online">Ke skupině budete připojeni, až bude zařízení hostitele skupiny online, vyčkejte prosím nebo se podívejte později!</string>
     <string name="you_will_be_connected_when_your_connection_request_is_accepted">Budete připojeni, jakmile bude vaše žádost o připojení přijata, vyčkejte prosím nebo se podívejte později!</string>
     <string name="connection_request_sent">Požadavek na připojení byl odeslán!</string>
@@ -355,7 +355,7 @@
     <string name="clear_verification">Jasné ověření</string>
     <string name="to_verify_compare">Chcete-li ověřit koncové šifrování u svého kontaktu, porovnejte (nebo naskenujte) kód na svých zařízeních.</string>
     <string name="your_settings">Vaše nastavení</string>
-    <string name="your_simplex_contact_address">Vaše SimpleX adresa</string>
+    <string name="your_simplex_contact_address">Vaše NOX adresa</string>
     <string name="database_passphrase_and_export">Přístupová fráze k databázi a export</string>
     <string name="your_chat_profiles">Profily chatu</string>
     <string name="chat_with_the_founder">Zaslat otázky a nápady</string>
@@ -1039,7 +1039,7 @@
     <string name="stop_file__action">Zastavit soubor</string>
     <string name="stop_snd_file__title">Zastavit odesílání souboru?</string>
     <string name="stop_rcv_file__title">Zastavit příjem souboru?</string>
-    <string name="learn_more_about_address">O adrese SimpleX</string>
+    <string name="learn_more_about_address">O adrese NOX</string>
     <string name="one_time_link_short">Jednorázový odkaz</string>
     <string name="message_reactions">Reakce na zprávy</string>
     <string name="send_disappearing_message_send">Poslat</string>
@@ -1087,7 +1087,7 @@
     <string name="current_version_timestamp">%s (aktuálně)</string>
     <string name="dark_theme">Tmavý motiv</string>
     <string name="import_theme">Import motivu</string>
-    <string name="theme_simplex">SimpleX</string>
+    <string name="theme_simplex">Blue</string>
     <string name="export_theme">Export motivu</string>
     <string name="color_sent_message">Poslaná zpráva</string>
     <string name="color_title">Titul</string>
@@ -1107,13 +1107,13 @@
     <string name="error_setting_address">Chyba nastavení adresy</string>
     <string name="scan_qr_to_connect_to_contact">Pro připojení může váš kontakt naskenovat QR kód, nebo použít odkaz v aplikaci.</string>
     <string name="read_more_in_user_guide_with_link"><![CDATA[Přečtěte si více v <font color="#0088ff">Uživatelské příručce</font>.]]></string>
-    <string name="simplex_address">Adresa SimpleX</string>
+    <string name="simplex_address">Adresa NOX</string>
     <string name="theme_colors_section_title">Barvy motivu</string>
     <string name="customize_theme_title">Přizpůsobit motiv</string>
     <string name="profile_update_will_be_sent_to_contacts">Aktualizace profilu bude zaslána vašim kontaktům.</string>
     <string name="share_address_with_contacts_question">Sdílet adresu s kontakty?</string>
     <string name="stop_sharing_address">Přestat sdílet adresu?</string>
-    <string name="save_auto_accept_settings">Uložit nastavení SimpleX adresy</string>
+    <string name="save_auto_accept_settings">Uložit nastavení NOX adresy</string>
     <string name="stop_sharing">Přestat sdílet</string>
     <string name="auto_accept_contact">Automaticky přijmout</string>
     <string name="email_invite_body">Ahoj! \nSpojte se se mnou přes NOX: %s</string>
@@ -1141,7 +1141,7 @@
     <string name="address_section_title">Adresa</string>
     <string name="allow_message_reactions">Povolit reakce na zprávy.</string>
     <string name="allow_message_reactions_only_if">Povolit reakce na zprávy, pokud je váš kontakt povolí.</string>
-    <string name="create_simplex_address">Vytvořit SimpleX adresu</string>
+    <string name="create_simplex_address">Vytvořit NOX adresu</string>
     <string name="continue_to_next_step">Pokračovat</string>
     <string name="enter_welcome_message_optional">Zadat uvítací zprávu... (volitelně)</string>
     <string name="if_you_cant_meet_in_person">Pokud se nemůžete setkat osobně, zobrazte QR kód ve videohovoru nebo sdílejte odkaz.</string>
@@ -1386,7 +1386,7 @@
     <string name="connected_to_desktop">Připojeno k PC</string>
     <string name="contact_tap_to_connect">Klepněte na Připojit se</string>
     <string name="connect_plan_you_are_already_in_group_vName"><![CDATA[Již jste ve skupině <b>%1$s</b>.]]></string>
-    <string name="connect_plan_this_is_your_own_simplex_address">To je vaše vlastní SimpleX adresa!</string>
+    <string name="connect_plan_this_is_your_own_simplex_address">To je vaše vlastní NOX adresa!</string>
     <string name="loading_remote_file_title">Načítám soubor</string>
     <string name="connecting_to_desktop">Připojuji k PC</string>
     <string name="alert_text_encryption_renegotiation_failed">Opětovné vyjednávání šifrování selhalo.</string>
@@ -1437,7 +1437,7 @@
     <string name="verify_connection">Ověřit připojení</string>
     <string name="no_connected_mobile">Žádný připojený telefon</string>
     <string name="loading_chats">Nahrávám chat..</string>
-    <string name="search_or_paste_simplex_link">Hledat nebo vložit SimpleX odkaz</string>
+    <string name="search_or_paste_simplex_link">Hledat nebo vložit NOX odkaz</string>
     <string name="camera_not_available">Kamera není k dispozici</string>
     <string name="enable_camera_access">Povolit fotoaparát</string>
     <string name="tap_to_scan">Klepnutím skenovat</string>
@@ -1455,8 +1455,8 @@
     <string name="retry_verb">Zkusit znovu</string>
     <string name="share_this_1_time_link">Sdílejte tento jedorázový odkaz</string>
     <string name="tap_to_paste_link">Klepnutím vložte odkaz</string>
-    <string name="code_you_scanned_is_not_simplex_link_qr_code">Kód který jste naskenovali, není SimpleX QR odkaz.</string>
-    <string name="the_text_you_pasted_is_not_a_link">Text který jste vložili, není SimpleX odkaz.</string>
+    <string name="code_you_scanned_is_not_simplex_link_qr_code">Kód který jste naskenovali, není NOX QR odkaz.</string>
+    <string name="the_text_you_pasted_is_not_a_link">Text který jste vložili, není NOX odkaz.</string>
     <string name="recent_history">Viditelná historie</string>
     <string name="disable_sending_recent_history">Nezasílat historii novým členům.</string>
     <string name="la_app_passcode">Heslo aplikace</string>
@@ -1614,7 +1614,7 @@
     <string name="migrate_to_device_repeat_import">Opakovat import</string>
     <string name="audio_device_bluetooth">Bluetooth</string>
     <string name="settings_section_title_network_connection">Síťové připojení</string>
-    <string name="prohibit_sending_simplex_links">Zákaz odesílání SimpleX odkazů</string>
+    <string name="prohibit_sending_simplex_links">Zákaz odesílání NOX odkazů</string>
     <string name="audio_device_earpiece">Sluchátka</string>
     <string name="audio_device_wired_headphones">Sluchátka</string>
     <string name="audio_device_speaker">Reproduktor</string>
@@ -1623,7 +1623,7 @@
     <string name="v5_7_quantum_resistant_encryption_descr">Bude povoleno v přímém chatu!</string>
     <string name="v5_7_new_interface_languages">Litevské UI</string>
     <string name="v5_7_network_descr">Spolehlivější síťové připojení.</string>
-    <string name="allow_to_send_simplex_links">Povolit odesílat SimpleX odkazy.</string>
+    <string name="allow_to_send_simplex_links">Povolit odesílat NOX odkazy.</string>
     <string name="saved_description">uloženo</string>
     <string name="saved_from">Uloženo z</string>
     <string name="saved_chat_item_info_tab">Uloženo</string>
@@ -1644,7 +1644,7 @@
     <string name="network_type_ethernet">Kabelový ethernet</string>
     <string name="error_showing_desktop_notification">Chyba zobrazení oznámení, kontaktujte vývojáře.</string>
     <string name="files_and_media_not_allowed">Soubory a média nejsou povoleny</string>
-    <string name="simplex_links_not_allowed">SimpleX odkazy jsou zakázány</string>
+    <string name="simplex_links_not_allowed">NOX odkazy jsou zakázány</string>
     <string name="voice_messages_not_allowed">Hlasové zprávy nejsou povoleny</string>
     <string name="conn_event_enabled_pq">kvantům odolné e2e šifrování</string>
     <string name="conn_event_disabled_pq">standardní koncové šifrování</string>
@@ -1653,9 +1653,9 @@
     <string name="feature_roles_owners">majitelé</string>
     <string name="settings_section_title_profile_images">Obrázky profilů</string>
     <string name="network_option_rcv_concurrency">Souběžné přijímání</string>
-    <string name="simplex_links">SimpleX odkazy</string>
+    <string name="simplex_links">NOX odkazy</string>
     <string name="feature_enabled_for">Povoleno pro</string>
-    <string name="group_members_can_send_simplex_links">Členové mohou odesílat SimpleX odkazy.</string>
+    <string name="group_members_can_send_simplex_links">Členové mohou odesílat NOX odkazy.</string>
     <string name="v5_7_call_sounds">Zvuky v hovoru</string>
     <string name="v5_7_forward_descr">Zdroje zpráv zůstávají důvěrné.</string>
     <string name="v5_7_network">Správa sítě</string>
@@ -1671,7 +1671,7 @@
     <string name="v5_6_quantum_resistant_encryption">Kvantům odolné šifrování</string>
     <string name="permissions_camera">Kamera</string>
     <string name="permissions_camera_and_record_audio">Kamera a mikrofon</string>
-    <string name="simplex_links_are_prohibited_in_group">SimpleX odkazy jsou zakázány.</string>
+    <string name="simplex_links_are_prohibited_in_group">NOX odkazy jsou zakázány.</string>
     <string name="e2ee_info_no_pq"><![CDATA[Zprávy, soubory a hovory jsou chráněny <b>koncovým šifrováním</b> s dokonalým dopředným utajením, odmítnutím a obnovením po vloupání.]]></string>
     <string name="wallpaper_advanced_settings">Pokročilé nastavení</string>
     <string name="chat_theme_apply_to_all_modes">Všechny barevné režimy</string>
@@ -1808,7 +1808,7 @@
     <string name="servers_info_reconnect_servers_title">Znovu připojit servery?</string>
     <string name="completed">Kompletní</string>
     <string name="secured">Zabezpečeno</string>
-    <string name="error_parsing_uri_desc">Prosím zkontrolujte, že SimpleX odkaz je správný.</string>
+    <string name="error_parsing_uri_desc">Prosím zkontrolujte, že NOX odkaz je správný.</string>
     <string name="error_parsing_uri_title">Chybný odkaz</string>
     <string name="proxy_destination_error_broker_version">Verze cílového serveru %1$s je nekompatibilní s nastavením přeposílajícího serveru %2$s.</string>
     <string name="message_forwarded_title">Zpráva předána</string>
@@ -2139,7 +2139,7 @@
     <string name="v6_0_upgrade_app">Aktualizovat aplikaci automaticky</string>
     <string name="chat_database_exported_not_all_files">Některé soubory nebyly exportovány</string>
     <string name="share_address_publicly">Sdílet adresu veřejně</string>
-    <string name="share_simplex_address_on_social_media">Sdílent SimpleX adresu na sociálních médiích.</string>
+    <string name="share_simplex_address_on_social_media">Sdílent NOX adresu na sociálních médiích.</string>
     <string name="share_1_time_link_with_a_friend">Sdílejte 1 rázový odkaz s přítelem</string>
     <string name="network_socks_proxy">SOCKS Proxy</string>
     <string name="app_check_for_updates_update_available">Dostupná aktualizace: %s</string>
@@ -2162,7 +2162,7 @@
     <string name="max_group_mentions_per_message_reached">Můžete zmínit až %1$s členů ve zprávě!</string>
     <string name="maximum_message_size_reached_forwarding">Musíte kopírovat a snížit velikost zprávy, abyste ji poslali.</string>
     <string name="network_proxy_username">Jméno</string>
-    <string name="simplex_address_or_1_time_link">SimpleX adresa nebo 1 rázový odkaz?</string>
+    <string name="simplex_address_or_1_time_link">NOX adresa nebo 1 rázový odkaz?</string>
     <string name="toolbar_settings">Nastavení</string>
     <string name="save_list">Uložit seznam</string>
     <string name="app_check_for_updates_canceled">Stažení aktualizace zrušeno</string>
@@ -2231,7 +2231,7 @@
     <string name="network_smp_web_port_footer">Použít TCP port %1$s, když není zadán žádný port.</string>
     <string name="remote_ctrl_connection_stopped_identity_desc">Tento odkaz byl použit s jiným mobilním zařízením, vytvořte na počítači nový odkaz.</string>
     <string name="v6_3_mentions_descr">Získejte upozornění, když jste zmíněni.</string>
-    <string name="simplex_address_and_1_time_links_are_safe_to_share">SimpleX adresa a jednorázové odkazy je bezpečné sdílet přes všechny komunikátory.</string>
+    <string name="simplex_address_and_1_time_links_are_safe_to_share">NOX adresa a jednorázové odkazy je bezpečné sdílet přes všechny komunikátory.</string>
     <string name="moderate_messages_will_be_deleted_warning">Zprávy budou smazány pro všechny členy.</string>
     <string name="app_will_ask_to_confirm_unknown_file_servers">Aplikace vyžaduje potvrzení stahování z neznámých serverů (s výjimkou .onion nebo při aktivaci SOCKS proxy).</string>
     <string name="you_need_to_allow_calls">Musíte povolit kontaktům volání, abyste jim mohli zavolat.</string>
@@ -2271,7 +2271,7 @@
     <string name="onboarding_conditions_private_chats_not_accessible">Soukromé konverzace, skupiny a kontakty nejsou přístupné provozovatelům serverů.</string>
     <string name="unsupported_connection_link">Nepodporovaný odkaz k připojení</string>
     <string name="link_requires_newer_app_version_please_upgrade">Tento odkaz vyžaduje novější verzi aplikace. Prosím aktualizujte aplikaci nebo požádejte kontakt o odeslání kompatibilního odkazu.</string>
-    <string name="simplex_link_channel">odkaz SimpleX kanálu</string>
+    <string name="simplex_link_channel">odkaz NOX kanálu</string>
     <string name="full_link_button_text">Úplný odkaz</string>
     <string name="short_link_button_text">Krátký odkaz</string>
     <string name="network_smp_web_port_all">Všechny servery</string>
@@ -2366,7 +2366,7 @@
     <string name="sanitize_links_toggle">Odebrat sledování odkazů</string>
     <string name="v6_4_role_moderator_descr">Odstranit zprávy a blokovat členy.</string>
     <string name="e2ee_info_e2ee"><![CDATA[Zprávy jsou chráněny <b>koncovým šifrováním</b>.]]></string>
-    <string name="simplex_link_relay">adresa SimpleX relé</string>
+    <string name="simplex_link_relay">adresa NOX relé</string>
     <string name="private_routing_no_session">Sezení bez soukromého směrování</string>
     <string name="v6_4_1_new_interface_languages">4 nové jazyky rozhraní</string>
     <string name="accept_contact_request">Přijmout žádost o kontakt</string>
@@ -2401,7 +2401,7 @@
     <string name="share_old_link_alert_button">Sdílení starého odkazu</string>
     <string name="v6_4_1_short_address_share">Sdílet vaši adresu</string>
     <string name="group_short_descr_field">Stručný popis:</string>
-    <string name="v6_4_1_short_address">Krátké SimpleX adresy</string>
+    <string name="v6_4_1_short_address">Krátké NOX adresy</string>
     <string name="chat_banner_connect_to_chat">Klepněte na Připojte se k chatu</string>
     <string name="chat_banner_send_request_to_connect">Klepněte na Připojit k odeslání požadavku</string>
     <string name="chat_banner_connect_to_use_bot">Klepněte na Připojit k použití bota</string>
@@ -2653,7 +2653,7 @@
     <string name="group_members_can_send_dms_channel">Odběratelé mohou posílat přímé zprávy.</string>
     <string name="group_members_can_send_disappearing_channel">Odběratelé mohou odesílat mizející zprávy.</string>
     <string name="group_members_can_send_files_channel">Odběratelé mohou posílat soubory a média.</string>
-    <string name="group_members_can_send_simplex_links_channel">Odběratelé mohou odesílat SimpleX odkazy.</string>
+    <string name="group_members_can_send_simplex_links_channel">Odběratelé mohou odesílat NOX odkazy.</string>
     <string name="group_members_can_send_voice_channel">Odběratelé mohou posílat hlasové zprávy.</string>
     <string name="relay_section_footer_owner">Odběratelé použijí relé odkaz pro připojení ke kanálu.\nRelé adresa byla použita pro nastavení tohoto kanálu.</string>
     <string name="subscriber_will_be_removed_from_channel_cannot_be_undone">Odběratelé budou odebráni z kanálu - Nelze zvrátit!</string>
