@@ -9,9 +9,9 @@
     <string name="accept_contact_button">Chấp nhận</string>
     <string name="one_time_link_short">đường dẫn dùng 1 lần</string>
     <string name="add_contact_tab">Thêm liên hệ</string>
-    <string name="about_simplex_chat">Thông tin về SimpleX Chat</string>
+    <string name="about_simplex_chat">Thông tin về NOX</string>
     <string name="smp_servers_add">Thêm máy chủ</string>
-    <string name="about_simplex">Thông tin về SimpleX</string>
+    <string name="about_simplex">Thông tin về NOX</string>
     <string name="group_member_role_admin">quản trị viên</string>
     <string name="button_add_welcome_message">Thêm lời chào</string>
     <string name="contact_wants_to_connect_via_call">%1$s muốn kết nối với bạn qua</string>
@@ -906,7 +906,7 @@
     <string name="info_menu">Thông tin</string>
     <string name="conn_level_desc_indirect">gián tiếp (%1$s)</string>
     <string name="migrate_from_device_chat_should_be_stopped">Để tiếp tục, hãy ngắt kết nối trò chuyện.</string>
-    <string name="install_simplex_chat_for_terminal">Cài đặt SimpleX Chat cho cửa sổ câu lệnh</string>
+    <string name="install_simplex_chat_for_terminal">Cài đặt NOX cho cửa sổ câu lệnh</string>
     <string name="description_via_contact_address_link_incognito">ẩn danh qua đường dẫn địa chỉ liên lạc</string>
     <string name="incoming_audio_call">Cuộc gọi thoại đến</string>
     <string name="initial_member_role">Chức vụ ban đầu</string>
@@ -1573,7 +1573,7 @@
     <string name="scan_code_from_contacts_app">Quét mã bảo mật từ ứng dụng của liên hệ bạn.</string>
     <string name="settings_section_title_delivery_receipts">Gửi chỉ báo đã nhận tới</string>
     <string name="search_verb">Tìm kiếm</string>
-    <string name="search_or_paste_simplex_link">Tìm kiếm hoặc dán đường dẫn NOX</string>
+    <string name="search_or_paste_simplex_link">Tìm kiếm hoặc dán đường dẫn</string>
     <string name="save_list">Lưu danh sách</string>
     <string name="retry_verb">Thử lại</string>
     <string name="save_and_notify_contact">Lưu và thông báo tới liên hệ</string>
@@ -1840,7 +1840,7 @@
     <string name="v4_6_chinese_spanish_interface_descr">Xin gửi lời cảm ơn tới các người dùng đã góp công qua Weblate!</string>
     <string name="v5_0_polish_interface_descr">Xin gửi lời cảm ơn tới các người dùng đã góp công qua Weblate!</string>
     <string name="system_mode_toast">Chế độ hệ thống</string>
-    <string name="settings_section_title_support">Hỗ trợ SimpleX Chat</string>
+    <string name="settings_section_title_support">Hỗ trợ NOX</string>
     <string name="temporary_file_error">Lỗi tệp tạm thời</string>
     <string name="chat_help_tap_button">Nhấn nút</string>
     <string name="network_option_tcp_connection">Kết nối TCP</string>
@@ -2420,7 +2420,7 @@
     <string name="relay_bar_relays_removed">%1$d thiết bị đã bị loại bỏ</string>
     <string name="channel_subscriber_count_singular">%1$d người theo dõi</string>
     <string name="channel_subscriber_count_plural">%1$d người theo dõi</string>
-    <string name="badge_supported_simplex">%1$s đã hỗ trợ SimpleX Chat. Huy hiệu đã hết hạn vào %2$s.</string>
+    <string name="badge_supported_simplex">%1$s đã hỗ trợ NOX. Huy hiệu đã hết hạn vào %2$s.</string>
     <string name="v6_4_1_new_interface_languages">4 ngôn ngữ giao diện mới</string>
     <string name="webpage_code_footer">Hãy thêm đoạn mã này vào trang web của bạn. Nó sẽ hiển thị bản xem trước (preview) cho kênh hoặc nhóm của bạn.</string>
     <string name="advanced_settings">Cài đặt nâng cao</string>
@@ -2478,8 +2478,8 @@
     <string name="member_info_section_title_subscriber">Người theo dõi</string>
     <string name="group_member_role_observer_channel">người theo dõi</string>
     <string name="operator_use_for_names">Để phân giải tên</string>
-    <string name="badge_supports_simplex">%s hỗ trợ SimpleX Chat.</string>
-    <string name="badge_invested">%s đã đầu tư vào đợt gây quỹ cộng đồng của SimpleX Chat.</string>
+    <string name="badge_supports_simplex">%s hỗ trợ NOX.</string>
+    <string name="badge_invested">%s đã đầu tư vào đợt gây quỹ cộng đồng của NOX.</string>
     <string name="badge_unverified_title">Huy hiệu chưa được xác minh</string>
     <string name="badge_unverified_desc">Không thể xác minh huy hiệu này và nó có thể không phải là thật.</string>
     <string name="badge_unknown_key_desc">Huy hiệu được ký bằng một khóa mà phiên bản ứng dụng này không nhận ra. Hãy cập nhật ứng dụng để xác minh huy hiệu này.</string>
@@ -2507,9 +2507,9 @@
     <string name="badges_choose_your_badge_title">Chọn huy hiệu của bạn</string>
     <string name="badges_choose_your_badge_lede">Tệp lớn hơn, khả dụng lâu hơn.</string>
     <string name="badges_how_long_title">Trong bao lâu?</string>
-    <string name="badges_support_simplex_title">Hỗ trợ SimpleX</string>
+    <string name="badges_support_simplex_title">Hỗ trợ NOX</string>
     <string name="badges_support_simplex_body">Nhận huy hiệu để gửi tệp lớn hơn (2-5GB), khả dụng lâu hơn (7-21 ngày), và hiển thị huy hiệu trên hồ sơ của bạn.</string>
-    <string name="badges_why_simplex_is_built">Lý do SimpleX được xây dựng.</string>
+    <string name="badges_why_simplex_is_built">Lý do NOX được xây dựng.</string>
     <string name="badges_redeem_code_button">Đổi mã huy hiệu</string>
     <string name="badges_continue">Tiếp tục</string>
     <string name="badges_how_it_works_button">Cách huy hiệu bảo vệ quyền riêng tư của bạn</string>
@@ -2519,10 +2519,10 @@
     <string name="badges_how_it_works_p3">Không ai có thể liên kết hai bằng chứng khác nhau với nhau hoặc với giao dịch mua.</string>
     <string name="badges_how_it_works_read_more_with_link"><![CDATA[Đọc thêm trong <font color="#0088ff">blog của chúng tôi</font>.]]></string>
     <string name="badges_preview_my_nickname">Biệt danh của tôi</string>
-    <string name="badges_banner_title">Hỗ trợ SimpleX</string>
+    <string name="badges_banner_title">Hỗ trợ NOX</string>
     <string name="badges_banner_subtitle">Nhận huy hiệu + tệp tốt hơn</string>
-    <string name="badges_banner_dismiss_message">Bạn có thể hỗ trợ SimpleX sau trong Cài đặt.</string>
-    <string name="badges_larger_files_longer">Hỗ trợ SimpleX để gửi tệp lớn hơn và khả dụng lâu hơn</string>
+    <string name="badges_banner_dismiss_message">Bạn có thể hỗ trợ NOX sau trong Cài đặt.</string>
+    <string name="badges_larger_files_longer">Hỗ trợ NOX để gửi tệp lớn hơn và khả dụng lâu hơn</string>
     <string name="badges_purchase_error">Lỗi mua hàng</string>
     <string name="badges_check_your_order_title">Kiểm tra đơn hàng của bạn</string>
     <string name="badges_order_duration">Thời hạn</string>
@@ -2612,7 +2612,7 @@
     <string name="badges_error_unexpected">Lỗi không mong đợi: %1$s</string>
     <string name="badges_error_since">Từ</string>
     <string name="badges_error_last_attempt">Lần thử gần nhất</string>
-    <string name="badges_contact_team">Liên hệ đội ngũ SimpleX</string>
+    <string name="badges_contact_team">Liên hệ đội ngũ NOX</string>
     <string name="badges_credential_next_check">Lần kiểm tra tiếp theo</string>
     <string name="badges_subscription_disclosure_monthly">Gia hạn với giá %1$s mỗi tháng cho đến khi bạn hủy trên Google Play.</string>
     <string name="badges_subscription_disclosure_annual">Gia hạn với giá %1$s mỗi năm cho đến khi bạn hủy trên Google Play.</string>
@@ -2659,7 +2659,7 @@
     <string name="v7_1_invest">Sở hữu một phần SimpleX Chat! 🚀</string>
     <string name="v7_1_supporter_badge_title">Huy hiệu người ủng hộ</string>
     <string name="v7_1_supporter_badge_descr">Tệp lớn hơn, khả dụng lâu hơn.</string>
-    <string name="v7_1_supporter_badge_get">Hỗ trợ SimpleX và nhận huy hiệu.</string>
+    <string name="v7_1_supporter_badge_get">Hỗ trợ NOX và nhận huy hiệu.</string>
     <string name="v7_1_supporter_badge_have">Bạn đã có huy hiệu!</string>
     <string name="v7_1_simplex_names">Tên công khai NOX</string>
     <string name="v7_1_simplex_names_descr">Mở đăng ký vào ngày 12 tháng 12.</string>

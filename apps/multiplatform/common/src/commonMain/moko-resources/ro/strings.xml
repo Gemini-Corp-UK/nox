@@ -24,9 +24,9 @@
     <string name="send_disappearing_message_1_minute">1 minut</string>
     <string name="one_time_link_short">Link unic</string>
     <string name="send_disappearing_message_5_minutes">5 minute</string>
-    <string name="about_simplex">Despre SimpleX</string>
+    <string name="about_simplex">Despre NOX</string>
     <string name="learn_more_about_address">Despre adresa NOX</string>
-    <string name="about_simplex_chat">Despre SimpleX Chat</string>
+    <string name="about_simplex_chat">Despre NOX</string>
     <string name="above_then_preposition_continuation">mai sus, apoi:</string>
     <string name="color_primary">Accent</string>
     <string name="accept">Acceptă</string>
@@ -257,7 +257,7 @@
     <string name="error_smp_test_server_auth">Serverul necesită autorizare pentru a crea cozi. Verifică parola</string>
     <string name="share_verb">Partajează</string>
     <string name="icon_descr_sent_msg_status_send_failed">trimitere eșuată</string>
-    <string name="search_or_paste_simplex_link">Caută sau lipește linkul NOX</string>
+    <string name="search_or_paste_simplex_link">Caută sau lipește linkul</string>
     <string name="set_contact_name">Setează numele contactului</string>
     <string name="save_welcome_message_question">Salvezi mesajul de bun venit?</string>
     <string name="v4_2_security_assessment">Evaluarea securității</string>
@@ -1359,7 +1359,7 @@
     <string name="link_a_mobile">Conectează un dispozitiv mobil</string>
     <string name="create_list">Creează listă</string>
     <string name="delete_chat_list_menu_action">Șterge</string>
-    <string name="install_simplex_chat_for_terminal">Instalați SimpleX Chat pentru terminal</string>
+    <string name="install_simplex_chat_for_terminal">Instalați NOX pentru terminal</string>
     <string name="error_saving_ICE_servers">Eroare la salvarea serverelor ICE</string>
     <string name="theme_colors_section_title">Culorile interfeței</string>
     <string name="total_files_count_and_size">%d fișier(e) cu dimensiunea totală de %s</string>
@@ -1926,7 +1926,7 @@
     <string name="app_will_ask_to_confirm_unknown_file_servers">Aplicația va cere să confirmați descărcările de pe servere de fișiere necunoscute (cu excepția celor .onion sau când proxy-ul SOCKS este activat).</string>
     <string name="la_mode_system">Sistem</string>
     <string name="receipts_section_description_1">Acestea pot fi ignorate în setările de contact și de grup.</string>
-    <string name="settings_section_title_support">Suport SimpleX Chat</string>
+    <string name="settings_section_title_support">Suport NOX</string>
     <string name="settings_section_title_themes">Teme</string>
     <string name="non_fatal_errors_occured_during_import">În timpul importului au apărut câteva erori non-fatale:</string>
     <string name="group_invitation_tap_to_join">Atingeți pentru a vă alătura</string>
@@ -2449,7 +2449,7 @@
     <string name="relay_bar_relays_removed">%1$d relee sterse</string>
     <string name="channel_subscriber_count_singular">%1$d abonat</string>
     <string name="channel_subscriber_count_plural">%1$d abonați</string>
-    <string name="badge_supported_simplex">%1$s a susținut SimpleX Chat. Insigna a expirat pe %2$s.</string>
+    <string name="badge_supported_simplex">%1$s a susținut NOX. Insigna a expirat pe %2$s.</string>
     <string name="relay_status_accepted">acceptată</string>
     <string name="app_update_required">Aplicația necesita actualizare</string>
     <string name="badge_unknown_key_title">Insigna nu poate fi verificată</string>
@@ -2492,8 +2492,8 @@
     <string name="operator_use_for_names">Pentru rezolvarea numelor</string>
     <string name="error_prefix">Eroare</string>
     <string name="channel_will_start_with_relays">Canalul va porni cu %1$d din %2$d relee. Continui?</string>
-    <string name="badge_supports_simplex">%s susține SimpleX Chat.</string>
-    <string name="badge_invested">%s a investit în campania de crowdfunding SimpleX Chat.</string>
+    <string name="badge_supports_simplex">%s susține NOX.</string>
+    <string name="badge_invested">%s a investit în campania de crowdfunding NOX.</string>
     <string name="badge_unverified_title">Insignă neverificată</string>
     <string name="badge_unverified_desc">Această insignă nu a putut fi verificată și s-ar putea să nu fie autentică.</string>
     <string name="badge_unknown_key_desc">Insigna este semnată cu o cheie pe care această versiune a aplicației nu o recunoaște. Actualizează aplicația pentru a verifica această insignă.</string>
@@ -2521,9 +2521,9 @@
     <string name="badges_choose_your_badge_title">Alege-ți insigna</string>
     <string name="badges_choose_your_badge_lede">Fișiere mai mari, disponibile mai mult timp.</string>
     <string name="badges_how_long_title">Pentru cât timp?</string>
-    <string name="badges_support_simplex_title">Susține SimpleX</string>
+    <string name="badges_support_simplex_title">Susține NOX</string>
     <string name="badges_support_simplex_body">Obține o insignă pentru a trimite fișiere mai mari (2-5GB), disponibile mai mult timp (7-21 de zile), și pentru a o afișa în profilul tău.</string>
-    <string name="badges_why_simplex_is_built">De ce este construit SimpleX.</string>
+    <string name="badges_why_simplex_is_built">De ce este construit NOX.</string>
     <string name="badges_redeem_code_button">Activează un cod de insignă</string>
     <string name="badges_continue">Continuă</string>
     <string name="badges_how_it_works_button">Cum îți protejează insignele confidențialitatea</string>
@@ -2533,10 +2533,10 @@
     <string name="badges_how_it_works_p3">Nimeni nu poate asocia două dovezi diferite între ele sau cu achiziția.</string>
     <string name="badges_how_it_works_read_more_with_link"><![CDATA[Citește mai multe pe <font color="#0088ff">blogul nostru</font>.]]></string>
     <string name="badges_preview_my_nickname">Pseudonimul meu</string>
-    <string name="badges_banner_title">Susține SimpleX</string>
+    <string name="badges_banner_title">Susține NOX</string>
     <string name="badges_banner_subtitle">Obține insignă + fișiere mai bune</string>
-    <string name="badges_banner_dismiss_message">Poți susține SimpleX mai târziu din Setări.</string>
-    <string name="badges_larger_files_longer">Susține SimpleX pentru a trimite fișiere mai mari, disponibile mai mult timp</string>
+    <string name="badges_banner_dismiss_message">Poți susține NOX mai târziu din Setări.</string>
+    <string name="badges_larger_files_longer">Susține NOX pentru a trimite fișiere mai mari, disponibile mai mult timp</string>
     <string name="badges_purchase_error">Eroare la achiziție</string>
     <string name="badges_check_your_order_title">Verifică comanda</string>
     <string name="badges_order_duration">Durată</string>
@@ -2626,7 +2626,7 @@
     <string name="badges_error_unexpected">Eroare neașteptată: %1$s</string>
     <string name="badges_error_since">Din</string>
     <string name="badges_error_last_attempt">Ultima încercare</string>
-    <string name="badges_contact_team">Contactează echipa SimpleX</string>
+    <string name="badges_contact_team">Contactează echipa NOX</string>
     <string name="badges_credential_next_check">Următoarea verificare</string>
     <string name="badges_subscription_disclosure_monthly">Se reînnoiește la %1$s pe lună până când îl anulezi în Google Play.</string>
     <string name="badges_subscription_disclosure_annual">Se reînnoiește la %1$s pe an până când îl anulezi în Google Play.</string>
@@ -2673,7 +2673,7 @@
     <string name="v7_1_invest">Deține o parte din SimpleX Chat! 🚀</string>
     <string name="v7_1_supporter_badge_title">Insigne de susținător</string>
     <string name="v7_1_supporter_badge_descr">Fișiere mai mari, disponibile mai mult timp.</string>
-    <string name="v7_1_supporter_badge_get">Susține SimpleX și primește o insignă.</string>
+    <string name="v7_1_supporter_badge_get">Susține NOX și primește o insignă.</string>
     <string name="v7_1_supporter_badge_have">Ai deja o insignă!</string>
     <string name="v7_1_simplex_names">Nume publice NOX</string>
     <string name="v7_1_simplex_names_descr">Înregistrarea începe pe 12 decembrie.</string>

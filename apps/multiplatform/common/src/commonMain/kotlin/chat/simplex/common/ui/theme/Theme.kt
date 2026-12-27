@@ -762,6 +762,16 @@ val CurrentColors: MutableStateFlow<ThemeManager.ActiveTheme> = MutableStateFlow
 @Composable
 fun isInDarkTheme(): Boolean = !CurrentColors.collectAsState().value.colors.isLight
 
+fun Color.luminance(): Float = 0.2126f * red + 0.7152f * green + 0.0722f * blue
+
+@Composable
+fun contentColorOn(background: Color): Color =
+  if (background.luminance() > 0.5f) {
+    if (MaterialTheme.colors.onPrimary.luminance() < 0.5f) MaterialTheme.colors.onPrimary else MaterialTheme.colors.onBackground
+  } else {
+    if (MaterialTheme.colors.onBackground.luminance() > 0.5f) MaterialTheme.colors.onBackground else MaterialTheme.colors.onPrimary
+  }
+
 @Composable
 expect fun isSystemInDarkTheme(): Boolean
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="accept_contact_button">اقبل</string>
-    <string name="about_simplex_chat">عن SimpleX Chat</string>
+    <string name="about_simplex_chat">عن NOX</string>
     <string name="a_plus_b">a + b</string>
     <string name="accept">اقبل</string>
     <string name="chat_item_ttl_week">اسبوع 1</string>
@@ -9,7 +9,7 @@
     <string name="color_primary">لون تمييزي</string>
     <string name="chat_item_ttl_day">يوم 1</string>
     <string name="accept_feature">اقبل</string>
-    <string name="about_simplex">عن SimpleX</string>
+    <string name="about_simplex">عن NOX</string>
     <string name="above_then_preposition_continuation">أعلاه، ثم:</string>
     <string name="accept_call_on_lock_screen">اقبل</string>
     <string name="delete_chat_profile_action_cannot_be_undone_warning">لا يمكن التراجع عن هذا الإجراء - سيتم فقد ملف تعريفك وجهات اتصالك ورسائلك وملفاتك بشكل نهائي.</string>
@@ -469,7 +469,7 @@
     <string name="custom_time_unit_hours">ساعات</string>
     <string name="edit_history">السجل</string>
     <string name="image_will_be_received_when_contact_completes_uploading">سيتم استلام الصورة عندما يكتمل جهة اتصالك من رفعِها.</string>
-    <string name="install_simplex_chat_for_terminal">ثبّت SimpleX Chat لطرفية</string>
+    <string name="install_simplex_chat_for_terminal">ثبّت NOX لطرفية</string>
     <string name="network_disable_socks_info">إذا أكّدت، فستتمكن خوادم المُراسلة من رؤية عنوان IP الخاص بك ومزود خدمتك - أي الخوادم التي تتصل بها.</string>
     <string name="hide_dev_options">إخفاء:</string>
     <string name="if_you_enter_passcode_data_removed">إذا أدخلت رمز المرور هذا عند فتح التطبيق، فستتم إزالة جميع بيانات التطبيق نهائيًا!</string>
@@ -1049,7 +1049,7 @@
     <string name="to_connect_via_link_title">للتواصل عبر الرابط</string>
     <string name="scan_qr_to_connect_to_contact">للاتصال، يمكن لجهة الاتصال مسح رمز QR أو استخدام الرابط في التطبيق.</string>
     <string name="smp_servers_test_servers">اختبر الخوادم</string>
-    <string name="settings_section_title_support">دعم SimpleX Chat</string>
+    <string name="settings_section_title_support">دعم NOX</string>
     <string name="switch_verb">بدِّل</string>
     <string name="color_title">العنوان الرئيسي</string>
     <string name="moderate_message_will_be_marked_warning">سيتم وضع علامة على الرسالة على أنها تحت الإشراف لجميع الأعضاء.</string>
@@ -1462,7 +1462,7 @@
     <string name="tap_to_scan">انقر للمسح الضوئي</string>
     <string name="keep_invitation_link">أبقِ</string>
     <string name="tap_to_paste_link">انقر للصق الرابط</string>
-    <string name="search_or_paste_simplex_link">ابحث أو ألصِق رابط NOX</string>
+    <string name="search_or_paste_simplex_link">ابحث أو ألصِق رابط</string>
     <string name="start_chat_question">بدء الدردشة؟</string>
     <string name="chat_is_stopped_you_should_transfer_database">توقفت الدردشة. إذا كنت قد استخدمت قاعدة البيانات هذه بالفعل على جهاز آخر، فيجب عليك نقلها مرة أخرى قبل بدء الدردشة.</string>
     <string name="show_internal_errors">أظهر الأخطاء الداخلية</string>
@@ -2679,7 +2679,7 @@
     <string name="onboarding_post_address">استخدم هذا العنوان في ملف تعريفك على مواقع التواصل الاجتماعي أو موقعك الإلكتروني أو في توقيع بريدك الإلكتروني.</string>
     <string name="relay_bar_subscriber_waiting">في انتظار قيام مالك القناة بإضافة المُرحلات.</string>
     <string name="v6_5_invite_friends_descr">جعلنا عملية الاتصال أكثر بساطة للمستخدمين الجدد.</string>
-    <string name="why_simplex_is_built">لماذا بُنيا SimpleX.</string>
+    <string name="why_simplex_is_built">لماذا بُنيا NOX.</string>
     <string name="why_built_p5">محادثاتك ملك لك، تمامًا كما كان الحال دائمًا قبل ظهور الإنترنت. الشبكة ليست مكانًا تزوره، بل هي مكان تصنعه وتمتلكه؛ ولا يمكن لأحد أن يسلبه منك، سواء جعلته خاصًا أو عامًا.</string>
     <string name="onboarding_your_network">شبكتك</string>
     <string name="onboarding_your_profile">ملف تعريفك</string>
@@ -2737,14 +2737,14 @@
     <string name="more_privacy">مزيد من الخصوصية</string>
     <string name="embed_only_your_page">لا يمكن عرض المعاينة إلا على صفحتك المذكورة أعلاه.</string>
     <string name="channel_owners_contributors_count">%1$d مالكين ومساهمين</string>
-    <string name="badge_supported_simplex">%1$s دعم تطبيق SimpleX Chat. انتهت صلاحية الشارة في %2$s.</string>
+    <string name="badge_supported_simplex">%1$s دعم تطبيق NOX. انتهت صلاحية الشارة في %2$s.</string>
     <string name="relay_status_acknowledged_roster">قائمة المعترف بهم</string>
     <string name="webpage_code_footer">أضف هذا الرمز إلى صفحة الويب الخاصة بك. سيُظهر هذا الرمز معاينة لقناتك أو مجموعتك.</string>
     <string name="app_update_required">يلزم تحديث التطبيق</string>
     <string name="badge_unknown_key_title">تعذّر التحقق من الشارة</string>
     <string name="channel_webpage">صفحة القناة</string>
-    <string name="badge_invested">استثمر %s في حملة التمويل الجماعي لـ SimpleX Chat.</string>
-    <string name="badge_supports_simplex">%s يدعم SimpleX Chat.</string>
+    <string name="badge_invested">استثمر %s في حملة التمويل الجماعي لـ NOX.</string>
+    <string name="badge_supports_simplex">%s يدعم NOX.</string>
     <string name="group_member_role_observer_channel">مشترك</string>
     <string name="settings_section_title_support_project">ادعم المشروع</string>
     <string name="badge_unknown_key_desc">الشارة موقّعة بمفتاح لا يتعرف عليه هذا الإصدار من التطبيق. حدِّث التطبيق للتحقق من هذه الشارة.</string>

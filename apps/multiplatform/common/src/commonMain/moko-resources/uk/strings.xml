@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="send_disappearing_message_1_minute">1 хвилина</string>
-    <string name="about_simplex">Про SimpleX</string>
+    <string name="about_simplex">Про NOX</string>
     <string name="accept_connection_request__question">Прийняти запит на з\'єднання?</string>
     <string name="above_then_preposition_continuation">вище, а потім:</string>
     <string name="accept_contact_button">Прийняти</string>
@@ -16,7 +16,7 @@
     <string name="chat_item_ttl_month">1 місяць</string>
     <string name="learn_more_about_address">Про NOX-адресу</string>
     <string name="one_time_link_short">1-разове посилання</string>
-    <string name="about_simplex_chat">Про SimpleX Chat</string>
+    <string name="about_simplex_chat">Про NOX</string>
     <string name="v4_3_improved_server_configuration_desc">Додавайте сервери, скануючи QR-коди.</string>
     <string name="users_delete_all_chats_deleted">Усі чати та повідомлення будуть видалені - цю дію неможливо скасувати!</string>
     <string name="allow_calls_only_if">Дозволити дзвінки тільки за умови, що ваш контакт дозволяє їх.</string>
@@ -330,7 +330,7 @@
     <string name="scan_code_from_contacts_app">Скануйте код безпеки з додатка вашого контакту.</string>
     <string name="smp_servers_invalid_address">Невірна адреса сервера!</string>
     <string name="smp_servers_check_address">Перевірте адресу сервера і спробуйте ще раз.</string>
-    <string name="install_simplex_chat_for_terminal">Встановити SimpleX Chat для терміналу</string>
+    <string name="install_simplex_chat_for_terminal">Встановити NOX для терміналу</string>
     <string name="contribute">Внести вклад</string>
     <string name="rate_the_app">Оцініть додаток</string>
     <string name="using_simplex_chat_servers">Використання серверів SimpleX Chat.</string>
@@ -389,7 +389,7 @@
     <string name="your_privacy">Конфіденційність</string>
     <string name="settings_section_title_settings">Налаштування</string>
     <string name="settings_section_title_help">Допомога</string>
-    <string name="settings_section_title_support">Підтримайте SimpleX Chat</string>
+    <string name="settings_section_title_support">Підтримайте NOX</string>
     <string name="stop_chat_to_export_import_or_delete_chat_database">Зупиніть чат, щоб експортувати, імпортувати або видалити базу даних чату. Ви не зможете отримувати та надсилати повідомлення, поки чат зупинено.</string>
     <string name="error_deleting_database">Помилка видалення бази даних чату</string>
     <string name="notifications_will_be_hidden">Сповіщення будуть доставлятися лише до зупинки додатка!</string>
@@ -1435,7 +1435,7 @@
     <string name="retry_verb">Повторити</string>
     <string name="v5_5_private_notes">Приватні нотатки</string>
     <string name="v5_5_simpler_connect_ui_descr">Рядок пошуку підтримує посилання-запрошення.</string>
-    <string name="search_or_paste_simplex_link">Пошук або вставка посилання NOX</string>
+    <string name="search_or_paste_simplex_link">Пошук або вставка посилання</string>
     <string name="share_this_1_time_link">Поділитися цим одноразовим посиланням-запрошенням</string>
     <string name="remote_host_error_timeout"><![CDATA[Перевищено максимальний час очікування з\'єднання з мобільним <b>%s</b>]]></string>
     <string name="disconnect_remote_hosts">Відʼєднати мобільні</string>
@@ -2440,7 +2440,7 @@
     <string name="relay_bar_relays_removed">%1$d перемикачі видалені</string>
     <string name="channel_subscriber_count_singular">%1$d підписник</string>
     <string name="channel_subscriber_count_plural">%1$d підписники</string>
-    <string name="badge_supported_simplex">%1$s підтримував SimpleX Chat. Завершення дії значка %2$s.</string>
+    <string name="badge_supported_simplex">%1$s підтримував NOX. Завершення дії значка %2$s.</string>
     <string name="relay_status_accepted">підтверджено</string>
     <string name="relay_status_acknowledged_roster">затверджений список</string>
     <string name="relay_status_active">активний</string>
@@ -2619,8 +2619,8 @@
     <string name="set_channel_simplex_name_footer">Дозвольте людям приєднуватися через ім\'я, зареєстроване з цим посиланням на канал.</string>
     <string name="action_button_channel_link">Посилання</string>
     <string name="operator_use_for_names">Для розпізнавання імен</string>
-    <string name="badge_supports_simplex">%s підтримує SimpleX Chat.</string>
-    <string name="badge_invested">%s інвестував(ла) у краудфандинг SimpleX Chat.</string>
+    <string name="badge_supports_simplex">%s підтримує NOX.</string>
+    <string name="badge_invested">%s інвестував(ла) у краудфандинг NOX.</string>
     <string name="badge_unverified_title">Неперевірений значок</string>
     <string name="badge_unverified_desc">Цей значок не вдалося перевірити, і він може бути несправжнім.</string>
     <string name="badge_unknown_key_desc">Значок підписано ключем, який ця версія додатку не розпізнає. Оновіть додаток, щоб перевірити цей значок.</string>
@@ -2648,9 +2648,9 @@
     <string name="badges_choose_your_badge_title">Оберіть значок</string>
     <string name="badges_choose_your_badge_lede">Більші файли, які доступні довше.</string>
     <string name="badges_how_long_title">На який термін?</string>
-    <string name="badges_support_simplex_title">Підтримайте SimpleX</string>
+    <string name="badges_support_simplex_title">Підтримайте NOX</string>
     <string name="badges_support_simplex_body">Отримайте значок, щоб надсилати більші файли (2-5GB), які доступні довше (7-21 день), і показувати його у своєму профілі.</string>
-    <string name="badges_why_simplex_is_built">Навіщо створено SimpleX.</string>
+    <string name="badges_why_simplex_is_built">Навіщо створено NOX.</string>
     <string name="badges_redeem_code_button">Активувати код значка</string>
     <string name="badges_continue">Продовжити</string>
     <string name="badges_how_it_works_button">Як значки захищають вашу конфіденційність</string>
@@ -2660,10 +2660,10 @@
     <string name="badges_how_it_works_p3">Ніхто не може пов\'язати два різні докази між собою або з покупкою.</string>
     <string name="badges_how_it_works_read_more_with_link"><![CDATA[Докладніше в <font color="#0088ff">нашому блозі</font>.]]></string>
     <string name="badges_preview_my_nickname">Мій нікнейм</string>
-    <string name="badges_banner_title">Підтримайте SimpleX</string>
+    <string name="badges_banner_title">Підтримайте NOX</string>
     <string name="badges_banner_subtitle">Отримайте значок + більші файли</string>
-    <string name="badges_banner_dismiss_message">Ви можете підтримати SimpleX пізніше в Налаштуваннях.</string>
-    <string name="badges_larger_files_longer">Підтримайте SimpleX, щоб надсилати більші файли, які доступні довше</string>
+    <string name="badges_banner_dismiss_message">Ви можете підтримати NOX пізніше в Налаштуваннях.</string>
+    <string name="badges_larger_files_longer">Підтримайте NOX, щоб надсилати більші файли, які доступні довше</string>
     <string name="badges_purchase_error">Помилка покупки</string>
     <string name="badges_check_your_order_title">Перевірте замовлення</string>
     <string name="badges_order_duration">Тривалість</string>
@@ -2753,7 +2753,7 @@
     <string name="badges_error_unexpected">Неочікувана помилка: %1$s</string>
     <string name="badges_error_since">Починаючи з</string>
     <string name="badges_error_last_attempt">Остання спроба</string>
-    <string name="badges_contact_team">Зв\'язатися з командою SimpleX</string>
+    <string name="badges_contact_team">Зв\'язатися з командою NOX</string>
     <string name="badges_credential_next_check">Наступна перевірка</string>
     <string name="badges_subscription_disclosure_monthly">Поновлюється за %1$s на місяць, доки ви не скасуєте підписку в Google Play.</string>
     <string name="badges_subscription_disclosure_annual">Поновлюється за %1$s на рік, доки ви не скасуєте підписку в Google Play.</string>
@@ -2800,7 +2800,7 @@
     <string name="v7_1_invest">Станьте співвласником SimpleX Chat! 🚀</string>
     <string name="v7_1_supporter_badge_title">Значки прихильників</string>
     <string name="v7_1_supporter_badge_descr">Більші файли доступні довше.</string>
-    <string name="v7_1_supporter_badge_get">Підтримайте SimpleX і отримайте значок.</string>
+    <string name="v7_1_supporter_badge_get">Підтримайте NOX і отримайте значок.</string>
     <string name="v7_1_supporter_badge_have">У вас уже є значок!</string>
     <string name="v7_1_simplex_names">Публічні імена NOX</string>
     <string name="v7_1_simplex_names_descr">Реєстрація відкриється 12 грудня.</string>

@@ -69,28 +69,7 @@ private fun SimpleXInfoDesktop(chatModel: ChatModel) {
   val onboardingStage = chatModel.controller.appPrefs.onboardingStage
   CompositionLocalProvider(LocalAppBarHandler provides rememberAppBarHandler()) {
     ModalView({}, showClose = false) {
-      ColumnWithScrollBar(Modifier.padding(horizontal = DEFAULT_PADDING), horizontalAlignment = Alignment.CenterHorizontally) {
-        Spacer(Modifier.height(DEFAULT_PADDING))
-        Box(Modifier.widthIn(max = 600.dp).fillMaxWidth(0.45f).align(Alignment.CenterHorizontally)) {
-          SimpleXLogo()
-        }
-        Spacer(Modifier.fillMaxHeight().weight(1f))
-        Column(Modifier.widthIn(max = 600.dp).align(Alignment.CenterHorizontally), horizontalAlignment = Alignment.CenterHorizontally) {
-          Box(Modifier.align(Alignment.CenterHorizontally)) {
-            AppBarTitle(stringResource(MR.strings.onboarding_be_free), bottomPadding = DEFAULT_PADDING, withPadding = false, overrideTitleColor = MaterialTheme.colors.onBackground, textAlign = TextAlign.Center, lineHeight = 42.sp)
-          }
-          Text(stringResource(MR.strings.onboarding_private_and_secure), style = MaterialTheme.typography.h3, fontWeight = FontWeight.Medium, color = MaterialTheme.colors.secondary, lineHeight = 25.sp, textAlign = TextAlign.Center)
-          Spacer(Modifier.height(DEFAULT_PADDING_HALF))
-          ReadableText(MR.strings.onboarding_first_network, TextAlign.Center, padding = PaddingValues(), style = MaterialTheme.typography.body2.copy(color = MaterialTheme.colors.secondary))
-        }
-        Spacer(Modifier.fillMaxHeight().weight(1f))
-        Column(Modifier.widthIn(max = 1000.dp).align(Alignment.CenterHorizontally), horizontalAlignment = Alignment.CenterHorizontally) {
-          OnboardingActionButton(user, onboardingStage)
-          TextButtonBelowOnboardingButton(stringResource(MR.strings.why_simplex_is_built), icon = painterResource(MR.images.ic_info), onClick = {
-            ModalManager.fullscreen.showModal(forceAnimated = true) { HowItWorks(user, onboardingStage) }
-          })
-        }
-      }
+      NoxWelcomeContent(user, onboardingStage, showActions = true)
     }
   }
   LaunchedEffect(Unit) {
@@ -105,68 +84,74 @@ fun SimpleXInfoLayout(
   user: User?,
   onboardingStage: SharedPreference<OnboardingStage>?
 ) {
-  val topBar = onboardingStage == null && !appPrefs.oneHandUI.state.value
-  val bottomBar = onboardingStage == null && appPrefs.oneHandUI.state.value
-  val barHeight = AppBarHeight * fontSizeSqrtMultiplier
-  val modifier = Modifier.fillMaxSize().systemBarsPadding().padding(horizontal = DEFAULT_ONBOARDING_HORIZONTAL_PADDING)
-  Column(modifier.padding(top = if (topBar) barHeight else 0.dp, bottom = if (bottomBar) barHeight else 0.dp), horizontalAlignment = Alignment.CenterHorizontally) {
-    Box(Modifier.padding(top = DEFAULT_PADDING * 2).widthIn(max = if (appPlatform.isAndroid) 185.dp else 160.dp), contentAlignment = Alignment.Center) {
-      SimpleXLogo()
+  val onboarding = onboardingStage != null
+  val content = @Composable {
+    NoxWelcomeContent(user, onboardingStage, showActions = onboarding)
+  }
+  if (onboarding) {
+    SimpleXThemeOverride(ThemeManager.ActiveTheme("NOX", DefaultTheme.BLACK, BlackColorPalette, BlackColorPaletteApp)) {
+      content()
     }
-    OnboardingShrinkingLayout(
-      modifier = Modifier.fillMaxSize(),
-      image = {
-        Column(Modifier.padding(vertical = DEFAULT_PADDING_HALF), horizontalAlignment = Alignment.CenterHorizontally) {
-          OnboardingImage(
-            MR.images.intro, MR.images.intro_light, MR.images.ic_forum,
-            modifier = if (appPlatform.isAndroid) Modifier.fillMaxWidth() else Modifier.heightIn(max = 280.dp)
-          )
-      }
-    },
-    content = {
-      Column(horizontalAlignment = Alignment.CenterHorizontally) {
-        Text(
-          stringResource(MR.strings.onboarding_be_free),
-          style = MaterialTheme.typography.h1,
-          fontWeight = FontWeight.Bold,
-          textAlign = TextAlign.Center,
-          lineHeight = 42.sp,
-          modifier = Modifier.padding(top = DEFAULT_PADDING_HALF)
-        )
-        Text(
-          stringResource(MR.strings.onboarding_private_and_secure),
-          style = MaterialTheme.typography.h3,
-          color = MaterialTheme.colors.secondary,
-          fontWeight = FontWeight.Medium,
-          lineHeight = 25.sp,
-          textAlign = TextAlign.Center,
-          modifier = Modifier.padding(top = 14.dp)
-        )
-        Text(
-          stringResource(MR.strings.onboarding_first_network),
-          style = MaterialTheme.typography.body2,
-          color = MaterialTheme.colors.secondary,
-          textAlign = TextAlign.Center,
-          lineHeight = 20.sp,
-          modifier = Modifier.padding(top = DEFAULT_PADDING_HALF)
-        )
-      }
-    },
-    button = {
-      Column(Modifier.widthIn(max = if (appPlatform.isAndroid) 450.dp else 1000.dp), horizontalAlignment = Alignment.CenterHorizontally) {
-        if (onboardingStage != null) {
-          OnboardingActionButton(user, onboardingStage)
+    if (appPlatform.isAndroid) {
+      DisposableEffect(Unit) {
+        platform.androidSetStatusAndNavigationBarAppearance(false, false, blackNavBar = true)
+        onDispose {
+          val light = CurrentColors.value.colors.isLight
+          platform.androidSetStatusAndNavigationBarAppearance(light, light)
         }
-        TextButtonBelowOnboardingButton(stringResource(MR.strings.why_simplex_is_built), icon = painterResource(MR.images.ic_info), onClick = {
-          ModalManager.fullscreen.showModal { HowItWorks(user, onboardingStage) }
-        })
       }
     }
-  )
+  } else {
+    content()
   }
   LaunchedEffect(Unit) {
     if (chatModel.migrationState.value != null && !ModalManager.fullscreen.hasModalsOpen()) {
       ModalManager.fullscreen.showCustomModal(animated = false) { close -> MigrateToDeviceView(close) }
+    }
+  }
+}
+
+@Composable
+private fun NoxWelcomeContent(
+  user: User?,
+  onboardingStage: SharedPreference<OnboardingStage>?,
+  showActions: Boolean
+) {
+  val onboarding = onboardingStage != null
+  val topBar = !onboarding && !appPrefs.oneHandUI.state.value
+  val bottomBar = !onboarding && appPrefs.oneHandUI.state.value
+  val barHeight = AppBarHeight * fontSizeSqrtMultiplier
+  Box(
+    Modifier
+      .fillMaxSize()
+      .background(if (onboarding) Color.Black else MaterialTheme.colors.background)
+      .systemBarsPadding()
+  ) {
+    Column(
+      Modifier
+        .fillMaxSize()
+        .padding(horizontal = DEFAULT_ONBOARDING_HORIZONTAL_PADDING)
+        .padding(top = if (topBar) barHeight else 0.dp, bottom = if (bottomBar) barHeight else 0.dp),
+      horizontalAlignment = Alignment.CenterHorizontally
+    ) {
+      Spacer(Modifier.weight(1f))
+      Image(
+        painter = painterResource(if (onboarding || isInDarkTheme()) MR.images.logo_light else MR.images.logo),
+        contentDescription = stringResource(MR.strings.image_descr_simplex_logo),
+        contentScale = ContentScale.FillWidth,
+        modifier = Modifier.widthIn(max = 220.dp).fillMaxWidth(0.62f)
+      )
+      Spacer(Modifier.weight(1f))
+      if (showActions && onboardingStage != null) {
+        Column(
+          Modifier
+            .widthIn(max = if (appPlatform.isAndroid) 450.dp else 1000.dp)
+            .padding(bottom = DEFAULT_PADDING * 2),
+          horizontalAlignment = Alignment.CenterHorizontally
+        ) {
+          OnboardingActionButton(user, onboardingStage)
+        }
+      }
     }
   }
 }
@@ -194,10 +179,12 @@ fun OnboardingActionButton(
   onboarding: OnboardingStage?,
   enabled: Boolean = true,
   icon: Painter? = null,
-  iconColor: Color = Color.White,
+  iconColor: Color = Color.Unspecified,
   onclick: (() -> Unit)?
 ) {
   val label = if (labelArg != null) stringResource(labelId).format(labelArg) else stringResource(labelId)
+  val contentColor = if (enabled) MaterialTheme.colors.onPrimary else MaterialTheme.colors.onBackground.copy(alpha = 0.55f)
+  val resolvedIconColor = if (iconColor == Color.Unspecified) contentColor else iconColor
   Button(
     onClick = {
       onclick?.invoke()
@@ -208,14 +195,18 @@ fun OnboardingActionButton(
     modifier = modifier,
     shape = CircleShape,
     enabled = enabled,
-//    elevation = ButtonDefaults.elevation(defaultElevation = 0.dp, focusedElevation = 0.dp, pressedElevation = 0.dp, hoveredElevation = 0.dp),
     contentPadding = PaddingValues(horizontal = if (icon == null) DEFAULT_PADDING * 2 else DEFAULT_PADDING * 1.5f, vertical = 17.dp),
-    colors = ButtonDefaults.buttonColors(MaterialTheme.colors.primary, disabledBackgroundColor = MaterialTheme.colors.secondary)
+    colors = ButtonDefaults.buttonColors(
+      backgroundColor = MaterialTheme.colors.primary,
+      contentColor = MaterialTheme.colors.onPrimary,
+      disabledBackgroundColor = MaterialTheme.colors.onBackground.copy(alpha = 0.12f),
+      disabledContentColor = MaterialTheme.colors.onBackground.copy(alpha = 0.55f)
+    )
   ) {
     if (icon != null) {
-      Icon(icon, label, Modifier.padding(end = DEFAULT_PADDING_HALF), tint = iconColor)
+      Icon(icon, label, Modifier.padding(end = DEFAULT_PADDING_HALF), tint = resolvedIconColor)
     }
-    Text(label, style = MaterialTheme.typography.h2, color = Color.White, fontSize = 18.sp, fontWeight = FontWeight.Medium)
+    Text(label, style = MaterialTheme.typography.h2, color = contentColor, fontSize = 18.sp, fontWeight = FontWeight.Medium)
   }
 }
 

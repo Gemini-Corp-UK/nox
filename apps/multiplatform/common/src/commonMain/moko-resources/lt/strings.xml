@@ -2,10 +2,10 @@
 <resources>
     <string name="chat_item_ttl_month">1 mėnuo</string>
     <string name="chat_item_ttl_week">1 savaitė</string>
-    <string name="about_simplex_chat">Apie SimpleX Chat</string>
+    <string name="about_simplex_chat">Apie NOX</string>
     <string name="chat_item_ttl_day">1 diena</string>
     <string name="a_plus_b">a + b</string>
-    <string name="about_simplex">Apie SimpleX</string>
+    <string name="about_simplex">Apie NOX</string>
     <string name="smp_servers_add">Pridėti serverį</string>
     <string name="v4_3_improved_server_configuration_desc">Pridėti serverius nuskanuojant QR kodus.</string>
     <string name="appearance_settings">Išvaizda</string>
@@ -905,7 +905,7 @@
     <string name="switch_receiving_address_question">Pakeisti gavimo adresą?</string>
     <string name="or_show_this_qr_code">Arba parodykite šį kodą</string>
     <string name="enter_one_ICE_server_per_line">ICE serveriai (vienas per liniją)</string>
-    <string name="install_simplex_chat_for_terminal">Įdiegti SimpleX Chat terminalui</string>
+    <string name="install_simplex_chat_for_terminal">Įdiegti NOX terminalui</string>
     <string name="delete_image">Ištrinti nuotrauką</string>
     <string name="password_to_show">Rodyti slaptažodį</string>
     <string name="passcode_set">Prieigos kodas nustatytas!</string>
@@ -1162,7 +1162,7 @@
     <string name="set_database_passphrase">Nustatyti duomenų slaptafrazę</string>
     <string name="set_passphrase">Nustatyti slaptafrazę</string>
     <string name="privacy_show_last_messages">Rodyti paskutines žinutes</string>
-    <string name="settings_section_title_support">Palaikykite SimpleX Chat</string>
+    <string name="settings_section_title_support">Palaikykite NOX</string>
     <string name="receipts_section_description_1">Jų galima nepaisyti kontaktų ir grupių nustatymuose.</string>
     <string name="enable_automatic_deletion_message">Šis veiksmas negali būti atšauktas - žinutės išsiųstos ir gautos anksčiau nei pasirinkta bus ištrintos. Tai gali užtrukti kelias minutes.</string>
     <string name="rcv_group_event_n_members_connected">%s, %s ir %d kiti nariai prisijungė</string>
@@ -1299,7 +1299,7 @@
     <string name="revoke_file__action">Atšaukti failą</string>
     <string name="revoke_file__title">Atšaukti failą?</string>
     <string name="icon_descr_sent_msg_status_unauthorized_send">neteisėtas siuntimas</string>
-    <string name="search_or_paste_simplex_link">Ieškoti ar įklijuoti NOX nuorodą</string>
+    <string name="search_or_paste_simplex_link">Ieškoti ar įklijuoti nuorodą</string>
     <string name="you_need_to_allow_to_send_voice">Jūs turite leisti savo kontaktui siųsti balso žinutes, kad galėtumėte siųsti jas.</string>
     <string name="you_accepted_connection">Priėmėte prisijungimą</string>
     <string name="you_invited_a_contact">Jūs pakvietėte kontaktą</string>

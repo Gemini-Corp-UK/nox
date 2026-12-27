@@ -10,7 +10,7 @@
     <string name="accept_connection_request__question">Terima permintaan koneksi?</string>
     <string name="learn_more_about_address">Tentang alamat NOX</string>
     <string name="add_contact_tab">Tambah kontak</string>
-    <string name="about_simplex">Tentang SimpleX</string>
+    <string name="about_simplex">Tentang NOX</string>
     <string name="alert_text_decryption_error_n_messages_failed_to_decrypt">%1$d pesan gagal terdekripsi.</string>
     <string name="alert_text_fragment_please_report_to_developers">Mohon laporkan ke pengembang.</string>
     <string name="chat_item_ttl_month">1 bulan</string>
@@ -46,7 +46,7 @@
     <string name="network_smp_proxy_mode_always">Selalu</string>
     <string name="settings_section_title_app">Aplikasi</string>
     <string name="appearance_settings">Tampilan</string>
-    <string name="about_simplex_chat">Tentang SimpleX Chat</string>
+    <string name="about_simplex_chat">Tentang NOX</string>
     <string name="accept">Terima</string>
     <string name="accept_call_on_lock_screen">Terima</string>
     <string name="cancel_verb">Batalkan</string>
@@ -620,7 +620,7 @@
     <string name="enable_self_destruct">Aktifkan hapus otomatis</string>
     <string name="set_passcode">Pasang kode sandi</string>
     <string name="settings_section_title_help">Bantuan</string>
-    <string name="settings_section_title_support">Dukung SimpleX Chat</string>
+    <string name="settings_section_title_support">Dukung NOX</string>
     <string name="settings_section_title_calls">Panggilan</string>
     <string name="restart_the_app_to_create_a_new_chat_profile">Mulai ulang aplikasi untuk buat profil obrolan baru.</string>
     <string name="delete_messages">Hapus pesan</string>
@@ -841,7 +841,7 @@
     <string name="smp_servers_invalid_address">Alamat server tidak valid!</string>
     <string name="network_proxy_auth_mode_isolate_by_auth_user">Gunakan kredensial proksi yang berbeda untuk setiap profil.</string>
     <string name="proxy_destination_error_failed_to_connect">Server penerusan %1$s gagal terhubung ke server tujuan %2$s. Coba lagi nanti.</string>
-    <string name="search_or_paste_simplex_link">Cari atau tempel tautan NOX</string>
+    <string name="search_or_paste_simplex_link">Cari atau tempel tautan</string>
     <string name="cannot_share_message_alert_text">Preferensi obrolan yang dipilih melarang pesan ini.</string>
     <string name="attach">Lampiran</string>
     <string name="icon_descr_context">Ikon konteks</string>
@@ -868,7 +868,7 @@
     <string name="smp_servers_check_address">Periksa alamat server dan coba lagi.</string>
     <string name="subscription_percentage">Tampilkan persentase</string>
     <string name="contribute">Kontribusi</string>
-    <string name="install_simplex_chat_for_terminal">Instal SimpleX Chat untuk terminal</string>
+    <string name="install_simplex_chat_for_terminal">Instal NOX untuk terminal</string>
     <string name="incoming_video_call">Panggilan video masuk</string>
     <string name="rcv_group_event_member_added">mengundang %1$s</string>
     <string name="group_member_role_owner">pemilik</string>
@@ -2449,7 +2449,7 @@
     <string name="relay_bar_relays_removed">%1$d relay dihapus</string>
     <string name="channel_subscriber_count_singular">%1$d pelanggan</string>
     <string name="channel_subscriber_count_plural">%1$d pelanggan</string>
-    <string name="badge_supported_simplex">%1$s mendukung SimpleX Chat. Lencana berakhir pada %2$s.</string>
+    <string name="badge_supported_simplex">%1$s mendukung NOX. Lencana berakhir pada %2$s.</string>
     <string name="relay_status_accepted">diterima</string>
     <string name="relay_status_acknowledged_roster">daftar yang di akui</string>
     <string name="relay_status_active">aktif</string>
@@ -2672,8 +2672,8 @@
     <string name="set_user_simplex_name_footer">Izinkan orang terhubung dengan Anda melalui nama yang terdaftar dengan alamat NOX Anda.</string>
     <string name="set_channel_simplex_name_footer">Izinkan orang bergabung melalui nama yang terdaftar dengan tautan saluran ini.</string>
     <string name="operator_use_for_names">Untuk meresolusi nama</string>
-    <string name="badge_supports_simplex">%s mendukung SimpleX Chat.</string>
-    <string name="badge_invested">%s berinvestasi dalam urun dana SimpleX Chat.</string>
+    <string name="badge_supports_simplex">%s mendukung NOX.</string>
+    <string name="badge_invested">%s berinvestasi dalam urun dana NOX.</string>
     <string name="badge_unverified_title">Lencana tidak terverifikasi</string>
     <string name="badge_unverified_desc">Lencana ini tidak dapat diverifikasi dan mungkin tidak asli.</string>
     <string name="badge_unknown_key_desc">Lencana ditandatangani dengan kunci yang tidak dikenali oleh versi aplikasi ini. Perbarui aplikasi untuk memverifikasi lencana ini.</string>
@@ -2701,9 +2701,9 @@
     <string name="badges_choose_your_badge_title">Pilih lencana Anda</string>
     <string name="badges_choose_your_badge_lede">Berkas lebih besar yang tersedia lebih lama.</string>
     <string name="badges_how_long_title">Berapa lama?</string>
-    <string name="badges_support_simplex_title">Dukung SimpleX</string>
+    <string name="badges_support_simplex_title">Dukung NOX</string>
     <string name="badges_support_simplex_body">Dapatkan lencana untuk mengirim berkas lebih besar (2-5GB) yang tersedia lebih lama (7-21 hari), dan untuk menampilkannya di profil Anda.</string>
-    <string name="badges_why_simplex_is_built">Mengapa SimpleX dibangun.</string>
+    <string name="badges_why_simplex_is_built">Mengapa NOX dibangun.</string>
     <string name="badges_redeem_code_button">Tukarkan kode lencana</string>
     <string name="badges_continue">Lanjutkan</string>
     <string name="badges_how_it_works_button">Cara lencana melindungi privasi Anda</string>
@@ -2713,10 +2713,10 @@
     <string name="badges_how_it_works_p3">Tidak ada yang dapat menautkan dua bukti berbeda satu sama lain atau dengan pembelian.</string>
     <string name="badges_how_it_works_read_more_with_link"><![CDATA[Baca selengkapnya di <font color="#0088ff">blog kami</font>.]]></string>
     <string name="badges_preview_my_nickname">Nama panggilan saya</string>
-    <string name="badges_banner_title">Dukung SimpleX</string>
+    <string name="badges_banner_title">Dukung NOX</string>
     <string name="badges_banner_subtitle">Dapatkan lencana + berkas lebih baik</string>
-    <string name="badges_banner_dismiss_message">Anda dapat mendukung SimpleX nanti di Pengaturan.</string>
-    <string name="badges_larger_files_longer">Dukung SimpleX untuk mengirim berkas lebih besar yang tersedia lebih lama</string>
+    <string name="badges_banner_dismiss_message">Anda dapat mendukung NOX nanti di Pengaturan.</string>
+    <string name="badges_larger_files_longer">Dukung NOX untuk mengirim berkas lebih besar yang tersedia lebih lama</string>
     <string name="badges_purchase_error">Kesalahan pembelian</string>
     <string name="badges_check_your_order_title">Periksa pesanan Anda</string>
     <string name="badges_order_duration">Durasi</string>
@@ -2806,7 +2806,7 @@
     <string name="badges_error_unexpected">Kesalahan tak terduga: %1$s</string>
     <string name="badges_error_since">Sejak</string>
     <string name="badges_error_last_attempt">Percobaan terakhir</string>
-    <string name="badges_contact_team">Hubungi tim SimpleX</string>
+    <string name="badges_contact_team">Hubungi tim NOX</string>
     <string name="badges_credential_next_check">Pemeriksaan berikutnya</string>
     <string name="badges_subscription_disclosure_monthly">Diperpanjang seharga %1$s per bulan hingga Anda membatalkannya di Google Play.</string>
     <string name="badges_subscription_disclosure_annual">Diperpanjang seharga %1$s per tahun hingga Anda membatalkannya di Google Play.</string>
@@ -2853,7 +2853,7 @@
     <string name="v7_1_invest">Miliki sebagian dari SimpleX Chat! 🚀</string>
     <string name="v7_1_supporter_badge_title">Lencana pendukung</string>
     <string name="v7_1_supporter_badge_descr">Berkas lebih besar tersedia lebih lama.</string>
-    <string name="v7_1_supporter_badge_get">Dukung SimpleX dan dapatkan lencana.</string>
+    <string name="v7_1_supporter_badge_get">Dukung NOX dan dapatkan lencana.</string>
     <string name="v7_1_supporter_badge_have">Anda sudah memiliki lencana!</string>
     <string name="v7_1_simplex_names">Nama publik NOX</string>
     <string name="v7_1_simplex_names_descr">Pendaftaran dibuka pada 12 Desember.</string>

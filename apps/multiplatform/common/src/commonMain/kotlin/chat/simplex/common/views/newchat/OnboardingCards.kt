@@ -33,10 +33,7 @@ import chat.simplex.common.model.*
 import chat.simplex.common.model.ChatController.appPrefs
 import chat.simplex.common.platform.*
 import chat.simplex.common.ui.theme.*
-import chat.simplex.common.views.chatlist.GetStakeBanner
-import chat.simplex.common.views.chatlist.openGetStake
 import chat.simplex.common.views.helpers.*
-import chat.simplex.common.views.onboarding.crowdfundingAvailable
 import chat.simplex.common.views.usersettings.UserAddressView
 import chat.simplex.res.*
 import kotlinx.coroutines.launch
@@ -143,25 +140,6 @@ fun OnboardingCardView(
   labelHeightRatio: Float,
   onClick: () -> Unit
 ) {
-  var imageAreaSize by remember { mutableStateOf(IntSize.Zero) }
-  val isDark = isInDarkTheme()
-  val stops = if (isDark) darkStops else lightStops
-  val scale = if (isDark) 1.5f else 1.2f
-
-  val brush = remember(imageAreaSize, isDark) {
-    if (imageAreaSize.width > 0 && imageAreaSize.height > 0) {
-      val aspect = imageAreaSize.height.toFloat() / imageAreaSize.width.toFloat()
-      val gp = gradientPoints(aspect, scale)
-      Brush.linearGradient(
-        colorStops = stops,
-        start = Offset(gp.startX * imageAreaSize.width, gp.startY * imageAreaSize.height),
-        end = Offset(gp.endX * imageAreaSize.width, gp.endY * imageAreaSize.height)
-      )
-    } else {
-      Brush.linearGradient(colorStops = stops)
-    }
-  }
-
   val labelBg = MaterialTheme.colors.background.mixWith(MaterialTheme.colors.onBackground, 0.97f)
     .copy(alpha = appPrefs.inAppBarsAlpha.get())
 
@@ -176,24 +154,14 @@ fun OnboardingCardView(
         Modifier
           .fillMaxWidth()
           .weight(1f)
-          .background(brush)
-          .onSizeChanged { imageAreaSize = it }
+          .background(MaterialTheme.colors.surface)
       ) {
-        if (BuildConfigCommon.SIMPLEX_ASSETS) {
-          Image(
-            painterResource(if (isDark) imageNameLight else imageName),
-            contentDescription = null,
-            contentScale = ContentScale.Fit,
-            modifier = Modifier.fillMaxSize()
-          )
-        } else {
-          Icon(
-            painterResource(icon),
-            contentDescription = null,
-            modifier = Modifier.size(64.dp).align(Alignment.Center),
-            tint = MaterialTheme.colors.primary
-          )
-        }
+        Icon(
+          painterResource(icon),
+          contentDescription = null,
+          modifier = Modifier.size(64.dp).align(Alignment.Center),
+          tint = MaterialTheme.colors.onBackground
+        )
       }
       Box(
         Modifier
@@ -207,14 +175,6 @@ fun OnboardingCardView(
           verticalArrangement = Arrangement.spacedBy(6.dp)
         ) {
           Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            if (BuildConfigCommon.SIMPLEX_ASSETS) {
-              Icon(
-                painterResource(icon),
-                contentDescription = null,
-                modifier = Modifier.size(24.dp),
-                tint = MaterialTheme.colors.primary
-              )
-            }
             Text(
               title,
               style = (if (appPlatform.isDesktop) MaterialTheme.typography.h3 else MaterialTheme.typography.h4).copy(fontWeight = FontWeight.Medium),
@@ -429,24 +389,10 @@ fun ConnectOnboardingView() {
     }
   }
 
-  val getStakeBannerDismissed = remember { appPrefs.getStakeBannerDismissed.state }
-  val showGetStakeBanner = chatModel.bannerSlotFree(ChatListBanner.GetStake) && crowdfundingAvailable() && !getStakeBannerDismissed.value
-  // on desktop the pages span the window, but the banner keeps the width it has in the chat list
-  val bannerMaxWidth = if (appPlatform.isDesktop) DEFAULT_START_MODAL_WIDTH * fontSizeSqrtMultiplier else Dp.Unspecified
   val content = @Composable {
     Column(Modifier.fillMaxSize()) {
       Box(Modifier.weight(1f).fillMaxWidth()) {
         pager()
-      }
-      if (showGetStakeBanner) {
-        SideEffect { chatModel.chatListBanner = ChatListBanner.GetStake }
-        Box(Modifier.align(Alignment.CenterHorizontally).widthIn(max = bannerMaxWidth).padding(start = DEFAULT_PADDING, end = DEFAULT_PADDING, bottom = 8.dp)) {
-          GetStakeBanner(
-            showDismiss = false,
-            onTap = cardClickOverride ?: { openGetStake(if (appPlatform.isDesktop) ModalManager.center else ModalManager.start) },
-            onDismiss = {}
-          )
-        }
       }
     }
   }

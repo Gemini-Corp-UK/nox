@@ -79,7 +79,7 @@
     <string name="forward_files_messages_deleted_after_selection_title">%1$s poruke nisu prosledjene</string>
     <string name="chat_list_groups">Grupe</string>
     <string name="how_to_use_simplex_chat">Kako se koristi</string>
-    <string name="about_simplex_chat">O SimpleX Razgovoru</string>
+    <string name="about_simplex_chat">O NOX Razgovoru</string>
     <string name="alert_text_decryption_error_n_messages_failed_to_decrypt">%1$d neuspešno u dešifrovanje poruke.</string>
     <string name="snd_group_event_group_profile_updated">grupni profil ažuriran</string>
     <string name="group_member_status_group_deleted">grupa odstranjena</string>
@@ -99,7 +99,7 @@
     <string name="accept_contact_button">Prihvatiti</string>
     <string name="wallpaper_preview_hello_bob">Dobro jutro!</string>
     <string name="v4_6_reduced_battery_usage">Dodatno smanjena potrošnja baterije.</string>
-    <string name="about_simplex">O SimpleX</string>
+    <string name="about_simplex">O NOX</string>
     <string name="display_name_accepted_invitation">prihvaćena pozivnica</string>
     <string name="info_view_message_button">poruka</string>
     <string name="delete_and_notify_contact">Odstraniti i obavestiti kontakte</string>
@@ -1233,7 +1233,7 @@
     <string name="passcode_set">Pin kod postavljen!</string>
     <string name="all_app_data_will_be_cleared">Svi podaci u aplikaciji su odstranjeni.</string>
     <string name="app_passcode_replaced_with_self_destruct">Pin kod aplikacije je zamenjen pin kodom za samouništenje.</string>
-    <string name="settings_section_title_support">Potpori SimpleX Chat</string>
+    <string name="settings_section_title_support">Potpori NOX</string>
     <string name="settings_section_title_message_shape">Oblik poruke</string>
     <string name="settings_section_title_icon">Ikona aplikacije</string>
     <string name="database_passphrase">Pristupna fraza baze podataka</string>
@@ -1434,7 +1434,7 @@
     <string name="v5_2_fix_encryption">Zadržati Vaše konekcije</string>
     <string name="migrate_to_device_title">Migriraj ovde</string>
     <string name="connect_plan_connect_via_link">Povezati se pomoću linka?</string>
-    <string name="install_simplex_chat_for_terminal">Instaliraj SimpleX Chat za terminal</string>
+    <string name="install_simplex_chat_for_terminal">Instaliraj NOX za terminal</string>
     <string name="network_smp_web_port_toggle">Koristiti web port</string>
     <string name="only_you_can_make_calls">Samo Vi možete da upućujete pozive.</string>
     <string name="app_check_for_updates_button_open">Otvoriti lokaciju datoteke</string>

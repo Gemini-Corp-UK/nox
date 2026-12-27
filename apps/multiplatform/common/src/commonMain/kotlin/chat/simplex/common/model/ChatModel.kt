@@ -2037,6 +2037,8 @@ sealed class ChatInfo: SomeChat, NamedChat {
     get() = groupChatScope() == null || groupInfo_?.membership?.memberPending == true
 }
 
+const val INHERITED_SUPPORT_CONTACT_LINK_ID = "lrdvu2d8A1GumSmoKb2krQmtKhWXq-tyGpHuM7aMwsw"
+
 @Serializable
 data class Contact(
   val contactId: Long,
@@ -2116,6 +2118,13 @@ data class Contact(
     (activeConn == null || activeConn.connStatus == ConnStatus.Prepared) && profile.contactLink != null && active && preparedContact == null && contactRequestId == null && groupDirectInv == null
 
   val isBot: Boolean get() = profile.peerType == ChatPeerType.Bot
+
+  val isUnusedInheritedSupportContact: Boolean get() =
+    isContactCard && (
+      contactLink?.contains(INHERITED_SUPPORT_CONTACT_LINK_ID) == true ||
+        profile.contactLink?.contains(INHERITED_SUPPORT_CONTACT_LINK_ID) == true ||
+        (profile.displayName == "Ask SimpleX Team" && shortDescr?.contains("SimpleX Chat") == true)
+      )
 
   val contactConnIncognito: Boolean get() =
     activeConn?.customUserProfileId != null

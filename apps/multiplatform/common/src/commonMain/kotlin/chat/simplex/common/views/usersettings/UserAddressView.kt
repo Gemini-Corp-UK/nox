@@ -287,17 +287,15 @@ private fun UserAddressLayout(
     if (!onboarding) {
       AppBarTitle(stringResource(MR.strings.simplex_address), hostDevice(user?.remoteHostId))
     }
-    if (BuildConfigCommon.SIMPLEX_ASSETS && userAddress != null) {
-      Image(
-        painterResource(if (isInDarkTheme()) {
-          if (onboarding) MR.images.simplex_address_light else MR.images.simplex_address_small_light
-        } else {
-          if (onboarding) MR.images.simplex_address else MR.images.simplex_address_small
-        }),
-        contentDescription = null,
-        contentScale = ContentScale.Fit,
-        modifier = Modifier.fillMaxWidth()
-      )
+    if (userAddress != null) {
+      Box(Modifier.fillMaxWidth().padding(vertical = DEFAULT_PADDING), contentAlignment = Alignment.Center) {
+        Icon(
+          painterResource(MR.images.ic_qr_code),
+          contentDescription = null,
+          modifier = Modifier.size(56.dp),
+          tint = MaterialTheme.colors.onBackground
+        )
+      }
     }
     Column(
       Modifier.fillMaxWidth().padding(bottom = DEFAULT_PADDING_HALF),

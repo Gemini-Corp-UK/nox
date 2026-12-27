@@ -96,10 +96,7 @@ fun CreateProfile(chatModel: ChatModel, close: () -> Unit) {
           horizontalArrangement = Arrangement.Center,
           verticalAlignment = Alignment.CenterVertically
         ) {
-          Box(
-            modifier = if (BuildConfigCommon.SIMPLEX_ASSETS) Modifier.padding(horizontal = 3.dp) else Modifier,
-            contentAlignment = Alignment.Center
-          ) {
+          Box(contentAlignment = Alignment.Center) {
             Box(contentAlignment = Alignment.TopEnd) {
               Box(contentAlignment = Alignment.Center) {
                 ProfileImage(107.dp, image = profileImage.value, modifier = Modifier.centeredIn(128.dp))
@@ -109,14 +106,6 @@ fun CreateProfile(chatModel: ChatModel, close: () -> Unit) {
                 DeleteImageButton { profileImage.value = null }
               }
             }
-          }
-          if (BuildConfigCommon.SIMPLEX_ASSETS) {
-            Image(
-              painterResource(if (isInDarkTheme()) MR.images.create_profile_light else MR.images.create_profile),
-              contentDescription = null,
-              contentScale = ContentScale.Fit,
-              modifier = Modifier.height(140.dp)
-            )
           }
         }
         Column(Modifier.padding(horizontal = DEFAULT_PADDING)) {

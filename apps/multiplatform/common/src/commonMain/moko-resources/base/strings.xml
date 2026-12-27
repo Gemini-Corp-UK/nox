@@ -24,7 +24,7 @@
   <string name="connect_plan_you_are_admin">You are an admin</string>
   <string name="connect_plan_you_are_owner">You are an owner</string>
   <string name="error_parsing_uri_title">Invalid link</string>
-  <string name="error_parsing_uri_desc">Please check that NOX link is correct.</string>
+  <string name="error_parsing_uri_desc">Please check that the link is correct.</string>
   <string name="app_link_not_supported">Update the app to open this link.</string>
 
   <!-- MainActivity.kt -->
@@ -109,11 +109,11 @@
   <string name="description_via_one_time_link_incognito">incognito via one-time link</string>
 
   <!-- FormattedText, SimpleX links - ChatModel.kt -->
-  <string name="simplex_link_contact">NOX contact address</string>
-  <string name="simplex_link_invitation">NOX one-time invitation</string>
-  <string name="simplex_link_group">NOX group link</string>
-  <string name="simplex_link_channel">NOX channel link</string>
-  <string name="simplex_link_relay">NOX relay address</string>
+  <string name="simplex_link_contact">Contact address</string>
+  <string name="simplex_link_invitation">One-time invitation</string>
+  <string name="simplex_link_group">Group link</string>
+  <string name="simplex_link_channel">Channel link</string>
+  <string name="simplex_link_relay">Relay address</string>
   <string name="simplex_link_connection">via %1$s</string>
   <string name="chain_address_chain_id">chain %1$s</string>
   <string name="chain_address_unknown_token">unknown token</string>
@@ -125,11 +125,11 @@
   <string name="address_signing_notice_title">Chain address</string>
   <string name="address_signing_notice_desc">Signed in groups and channels to protect message integrity.</string>
   <string name="sign_and_send">Sign &amp; send</string>
-  <string name="simplex_link_mode">NOX links</string>
+  <string name="simplex_link_mode">Links</string>
   <string name="simplex_link_mode_description">Description</string>
   <string name="simplex_link_mode_full">Full link</string>
   <string name="simplex_link_mode_browser">Via browser</string>
-  <string name="simplex_link_mode_browser_warning">Opening the link in the browser may reduce connection privacy and security. Untrusted NOX links will be red.</string>
+  <string name="simplex_link_mode_browser_warning">Opening the link in the browser may reduce connection privacy and security. Untrusted links will be red.</string>
 
   <!-- Reports - ChatModel.kt -->
   <string name="report_reason_spam">Spam</string>
@@ -234,11 +234,11 @@
   <string name="simplex_name_price_for_years">%1$s for %2$d years</string>
   <string name="simplex_name_available_registration_desc">%1$s is available for registration.</string>
   <string name="simplex_name_own_available_registration_desc">Your name %1$s is no longer registered. It is available for registration.</string>
-  <string name="simplex_name_reserved_community_desc">%1$s is reserved for community. Please contact SimpleX Chat if you are interested in using it.</string>
+  <string name="simplex_name_reserved_community_desc">%1$s is reserved for community. Please contact the developers if you are interested in using it.</string>
   <string name="simplex_name_register">Register</string>
   <string name="simplex_name_re_register">Re-register</string>
   <string name="simplex_name_renew">Renew</string>
-  <string name="simplex_name_connect_simplex_team">Connect to SimpleX team</string>
+  <string name="simplex_name_connect_simplex_team">Contact the developers</string>
   <string name="simplex_name_unconfirmed">Unconfirmed name</string>
   <string name="simplex_name_unconfirmed_desc">The NOX name %1$s is registered, but not added to profile. If you registered it, please add it to your address or channel profile.</string>
   <string name="channel_temporarily_unavailable">Channel temporarily unavailable</string>
@@ -545,7 +545,7 @@
   <string name="open_to_accept">Open to accept</string>
   <string name="contact_should_accept">contact should accept…</string>
   <string name="connect_with_contact_name_question">Connect with %1$s?</string>
-  <string name="search_or_paste_simplex_link">Search or paste NOX link</string>
+  <string name="search_or_paste_simplex_link">Search or paste a link</string>
 
   <!-- ChatView.kt -->
   <string name="no_selected_chat">No selected chat</string>
@@ -646,7 +646,7 @@
   <string name="compose_send_direct_message_to_connect">Send direct message to connect</string>
   <string name="compose_forward_messages_n">Forwarding %1$s messages</string>
   <string name="compose_save_messages_n">Saving %1$s messages</string>
-  <string name="simplex_links_not_allowed">NOX links not allowed</string>
+  <string name="simplex_links_not_allowed">Links not allowed</string>
   <string name="files_and_media_not_allowed">Files and media not allowed</string>
   <string name="voice_messages_not_allowed">Voice messages not allowed</string>
   <string name="compose_message_placeholder">Message</string>
@@ -1048,12 +1048,12 @@
   <string name="retry_verb">Retry</string>
   <string name="share_this_1_time_link">Share this 1-time invite link</string>
   <string name="paste_the_link_you_received">Paste the link you received</string>
-  <string name="the_text_you_pasted_is_not_a_link">The text you pasted is not a NOX link.</string>
+  <string name="the_text_you_pasted_is_not_a_link">The text you pasted is not a link.</string>
   <string name="tap_to_paste_link">Tap to paste link</string>
   <string name="loading_profile">Loading profile…</string>
 
   <string name="invalid_qr_code">Invalid QR code</string>
-  <string name="code_you_scanned_is_not_simplex_link_qr_code">The code you scanned is not a NOX link QR code.</string>
+  <string name="code_you_scanned_is_not_simplex_link_qr_code">The code you scanned is not a link QR code.</string>
 
   <string name="deleted_chats">Archived contacts</string>
   <string name="no_filtered_contacts">No filtered contacts</string>
@@ -1084,13 +1084,13 @@
   <string name="your_chat_profiles">Your chat profiles</string>
   <string name="create_chat_profile">Create chat profile</string>
   <string name="database_passphrase_and_export">Database passphrase &amp; export</string>
-  <string name="about_simplex_chat">About SimpleX Chat</string>
+  <string name="about_simplex_chat">About NOX</string>
   <string name="how_to_use_simplex_chat">How to use it</string>
   <string name="markdown_help">Markdown help</string>
   <string name="markdown_in_messages">Markdown in messages</string>
   <string name="chat_with_the_founder">Send questions and ideas</string>
   <string name="send_us_an_email">Send us email</string>
-  <string name="follow_simplex_network_news">Follow SimpleX Network News</string>
+  <string name="follow_simplex_network_news">Follow network news</string>
   <string name="chat_lock">NOX Lock</string>
   <string name="chat_console">Chat console</string>
   <string name="message_servers">Message servers</string>
@@ -1115,7 +1115,7 @@
   <string name="smp_save_servers_question">Save servers?</string>
   <string name="media_and_file_servers">Media &amp; file servers</string>
   <string name="subscription_percentage">Show percentage</string>
-  <string name="install_simplex_chat_for_terminal">Install SimpleX Chat for terminal</string>
+  <string name="install_simplex_chat_for_terminal">Install the terminal app</string>
   <string name="reset_all_hints">Reset all hints</string>
   <string name="star_on_github">Star on GitHub</string>
   <string name="contribute">Contribute</string>
@@ -1330,7 +1330,7 @@
   <string name="create_address_button">Create</string>
   <string name="invalid_name">Invalid name!</string>
   <string name="correct_name_to">Correct name to %s?</string>
-  <string name="about_simplex">About SimpleX</string>
+  <string name="about_simplex">About NOX</string>
 
   <!-- markdown demo - MarkdownHelpView.kt -->
   <string name="how_to_use_markdown">How to use markdown</string>
@@ -1390,7 +1390,7 @@
   <string name="onboarding_private_and_secure">Private and secure messaging.</string>
   <string name="onboarding_first_network">The first network where you own\nyour contacts and groups.</string>
   <string name="get_started">Get started</string>
-  <string name="why_simplex_is_built">Why SimpleX is built.</string>
+  <string name="why_simplex_is_built">Why NOX is built.</string>
   <string name="onboarding_your_profile">Your profile</string>
   <string name="onboarding_on_your_phone">On your phone, not on servers.</string>
   <string name="onboarding_no_account">No account. No phone. No email. No ID.\nThe most secure encryption.</string>
@@ -1625,7 +1625,7 @@
   <string name="settings_section_title_settings">Settings</string>
   <string name="settings_section_title_chat_database">Chat database</string>
   <string name="settings_section_title_help">Help</string>
-  <string name="settings_section_title_support">Support SimpleX Chat</string>
+  <string name="settings_section_title_support">Support NOX</string>
   <string name="settings_section_title_app">App</string>
   <string name="settings_section_title_device">Device</string>
   <string name="settings_section_title_chats">Chats</string>
@@ -2435,7 +2435,7 @@
   <string name="message_reactions">Message reactions</string>
   <string name="voice_messages">Voice messages</string>
   <string name="files_and_media">Files and media</string>
-  <string name="simplex_links">NOX links</string>
+  <string name="simplex_links">Links</string>
   <string name="recent_history">Visible history</string>
   <string name="audio_video_calls">Audio/video calls</string>
   <string name="feature_enabled">enabled</string>
@@ -2500,8 +2500,8 @@
   <string name="prohibit_message_reactions_group">Prohibit messages reactions.</string>
   <string name="allow_to_send_files">Allow to send files and media.</string>
   <string name="prohibit_sending_files">Prohibit sending files and media.</string>
-  <string name="allow_to_send_simplex_links">Allow to send NOX links.</string>
-  <string name="prohibit_sending_simplex_links">Prohibit sending NOX links</string>
+  <string name="allow_to_send_simplex_links">Allow to send links.</string>
+  <string name="prohibit_sending_simplex_links">Prohibit sending links</string>
   <string name="enable_sending_recent_history">Send up to 100 last messages to new members.</string>
   <string name="disable_sending_recent_history">Do not send history to new members.</string>
   <string name="enable_sending_member_reports">Allow to report messsages to moderators.</string>
@@ -2520,8 +2520,8 @@
   <string name="message_reactions_are_prohibited">Message reactions are prohibited.</string>
   <string name="group_members_can_send_files">Members can send files and media.</string>
   <string name="files_are_prohibited_in_group">Files and media are prohibited.</string>
-  <string name="group_members_can_send_simplex_links">Members can send NOX links.</string>
-  <string name="simplex_links_are_prohibited_in_group">NOX links are prohibited.</string>
+  <string name="group_members_can_send_simplex_links">Members can send links.</string>
+  <string name="simplex_links_are_prohibited_in_group">Links are prohibited.</string>
   <string name="recent_history_is_sent_to_new_members">Up to 100 last messages are sent to new members.</string>
   <string name="recent_history_is_not_sent_to_new_members">History is not sent to new members.</string>
   <string name="group_members_can_send_reports">Members can report messsages to moderators.</string>
@@ -2548,7 +2548,7 @@
   <string name="group_members_can_add_message_reactions_channel">Subscribers can add message reactions.</string>
   <string name="group_members_can_send_voice_channel">Subscribers can send voice messages.</string>
   <string name="group_members_can_send_files_channel">Subscribers can send files and media.</string>
-  <string name="group_members_can_send_simplex_links_channel">Subscribers can send NOX links.</string>
+  <string name="group_members_can_send_simplex_links_channel">Subscribers can send links.</string>
   <string name="group_members_can_send_reports_channel">Subscribers can report messsages to moderators.</string>
   <string name="recent_history_is_sent_to_new_members_channel">Up to 100 last messages are sent to new subscribers.</string>
   <string name="recent_history_is_not_sent_to_new_members_channel">History is not sent to new subscribers.</string>
@@ -3286,9 +3286,9 @@
   <string name="tray_tooltip_unread">NOX — %d unread</string>
   <string name="appearance_minimize_to_tray">Close to tray</string>
   <string name="appearance_minimize_to_tray_desc">Runs in background to receive messages</string>
-  <string name="badge_supports_simplex">%s supports SimpleX Chat.</string>
-  <string name="badge_supported_simplex">%1$s supported SimpleX Chat. The badge expired on %2$s.</string>
-  <string name="badge_invested">%s invested in SimpleX Chat crowdfunding.</string>
+  <string name="badge_supports_simplex">%s supports NOX.</string>
+  <string name="badge_supported_simplex">%1$s supported NOX. The badge expired on %2$s.</string>
+  <string name="badge_invested">%s invested in crowdfunding.</string>
   <string name="badge_unverified_title">Unverified badge</string>
   <string name="badge_unverified_desc">This badge could not be verified and may not be genuine.</string>
   <string name="badge_unknown_key_title">Badge cannot be verified</string>
@@ -3317,9 +3317,9 @@
   <string name="badges_choose_your_badge_title">Choose your badge</string>
   <string name="badges_choose_your_badge_lede">Larger files that stay available longer.</string>
   <string name="badges_how_long_title">How long?</string>
-  <string name="badges_support_simplex_title">Support SimpleX</string>
+  <string name="badges_support_simplex_title">Support NOX</string>
   <string name="badges_support_simplex_body">Get a badge to send larger files (2-5GB) that stay available longer (7-21 days), and to show it on your profile.</string>
-  <string name="badges_why_simplex_is_built">Why SimpleX is built.</string>
+  <string name="badges_why_simplex_is_built">Why NOX is built.</string>
   <string name="badges_redeem_code_button">Redeem badge code</string>
   <string name="badges_continue">Continue</string>
   <string name="badges_how_it_works_button">How badges protect your privacy</string>
@@ -3329,10 +3329,10 @@
   <string name="badges_how_it_works_p3">Nobody can link two different proofs to each other or to the purchase.</string>
   <string name="badges_how_it_works_read_more_with_link"><![CDATA[Read more in <font color="#0088ff">our blog</font>.]]></string>
   <string name="badges_preview_my_nickname">My nickname</string>
-  <string name="badges_banner_title">Support SimpleX</string>
+  <string name="badges_banner_title">Support NOX</string>
   <string name="badges_banner_subtitle">Get badge + better files</string>
-  <string name="badges_banner_dismiss_message">You can support SimpleX later in Settings.</string>
-  <string name="badges_larger_files_longer">Support SimpleX to send larger files that stay available longer</string>
+  <string name="badges_banner_dismiss_message">You can support NOX later in Settings.</string>
+  <string name="badges_larger_files_longer">Support NOX to send larger files that stay available longer</string>
   <string name="badges_purchase_error">Purchase error</string>
   <string name="badges_check_your_order_title">Check your order</string>
   <string name="badges_order_duration">Duration</string>
@@ -3423,7 +3423,7 @@
   <string name="badges_error_unexpected">Unexpected error: %1$s</string>
   <string name="badges_error_since">Since</string>
   <string name="badges_error_last_attempt">Last attempt</string>
-  <string name="badges_contact_team">Contact SimpleX team</string>
+  <string name="badges_contact_team">Contact the developers</string>
   <string name="badges_credential_next_check">Next check</string>
   <string name="badges_subscription_disclosure_monthly">Renews at %1$s a month until you cancel it in Google Play.</string>
   <string name="badges_subscription_disclosure_annual">Renews at %1$s a year until you cancel it in Google Play.</string>
@@ -3473,7 +3473,7 @@
   <string name="v7_1_supporter_badge_title">Supporter badges</string>
   <string name="v7_1_supporter_badge_body">Send larger files\navailable for longer.</string>
   <string name="v7_1_supporter_badge_descr">Larger files available for longer.</string>
-  <string name="v7_1_supporter_badge_get">Support SimpleX and get a badge.</string>
+  <string name="v7_1_supporter_badge_get">Support NOX and get a badge.</string>
   <string name="v7_1_supporter_badge_have">You already have a badge!</string>
   <string name="v7_1_simplex_names">NOX public names</string>
   <string name="v7_1_simplex_names_descr">Registration opens December 12.</string>

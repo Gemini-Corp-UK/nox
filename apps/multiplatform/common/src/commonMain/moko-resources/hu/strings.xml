@@ -15,10 +15,10 @@
     <string name="send_disappearing_message_30_seconds">30 másodperc</string>
     <string name="one_time_link_short">Egyszer használható meghívó</string>
     <string name="contact_wants_to_connect_via_call">%1$s szeretne kapcsolatba lépni Önnel a következőn keresztül:</string>
-    <string name="about_simplex_chat">A SimpleX Chat névjegye</string>
+    <string name="about_simplex_chat">A NOX névjegye</string>
     <string name="chat_item_ttl_day">1 nap</string>
     <string name="abort_switch_receiving_address">Cím módosításának megszakítása</string>
-    <string name="about_simplex">A SimpleXről</string>
+    <string name="about_simplex">A NOXről</string>
     <string name="color_primary">Kiemelőszín</string>
     <string name="callstatus_accepted">fogadott hívás</string>
     <string name="network_enable_socks_info">Hozzáférés a kiszolgálókhoz SOCKS proxyn a következő porton keresztül: %d? A proxyt el kell indítani, mielőtt engedélyezné ezt a beállítást.</string>
@@ -812,7 +812,7 @@
     <string name="chat_preferences_no">nem</string>
     <string name="v4_5_reduced_battery_usage_descr">Hamarosan további fejlesztések érkeznek!</string>
     <string name="feature_off">kikapcsolva</string>
-    <string name="install_simplex_chat_for_terminal">SimpleX Chat telepítése a terminálhoz</string>
+    <string name="install_simplex_chat_for_terminal">NOX telepítése a terminálhoz</string>
     <string name="self_destruct_new_display_name">Új megjelenítendő név:</string>
     <string name="new_passphrase">Új jelmondat…</string>
     <string name="callstatus_missed">nem fogadott hívás</string>
@@ -994,7 +994,7 @@
     <string name="smp_save_servers_question">Menti a kiszolgálókat?</string>
     <string name="v4_2_security_assessment_desc">A SimpleX Chat biztonsága a Trail of Bits által lett auditálva.</string>
     <string name="rcv_group_event_updated_group_profile">frissítette a csoport profilját</string>
-    <string name="settings_section_title_support">Támogassa a SimpleX Chatet</string>
+    <string name="settings_section_title_support">Támogassa a NOXet</string>
     <string name="simplex_service_notification_title">NOX szolgáltatás</string>
     <string name="observer_cant_send_message_title">Ön megfigyelő</string>
     <string name="is_verified">%s ellenőrizve</string>
@@ -1460,7 +1460,7 @@
     <string name="or_scan_qr_code">Vagy QR-kód beolvasása</string>
     <string name="invalid_qr_code">Érvénytelen QR-kód</string>
     <string name="keep_invitation_link">Megtartás</string>
-    <string name="search_or_paste_simplex_link">Keressen vagy adjon meg egy NOX-hivatkozást</string>
+    <string name="search_or_paste_simplex_link">Keressen vagy adjon meg egy hivatkozást</string>
     <string name="show_internal_errors">Belső hibák megjelenítése</string>
     <string name="agent_critical_error_title">Kritikus hiba</string>
     <string name="agent_internal_error_title">Belső hiba</string>
@@ -2679,7 +2679,7 @@
     <string name="onboarding_configure_notifications">Értesítések beállítása</string>
     <string name="onboarding_configure_routers">Útválasztók beállítása</string>
     <string name="members_can_chat_with_admins_channel">A feliratkozók cseveghetnek az adminisztrátorokkal.</string>
-    <string name="why_simplex_is_built">Miért jött létre a SimpleX.</string>
+    <string name="why_simplex_is_built">Miért jött létre a NOX.</string>
     <string name="onboarding_your_network">Saját hálózat</string>
     <string name="onboarding_your_profile">Saját profil létrehozása</string>
     <string name="onboarding_first_network">Az első hálózat, ahol Ön birtokolja\na saját kapcsolatait és csoportjait.</string>
@@ -2748,9 +2748,9 @@
     <string name="channel_owner_count_plural">%1$d tulajdonos</string>
     <string name="channel_owners_contributors_count">%1$d tulajdonos és közreműködő</string>
     <string name="relay_status_acknowledged_roster">visszaigazolt névsor</string>
-    <string name="badge_supports_simplex">%s támogatja a SimpleX Chatet.</string>
-    <string name="badge_supported_simplex">%1$s támogatta a SimpleX Chatet. A kitűző lejárt ekkor: %2$s.</string>
-    <string name="badge_invested">%s befektetett a SimpleX Chat közösségi finanszírozásába.</string>
+    <string name="badge_supports_simplex">%s támogatja a NOXet.</string>
+    <string name="badge_supported_simplex">%1$s támogatta a NOXet. A kitűző lejárt ekkor: %2$s.</string>
+    <string name="badge_invested">%s befektetett a NOX közösségi finanszírozásába.</string>
     <string name="badge_unverified_title">Ellenőrizetlen kitűző</string>
     <string name="badge_unverified_desc">Nem sikerült ellenőrizni ezt a kitűzőt, és lehet, hogy nem eredeti.</string>
     <string name="badge_unknown_key_title">Nem lehetett ellenőrizni a kitűzőt</string>
@@ -2842,9 +2842,9 @@
     <string name="badges_period_annual">Évente</string>
     <string name="badges_billing_footer_subscribe">Megújul ekkor: %1$s. Bármikor lemondható.</string>
     <string name="badges_billing_footer_one_month">Lejár ekkor: %1$s.</string>
-    <string name="badges_support_simplex_title">Támogassa a SimpleXet</string>
+    <string name="badges_support_simplex_title">Támogassa a NOXet</string>
     <string name="badges_support_simplex_body">Szerezzen kitűzőt, hogy nagyméretű fájlokat (2-5 GB) küldhessen, amelyek tovább (7-21 napig) maradnak elérhetők az átjátszókon, és hogy megjeleníthesse azt a profilján.</string>
-    <string name="badges_why_simplex_is_built">Miért jött létre a SimpleX.</string>
+    <string name="badges_why_simplex_is_built">Miért jött létre a NOX.</string>
     <string name="badges_redeem_code_button">Kitűzőkód beváltása</string>
     <string name="badges_continue">Folytatás</string>
     <string name="badges_how_it_works_button">Hogyan védik a kitűzők a magánszféráját</string>
@@ -2853,9 +2853,9 @@
     <string name="badges_how_it_works_p2">Ahhoz, hogy egy partnernek vagy egy kiszolgálónak bizonyítsa, hogy van kitűzője, az alkalmazás egy új bizonyítékot hoz létre, amely csak a kitűző típusát és a hétre kerekített lejárati dátumot fedi fel.</string>
     <string name="badges_how_it_works_p3">Senki sem tud két különböző bizonyítékot összekapcsolni egymással vagy a vásárlással.</string>
     <string name="badges_preview_my_nickname">Saját becenév</string>
-    <string name="badges_banner_title">Támogassa a SimpleXet</string>
+    <string name="badges_banner_title">Támogassa a NOXet</string>
     <string name="badges_banner_subtitle">Szerezzen kitűzőt és küldjön nagyméretű fájlokat</string>
-    <string name="badges_banner_dismiss_message">Később támogathatja a SimpleXet a beállításokban.</string>
+    <string name="badges_banner_dismiss_message">Később támogathatja a NOXet a beállításokban.</string>
     <string name="badges_purchase_error">Vásárlási hiba</string>
     <string name="badges_redeem_code_title">Kód beváltása</string>
     <string name="badges_redeem_code_body">Illessze be a kapott kódot.</string>
@@ -2903,7 +2903,7 @@
     <string name="markdown_formatted_view">Formázott nézet</string>
     <string name="markdown_text_view">Szöveges nézet</string>
     <string name="markdown_file_bidi_warning">Ez a fájl szövegirányt jelölő karaktereket tartalmaz. A szöveg az írásmódtól eltérő sorrendben jelenhet meg.</string>
-    <string name="follow_simplex_network_news">Kövesse a SimpleX Network híreit</string>
+    <string name="follow_simplex_network_news">Kövesse a NOX Network híreit</string>
     <string name="storage">Tárhely</string>
     <string name="storage_total">Összesen</string>
     <string name="callstate_reconnecting">újrakapcsolódás…</string>
@@ -2925,7 +2925,7 @@
     <string name="badges_choose_your_badge_lede">Nagyméretű fájlok küldése, amelyek tovább maradnak elérhetők az átjátszókon.</string>
     <string name="badges_how_long_title">Mennyi ideig?</string>
     <string name="badges_how_it_works_read_more_with_link"><![CDATA[További tudnivalókat a <font color="#0088ff">blogunkban</font> talál.]]></string>
-    <string name="badges_larger_files_longer">Támogassa a SimpleXet és küldjön nagyméretű fájlokat, amelyek tovább maradnak elérhetők az átjátszókon</string>
+    <string name="badges_larger_files_longer">Támogassa a NOXet és küldjön nagyméretű fájlokat, amelyek tovább maradnak elérhetők az átjátszókon</string>
     <string name="badges_check_your_order_title">Ellenőrizze a megrendelését</string>
     <string name="badges_order_duration">Időtartam</string>
     <string name="badges_order_total">Összesen</string>
@@ -2985,7 +2985,7 @@
     <string name="badges_error_unexpected">Váratlan hiba: %1$s</string>
     <string name="badges_error_since">Ekkortól</string>
     <string name="badges_error_last_attempt">Utolsó kísérlet</string>
-    <string name="badges_contact_team">Lépjen kapcsolatba a SimpleX csapatával</string>
+    <string name="badges_contact_team">Lépjen kapcsolatba a NOX csapatával</string>
     <string name="badges_credential_next_check">Következő ellenőrzés</string>
     <string name="chat_layout">Csevegés elrendezése</string>
     <string name="chat_layout_classic">Klasszikus</string>
@@ -3053,7 +3053,7 @@
     <string name="v7_1_simplex_names_descr">A regisztráció december 12-én indul.</string>
     <string name="v7_1_simplex_names_open_descr">A regisztráció megnyílt.</string>
     <string name="v7_1_simplex_names">Nyilvános NOX-nevek</string>
-    <string name="v7_1_supporter_badge_get">Támogassa a SimpleXet és szerezzen egy kitűzőt.</string>
+    <string name="v7_1_supporter_badge_get">Támogassa a NOXet és szerezzen egy kitűzőt.</string>
     <string name="v7_1_supporter_badge_have">Önnek már van egy kitűzője!</string>
     <string name="badges_your_legend_badge">Saját legendás kitűző</string>
     <string name="badges_benefits">Előnyök</string>

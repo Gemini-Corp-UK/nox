@@ -468,19 +468,13 @@ fun ActiveProfilePicker(
 private fun InviteView(rhId: Long?, connLinkInvitation: CreatedConnLink, contactConnection: MutableState<PendingContactConnection?>, onboarding: Boolean = false) {
   val showShortLink = remember { mutableStateOf(true) }
 
-  if (BuildConfigCommon.SIMPLEX_ASSETS) {
-    Image(
-      painterResource(if (isInDarkTheme()) {
-        if (onboarding) MR.images.one_time_link_light else MR.images.one_time_link_small_light
-      } else {
-        if (onboarding) MR.images.one_time_link else MR.images.one_time_link_small
-      }),
+  Box(Modifier.fillMaxWidth().padding(vertical = DEFAULT_PADDING), contentAlignment = Alignment.Center) {
+    Icon(
+      painterResource(MR.images.ic_share),
       contentDescription = null,
-      contentScale = ContentScale.Fit,
-      modifier = Modifier.fillMaxWidth()
+      modifier = Modifier.size(56.dp),
+      tint = MaterialTheme.colors.onBackground
     )
-  } else {
-    Spacer(Modifier.height(10.dp))
   }
 
   if (onboarding) {
@@ -632,16 +626,12 @@ private fun ConnectView(rhId: Long?, showQRCodeScanner: MutableState<Boolean>, p
     }
   }
 
-  if (BuildConfigCommon.SIMPLEX_ASSETS) {
-    Image(
-      painterResource(if (isInDarkTheme()) {
-        if (onboarding) MR.images.connect_via_link_light else MR.images.connect_via_link_small_light
-      } else {
-        if (onboarding) MR.images.connect_via_link else MR.images.connect_via_link_small
-      }),
+  Box(Modifier.fillMaxWidth().padding(vertical = DEFAULT_PADDING), contentAlignment = Alignment.Center) {
+    Icon(
+      painterResource(if (appPlatform.isAndroid) MR.images.ic_qr_code_scanner else MR.images.ic_add_link),
       contentDescription = null,
-      contentScale = ContentScale.Fit,
-      modifier = Modifier.fillMaxWidth()
+      modifier = Modifier.size(56.dp),
+      tint = MaterialTheme.colors.onBackground
     )
   }
 

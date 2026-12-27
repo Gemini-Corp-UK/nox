@@ -154,7 +154,7 @@
     <string name="is_not_verified">%s ne tesdîqkirî ye</string>
     <string name="your_settings">Eyarên te</string>
     <string name="your_simplex_contact_address">Adresa te yî NOXê</string>
-    <string name="about_simplex_chat">Li ser SimpleX Chatê</string>
+    <string name="about_simplex_chat">Li ser NOXê</string>
     <string name="how_to_use_simplex_chat">Çawa tê şuxulandin</string>
     <string name="markdown_help">Arîkariya Markdownê</string>
     <string name="chat_with_the_founder">Pirsan û fikran bişîne</string>
@@ -196,7 +196,7 @@
     <string name="exit_without_saving">Bê qeydkirinê derkeve</string>
     <string name="hide_profile">Profîlê veşêre</string>
     <string name="save_profile_password">Şîfra profîlê qeyd bike</string>
-    <string name="about_simplex">Li ser SimpleXê</string>
+    <string name="about_simplex">Li ser NOXê</string>
     <string name="how_to_use_markdown">Markdown çawa tê şuxulandin</string>
     <string name="bold_text">qalin</string>
     <string name="italic_text">xwehr</string>
@@ -262,7 +262,7 @@
     <string name="current_version_timestamp">%s (niha)</string>
     <string name="migrate_to_device_bytes_downloaded">%s daxistî</string>
     <string name="info_view_search_button">lê bigere</string>
-    <string name="search_or_paste_simplex_link">Lê bigere yan jî lînka NOXê bizeliqîne</string>
+    <string name="search_or_paste_simplex_link">Lê bigere yan jî lînkê bizeliqîne</string>
     <string name="network_option_seconds_label">san</string>
     <string name="color_secondary">Ê diwan</string>
     <string name="smp_server_test_secure_queue">Dora emîn</string>
@@ -333,7 +333,7 @@
     <string name="strikethrough_text">xet/xêz/xîşk</string>
     <string name="privacy_media_blur_radius_strong">Biqewet</string>
     <string name="subscribed">Abonekirî</string>
-    <string name="settings_section_title_support">Pişt bide SimpleX Chatê</string>
+    <string name="settings_section_title_support">Pişt bide NOXê</string>
     <string name="switch_verb">Biguhere</string>
     <string name="la_mode_system">Sîstem</string>
     <string name="color_mode_system">Sîstem</string>
@@ -869,7 +869,7 @@
     <string name="app_check_for_updates_button_skip">Ser vê versiyonê ve derbas bibe</string>
     <string name="address_welcome_message">Mesaja xêrhatinê</string>
     <string name="callstate_connected">girêdayî</string>
-    <string name="why_simplex_is_built">Çima SimpleX tê avakirin.</string>
+    <string name="why_simplex_is_built">Çima NOX tê avakirin.</string>
     <string name="onboarding_your_profile">Profîla te</string>
     <string name="onboarding_notifications_mode_off">Wextê ko aplîkasyon dixebite</string>
     <string name="onboarding_your_network">Tora te</string>

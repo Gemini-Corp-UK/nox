@@ -32,10 +32,10 @@
     <string name="abort_switch_receiving_address_desc">Промяната на адреса ще бъде прекъсната. Ще се използва старият адрес за получаване.</string>
     <string name="accept_contact_button">Приеми</string>
     <string name="accept_contact_incognito_button">Приеми инкогнито</string>
-    <string name="about_simplex_chat">За SimpleX Chat</string>
+    <string name="about_simplex_chat">За NOX</string>
     <string name="smp_servers_add_to_another_device">Добави към друго устройство</string>
     <string name="network_settings">Разширени мрежови настройки</string>
-    <string name="about_simplex">За SimpleX</string>
+    <string name="about_simplex">За NOX</string>
     <string name="accept">Приеми</string>
     <string name="accept_call_on_lock_screen">Приеми</string>
     <string name="all_app_data_will_be_cleared">Всички данни от приложението бяха изтрити.</string>
@@ -736,7 +736,7 @@
     <string name="in_reply_to">В отговор на</string>
     <string name="gallery_image_button">Изображение</string>
     <string name="how_to">Информация</string>
-    <string name="install_simplex_chat_for_terminal">Инсталирай SimpleX Chat за терминал</string>
+    <string name="install_simplex_chat_for_terminal">Инсталирай NOX за терминал</string>
     <string name="how_it_works">Как работи</string>
     <string name="ignore">Игнорирай</string>
     <string name="button_add_members">Покани членове</string>
@@ -1109,7 +1109,7 @@
     <string name="language_system">Системен</string>
     <string name="color_title">Заглавие</string>
     <string name="alert_message_no_group">Тази група вече не съществува.</string>
-    <string name="settings_section_title_support">Подкрепете SimpleX Chat</string>
+    <string name="settings_section_title_support">Подкрепете NOX</string>
     <string name="contact_sent_large_file">Вашият контакт изпрати файл, който е по-голям от поддържания в момента максимален размер (%1$s).</string>
     <string name="in_developing_desc">Тази функция все още не се поддържа. Опитайте следващата версия.</string>
     <string name="images_limit_title">Твърде много изображения!</string>
@@ -1459,7 +1459,7 @@
     <string name="tap_to_scan">Докосни за сканиране</string>
     <string name="keep_invitation_link">Запази</string>
     <string name="tap_to_paste_link">Докосни за поставяне на линк за връзка</string>
-    <string name="search_or_paste_simplex_link">Търси или постави NOX линк</string>
+    <string name="search_or_paste_simplex_link">Търси или постави линк</string>
     <string name="start_chat_question">Стартирай чата?</string>
     <string name="chat_is_stopped_you_should_transfer_database">Чатът е спрян. Ако вече сте използвали тази база данни на друго устройство, трябва да я прехвърлите обратно, преди да стартирате чата отново.</string>
     <string name="remote_ctrl_error_bad_invitation">Настолното устройство има грешен код за връзка</string>

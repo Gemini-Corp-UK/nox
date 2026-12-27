@@ -2,10 +2,10 @@
 <resources>
     <string name="chat_item_ttl_day">1 ημέρα</string>
     <string name="chat_item_ttl_month">1 μήνας</string>
-    <string name="about_simplex">Για το SimpleX</string>
+    <string name="about_simplex">Για το NOX</string>
     <string name="scan_QR_code">Σάρωσε τον QR κωδικό</string>
     <string name="a_plus_b">α + β</string>
-    <string name="about_simplex_chat">Για το SimpleX Chat</string>
+    <string name="about_simplex_chat">Για το NOX</string>
     <string name="scan_code_from_contacts_app">Σάρωσε τον κωδικό ασφαλείας από την εφαρμογή επαφών σου</string>
     <string name="smp_server_test_secure_queue">Ασφαλή ουρά</string>
     <string name="network_option_seconds_label">δε</string>
@@ -1036,7 +1036,7 @@
     <string name="migrate_from_device_chat_should_be_stopped">Για να συνεχίσεις, η συνομιλία θα πρέπει να σταματήσει.</string>
     <string name="in_reply_to">Σε απάντηση του</string>
     <string name="app_check_for_updates_installed_successfully_title">Εγκαταστάθηκε επιτυχημένα</string>
-    <string name="install_simplex_chat_for_terminal">Εγκατέστησε το SimpleX Chat για το τερματικό</string>
+    <string name="install_simplex_chat_for_terminal">Εγκατέστησε το NOX για το τερματικό</string>
     <string name="app_check_for_updates_button_install">Εγκατάσταση αναβάθμισης</string>
     <string name="onboarding_notifications_mode_service">Άμεσα</string>
     <string name="icon_descr_instant_notifications">Άμεσες ειδοποιήσεις</string>
@@ -2015,7 +2015,7 @@
     <string name="migrate_to_device_bytes_downloaded">%s κατέβηκαν</string>
     <string name="info_view_search_button">αναζήτηση</string>
     <string name="v5_5_simpler_connect_ui_descr">Η γραμμή αναζήτησης δέχεται συνδέσμους πρόσκλησης.</string>
-    <string name="search_or_paste_simplex_link">Αναζήτηση ή επικόλληση συνδέσμου NOX</string>
+    <string name="search_or_paste_simplex_link">Αναζήτηση ή επικόλληση συνδέσμου</string>
     <string name="color_secondary">Δευτερεύων</string>
     <string name="secured">Ασφαλής</string>
     <string name="rcv_conn_event_verification_code_reset">ο κωδικός ασφαλείας άλλαξε</string>
@@ -2241,7 +2241,7 @@
     <string name="subscription_results_ignored">Η εγγραφή αγνοήθηκε</string>
     <string name="migrate_from_device_bytes_uploaded">%s ανεβασμένα</string>
     <string name="v4_6_audio_video_calls_descr">Υποστήριξη bluetooth και άλλων βελτιώσεων.</string>
-    <string name="settings_section_title_support">Υποστήριξη SimpleX Chat</string>
+    <string name="settings_section_title_support">Υποστήριξη NOX</string>
     <string name="switch_verb">Ενάλλαξε</string>
     <string name="v6_1_better_calls_descr">Εναλλαγή ήχου και βίντεο κατά τη διάρκεια της κλήσης.</string>
     <string name="v6_1_switch_chat_profile_descr">Αλλαγή προφίλ συνομιλίας για προσκλήσεις 1-χρήσης.</string>

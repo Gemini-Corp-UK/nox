@@ -5,7 +5,7 @@
     <string name="above_then_preposition_continuation">ด้านบน, จากนั้น:</string>
     <string name="accept_contact_button">รับ</string>
     <string name="accept_contact_incognito_button">ยอมรับโหมดไม่ระบุตัวตน</string>
-    <string name="about_simplex_chat">เกี่ยวกับ SimpleX Chat</string>
+    <string name="about_simplex_chat">เกี่ยวกับ NOX</string>
     <string name="callstatus_accepted">รับสายแล้ว</string>
     <string name="accept_call_on_lock_screen">รับ</string>
     <string name="chat_item_ttl_week">1 สัปดาห์</string>
@@ -17,7 +17,7 @@
     <string name="accept_connection_request__question">รับการขอเชื่อมต่อหรือไม่?</string>
     <string name="one_time_link_short">ลิงก์สำหรับใช้ 1 ครั้ง</string>
     <string name="send_disappearing_message_5_minutes">5 นาที</string>
-    <string name="about_simplex">เกี่ยวกับ SimpleX</string>
+    <string name="about_simplex">เกี่ยวกับ NOX</string>
     <string name="network_enable_socks_info">เข้าถึงเซิร์ฟเวอร์ผ่านพร็อกซี SOCKS บนพอร์ต %d หรือไม่? ต้องเริ่มพร็อกซีก่อนที่จะเปิดใช้งานตัวเลือกนี้</string>
     <string name="add_address_to_your_profile">เพิ่มที่อยู่ลงในโปรไฟล์ของคุณ เพื่อให้ผู้ติดต่อของคุณสามารถแชร์กับผู้อื่นได้ การอัปเดตโปรไฟล์จะถูกส่งไปยังผู้ติดต่อของคุณ</string>
     <string name="color_primary_variant">เน้นสีเพิ่มเติม</string>
@@ -507,7 +507,7 @@
     <string name="if_you_enter_self_destruct_code">หากคุณใส่รหัสผ่านทำลายตัวเองขณะเปิดแอป:</string>
     <string name="incognito_info_protects">โหมดไม่ระบุตัวตนปกป้องความเป็นส่วนตัวของชื่อและรูปภาพโปรไฟล์หลักของคุณ — สำหรับผู้ติดต่อใหม่แต่ละราย จะมีการสร้างโปรไฟล์ใหม่แบบสุ่ม</string>
     <string name="conn_level_desc_indirect">ทางอ้อม (%1$s)</string>
-    <string name="install_simplex_chat_for_terminal">ติดตั้ง SimpleX Chat สำหรับเทอร์มินัล</string>
+    <string name="install_simplex_chat_for_terminal">ติดตั้ง NOX สำหรับเทอร์มินัล</string>
     <string name="alert_text_skipped_messages_it_can_happen_when">มันสามารถเกิดขึ้นได้เมื่อ: \n1. ข้อความหมดอายุในไคลเอนต์ที่ส่งหลังจาก 2 วันหรือบนเซิร์ฟเวอร์หลังจาก 30 วัน \n2. การถอดรหัสข้อความล้มเหลว เนื่องจากคุณหรือผู้ติดต่อของคุณใช้การสำรองฐานข้อมูลเก่า \n3. การเชื่อมต่อถูกบุกรุก</string>
     <string name="join_group_incognito_button">เข้าร่วมแบบไม่ระบุตัวตน</string>
     <string name="thousand_abbreviation">เค</string>
@@ -959,7 +959,7 @@
     <string name="alert_title_skipped_messages">ข้อความที่ข้ามไป</string>
     <string name="submit_passcode">ส่ง</string>
     <string name="la_mode_system">ระบบ</string>
-    <string name="settings_section_title_support">สนับสนุน SimpleX Chat</string>
+    <string name="settings_section_title_support">สนับสนุน NOX</string>
     <string name="stop_chat_confirmation">หยุด</string>
     <string name="stop_chat_question">หยุดแชท?</string>
     <string name="chat_item_ttl_seconds">%s วินาที</string>

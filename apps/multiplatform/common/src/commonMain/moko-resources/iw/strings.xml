@@ -3,8 +3,8 @@
     <string name="color_primary">הדגשה</string>
     <string name="accept_contact_button">אשר</string>
     <string name="accept_connection_request__question">לאשר בקשת חיבור?</string>
-    <string name="about_simplex_chat">אודות SimpleX Chat</string>
-    <string name="about_simplex">אודות SimpleX</string>
+    <string name="about_simplex_chat">אודות NOX</string>
+    <string name="about_simplex">אודות NOX</string>
     <string name="accept_call_on_lock_screen">ענה</string>
     <string name="chat_item_ttl_week">שבוע</string>
     <string name="accept_feature">קבל</string>
@@ -513,7 +513,7 @@
     <string name="v4_3_irreversible_message_deletion">מחיקה בלתי הפיכה של הודעות</string>
     <string name="v4_5_italian_interface">ממשק איטלקית</string>
     <string name="smp_servers_invalid_address">כתובת שרת לא תקינה!</string>
-    <string name="install_simplex_chat_for_terminal">התקנת SimpleX Chat עבור מסוף הפקודה</string>
+    <string name="install_simplex_chat_for_terminal">התקנת NOX עבור מסוף הפקודה</string>
     <string name="invite_friends">הזמן חברים</string>
     <string name="italic_text">נטוי</string>
     <string name="invalid_chat">צ׳אט לא תקין</string>
@@ -940,7 +940,7 @@
     <string name="icon_descr_speaker_off">רמקול כבוי</string>
     <string name="icon_descr_speaker_on">רמקול פעיל</string>
     <string name="settings_section_title_settings">הגדרות</string>
-    <string name="settings_section_title_support">תמיכה ב־SimpleX Chat</string>
+    <string name="settings_section_title_support">תמיכה ב־NOX</string>
     <string name="stop_chat_question">לעצור צ׳אט?</string>
     <string name="stop_chat_to_export_import_or_delete_chat_database">עיצרו את הצ׳אט כדי לייצא, לייבא או למחוק את מסד הנתונים. לא תוכלו לקבל ולשלוח הודעות בזמן שהצ׳אט מופסק.</string>
     <string name="stop_chat_confirmation">עצור</string>
@@ -1526,7 +1526,7 @@
     <string name="remote_host_error_bad_state"><![CDATA[החיבור לנייד <b>%s</b> נמצא במצב לקוי]]></string>
     <string name="remote_host_error_bad_version"><![CDATA[הנייד <b>%s</b> משתמש בגרסה שאינה נתמכת. אנא, ודא שאתה משתמש באותה גרסה על שני המכשירים]]></string>
     <string name="failed_to_create_user_invalid_title">שם תצוגה לא חוקי!</string>
-    <string name="search_or_paste_simplex_link">חפש או הדבק קישור של NOX</string>
+    <string name="search_or_paste_simplex_link">חפש או הדבק קישור</string>
     <string name="verify_code_on_mobile">אמת קוד במכשיר הנייד</string>
     <string name="remote_ctrl_was_disconnected_title">החיבור עצר</string>
     <string name="non_content_uri_alert_title">נתיב קובץ לא חוקי</string>

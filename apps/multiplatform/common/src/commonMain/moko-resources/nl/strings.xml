@@ -66,8 +66,8 @@
     <string name="integrity_msg_bad_id">Onjuiste bericht-ID</string>
     <string name="call_already_ended">Oproep al beëindigd!</string>
     <string name="chat_item_ttl_month">1 maand</string>
-    <string name="about_simplex">Over SimpleX</string>
-    <string name="about_simplex_chat">Over SimpleX Chat</string>
+    <string name="about_simplex">Over NOX</string>
+    <string name="about_simplex_chat">Over NOX</string>
     <string name="above_then_preposition_continuation">hier boven, dan:</string>
     <string name="users_delete_all_chats_deleted">Alle chats en berichten worden verwijderd, dit kan niet ongedaan worden gemaakt!</string>
     <string name="clear_chat_warning">Alle berichten worden verwijderd, dit kan niet ongedaan worden gemaakt! De berichten worden ALLEEN voor jou verwijderd.</string>
@@ -484,7 +484,7 @@
     <string name="notifications">Meldingen</string>
     <string name="invalid_contact_link">Ongeldige link!</string>
     <string name="smp_servers_invalid_address">Ongeldig server adres!</string>
-    <string name="install_simplex_chat_for_terminal">Installeer SimpleX Chat voor terminal</string>
+    <string name="install_simplex_chat_for_terminal">Installeer NOX voor terminal</string>
     <string name="how_to">Hoe</string>
     <string name="how_to_use_your_servers">Hoe u uw servers gebruikt</string>
     <string name="network_and_servers">Netwerk &amp; servers</string>
@@ -691,7 +691,7 @@
     <string name="your_privacy">Uw privacy</string>
     <string name="send_link_previews">Link voorbeelden verzenden</string>
     <string name="settings_section_title_settings">Instellingen</string>
-    <string name="settings_section_title_support">Ondersteuning SimpleX Chat</string>
+    <string name="settings_section_title_support">Ondersteuning NOX</string>
     <string name="settings_section_title_you">Jij</string>
     <string name="run_chat_section">Chat uitvoeren</string>
     <string name="your_chat_database">Uw chat database</string>
@@ -1462,7 +1462,7 @@
     <string name="tap_to_scan">Tik hier om te scannen</string>
     <string name="keep_invitation_link">Bewaar</string>
     <string name="tap_to_paste_link">Tik hier om de link te plakken</string>
-    <string name="search_or_paste_simplex_link">Zoeken of plak een NOX link</string>
+    <string name="search_or_paste_simplex_link">Zoeken of plak een link</string>
     <string name="chat_is_stopped_you_should_transfer_database">De chat is gestopt. Als u deze database al op een ander apparaat heeft gebruikt, moet u deze terugzetten voordat u met chatten begint.</string>
     <string name="start_chat_question">Begin chat?</string>
     <string name="show_internal_errors">Toon interne fouten</string>
@@ -2372,9 +2372,9 @@
     <string name="set_channel_simplex_name_footer">Laat mensen deelnemen via een naam die is geregistreerd met deze kanaallink.</string>
     <string name="operator_use_for_names">Om namen om te zetten</string>
     <string name="error_prefix">Fout</string>
-    <string name="badge_supports_simplex">%s steunt SimpleX Chat.</string>
-    <string name="badge_supported_simplex">%1$s steunde SimpleX Chat. De badge is verlopen op %2$s.</string>
-    <string name="badge_invested">%s heeft geïnvesteerd in de crowdfunding van SimpleX Chat.</string>
+    <string name="badge_supports_simplex">%s steunt NOX.</string>
+    <string name="badge_supported_simplex">%1$s steunde NOX. De badge is verlopen op %2$s.</string>
+    <string name="badge_invested">%s heeft geïnvesteerd in de crowdfunding van NOX.</string>
     <string name="badge_unverified_title">Niet-geverifieerde badge</string>
     <string name="badge_unverified_desc">Deze badge kon niet worden geverifieerd en is mogelijk niet echt.</string>
     <string name="badge_unknown_key_title">Badge kan niet worden geverifieerd</string>
@@ -2403,9 +2403,9 @@
     <string name="badges_choose_your_badge_title">Kies uw badge</string>
     <string name="badges_choose_your_badge_lede">Grotere bestanden die langer beschikbaar blijven.</string>
     <string name="badges_how_long_title">Hoe lang?</string>
-    <string name="badges_support_simplex_title">Steun SimpleX</string>
+    <string name="badges_support_simplex_title">Steun NOX</string>
     <string name="badges_support_simplex_body">Krijg een badge om grotere bestanden (2-5GB) te verzenden die langer beschikbaar blijven (7-21 dagen), en om deze op uw profiel te tonen.</string>
-    <string name="badges_why_simplex_is_built">Waarom we SimpleX bouwen.</string>
+    <string name="badges_why_simplex_is_built">Waarom we NOX bouwen.</string>
     <string name="badges_redeem_code_button">Badgecode inwisselen</string>
     <string name="badges_continue">Doorgaan</string>
     <string name="badges_how_it_works_button">Hoe badges uw privacy beschermen</string>
@@ -2415,10 +2415,10 @@
     <string name="badges_how_it_works_p3">Niemand kan twee verschillende bewijzen aan elkaar of aan de aankoop koppelen.</string>
     <string name="badges_how_it_works_read_more_with_link"><![CDATA[Lees meer op <font color="#0088ff">onze blog</font>.]]></string>
     <string name="badges_preview_my_nickname">Mijn bijnaam</string>
-    <string name="badges_banner_title">Steun SimpleX</string>
+    <string name="badges_banner_title">Steun NOX</string>
     <string name="badges_banner_subtitle">Krijg een badge + betere bestanden</string>
-    <string name="badges_banner_dismiss_message">U kunt SimpleX later steunen via Instellingen.</string>
-    <string name="badges_larger_files_longer">Steun SimpleX om grotere bestanden te verzenden die langer beschikbaar blijven</string>
+    <string name="badges_banner_dismiss_message">U kunt NOX later steunen via Instellingen.</string>
+    <string name="badges_larger_files_longer">Steun NOX om grotere bestanden te verzenden die langer beschikbaar blijven</string>
     <string name="badges_purchase_error">Fout bij aankoop</string>
     <string name="badges_check_your_order_title">Controleer uw bestelling</string>
     <string name="badges_order_duration">Duur</string>
@@ -2508,7 +2508,7 @@
     <string name="badges_error_unexpected">Onverwachte fout: %1$s</string>
     <string name="badges_error_since">Sinds</string>
     <string name="badges_error_last_attempt">Laatste poging</string>
-    <string name="badges_contact_team">Neem contact op met het SimpleX team</string>
+    <string name="badges_contact_team">Neem contact op met het NOX team</string>
     <string name="badges_credential_next_check">Volgende controle</string>
     <string name="badges_subscription_disclosure_monthly">Wordt verlengd voor %1$s per maand totdat u het opzegt in Google Play.</string>
     <string name="badges_subscription_disclosure_annual">Wordt verlengd voor %1$s per jaar totdat u het opzegt in Google Play.</string>
@@ -2555,7 +2555,7 @@
     <string name="v7_1_invest">Word mede-eigenaar van SimpleX Chat! 🚀</string>
     <string name="v7_1_supporter_badge_title">Supporter-badges</string>
     <string name="v7_1_supporter_badge_descr">Grotere bestanden, langer beschikbaar.</string>
-    <string name="v7_1_supporter_badge_get">Steun SimpleX en krijg een badge.</string>
+    <string name="v7_1_supporter_badge_get">Steun NOX en krijg een badge.</string>
     <string name="v7_1_supporter_badge_have">U heeft al een badge!</string>
     <string name="v7_1_simplex_names">Openbare NOX namen</string>
     <string name="v7_1_simplex_names_descr">Registratie opent op 12 december.</string>

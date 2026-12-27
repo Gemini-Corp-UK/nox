@@ -285,7 +285,7 @@
     <string name="add_contact_tab">Afegiu un contacte</string>
     <string name="address_or_1_time_link">Adreça o enllaç d\'un sol ús?</string>
     <string name="smp_servers_add">Afegeix servidor</string>
-    <string name="about_simplex">Quant a SimpleX</string>
+    <string name="about_simplex">Quant a NOX</string>
     <string name="callstatus_accepted">trucada acceptada</string>
     <string name="accept">Accepta</string>
     <string name="chat_item_ttl_day">1 dia</string>
@@ -305,7 +305,7 @@
     <string name="accept_feature">Accepta</string>
     <string name="v5_3_new_interface_languages">6 noves llengües d\'interfície</string>
     <string name="abort_switch_receiving_address_confirm">Cancel·la</string>
-    <string name="about_simplex_chat">Quant a SimpleX Chat</string>
+    <string name="about_simplex_chat">Quant a NOX</string>
     <string name="v5_6_safer_groups_descr">Els administradors poden blocar un membre per a tothom.</string>
     <string name="servers_info_subscriptions_connections_subscribed">Connexions actives</string>
     <string name="send_disappearing_message_5_minutes">5 minuts</string>
@@ -1649,7 +1649,7 @@
     <string name="member_contact_send_direct_message">enviar per connectar</string>
     <string name="loading_chats">Carregant xats…</string>
     <string name="no_filtered_chats">No hi ha xats filtrats</string>
-    <string name="search_or_paste_simplex_link">Cerqueu o enganxeu l\'enllaç NOX</string>
+    <string name="search_or_paste_simplex_link">Cerqueu o enganxeu l\'enllaç</string>
     <string name="contact_tap_to_connect">Toqueu per connectar</string>
     <string name="you_have_no_chats">No tens cap xat</string>
     <string name="no_selected_chat">No hi ha cap xat seleccionat</string>
@@ -1808,7 +1808,7 @@
     <string name="how_to">Com</string>
     <string name="how_to_use_your_servers">Com utilitzar els vostres servidors</string>
     <string name="enter_one_ICE_server_per_line">Servidors ICE (un per línia)</string>
-    <string name="install_simplex_chat_for_terminal">Instal·lar SimpleX Chat per al terminal</string>
+    <string name="install_simplex_chat_for_terminal">Instal·lar NOX per al terminal</string>
     <string name="ensure_ICE_server_address_are_correct_format_and_unique">Assegureu-vos que les adreces del servidor WebRTC ICE estiguin en el format correcte, que estiguin separades per línies i que no estiguin duplicades.</string>
     <string name="rate_the_app">Valoreu l\'aplicació</string>
     <string name="reset_all_hints">Restablir totes les pistes</string>
@@ -1887,7 +1887,7 @@
     <string name="settings_section_title_settings">Configuració</string>
     <string name="privacy_media_blur_radius_soft">Tou</string>
     <string name="privacy_media_blur_radius_strong">Fort</string>
-    <string name="settings_section_title_support">Suport SimpleX Chat</string>
+    <string name="settings_section_title_support">Suport NOX</string>
     <string name="settings_section_title_network_connection">Connexió a la xarxa</string>
     <string name="settings_section_title_private_message_routing">Encaminament de missatges privat</string>
     <string name="chat_item_ttl_none">mai</string>
@@ -2469,9 +2469,9 @@
     <string name="remove_member_delete_messages_confirmation">Eliminar membre i els seus missatges</string>
     <string name="operator_use_for_names">Per resoldre noms</string>
     <string name="error_prefix">Error</string>
-    <string name="badge_supports_simplex">%s dona suport a SimpleX Chat.</string>
-    <string name="badge_supported_simplex">%1$s va donar suport a SimpleX Chat. La insígnia va caducar el %2$s.</string>
-    <string name="badge_invested">%s ha invertit en el micromecenatge de SimpleX Chat.</string>
+    <string name="badge_supports_simplex">%s dona suport a NOX.</string>
+    <string name="badge_supported_simplex">%1$s va donar suport a NOX. La insígnia va caducar el %2$s.</string>
+    <string name="badge_invested">%s ha invertit en el micromecenatge de NOX.</string>
     <string name="badge_unverified_title">Insígnia no verificada</string>
     <string name="badge_unverified_desc">Aquesta insígnia no s\'ha pogut verificar i pot no ser autèntica.</string>
     <string name="badge_unknown_key_title">No es pot verificar la insígnia</string>
@@ -2500,9 +2500,9 @@
     <string name="badges_choose_your_badge_title">Trieu la vostra insígnia</string>
     <string name="badges_choose_your_badge_lede">Fitxers més grans que es mantenen disponibles més temps.</string>
     <string name="badges_how_long_title">Quant de temps?</string>
-    <string name="badges_support_simplex_title">Doneu suport a SimpleX</string>
+    <string name="badges_support_simplex_title">Doneu suport a NOX</string>
     <string name="badges_support_simplex_body">Obteniu una insígnia per enviar fitxers més grans (2-5GB) que es mantenen disponibles més temps (7-21 dies) i per mostrar-la al vostre perfil.</string>
-    <string name="badges_why_simplex_is_built">Per què es crea SimpleX.</string>
+    <string name="badges_why_simplex_is_built">Per què es crea NOX.</string>
     <string name="badges_redeem_code_button">Bescanviar un codi d\'insígnia</string>
     <string name="badges_continue">Continua</string>
     <string name="badges_how_it_works_button">Com protegeixen la vostra privadesa les insígnies</string>
@@ -2512,10 +2512,10 @@
     <string name="badges_how_it_works_p3">Ningú no pot vincular dues proves diferents entre si ni amb la compra.</string>
     <string name="badges_how_it_works_read_more_with_link"><![CDATA[Més informació al <font color="#0088ff">nostre blog</font>.]]></string>
     <string name="badges_preview_my_nickname">El meu sobrenom</string>
-    <string name="badges_banner_title">Doneu suport a SimpleX</string>
+    <string name="badges_banner_title">Doneu suport a NOX</string>
     <string name="badges_banner_subtitle">Obteniu una insígnia + millors fitxers</string>
-    <string name="badges_banner_dismiss_message">Podeu donar suport a SimpleX més endavant a Configuració.</string>
-    <string name="badges_larger_files_longer">Doneu suport a SimpleX per enviar fitxers més grans que es mantenen disponibles més temps</string>
+    <string name="badges_banner_dismiss_message">Podeu donar suport a NOX més endavant a Configuració.</string>
+    <string name="badges_larger_files_longer">Doneu suport a NOX per enviar fitxers més grans que es mantenen disponibles més temps</string>
     <string name="badges_purchase_error">Error de compra</string>
     <string name="badges_check_your_order_title">Reviseu la vostra comanda</string>
     <string name="badges_order_duration">Durada</string>
@@ -2605,7 +2605,7 @@
     <string name="badges_error_unexpected">Error inesperat: %1$s</string>
     <string name="badges_error_since">Des de</string>
     <string name="badges_error_last_attempt">Últim intent</string>
-    <string name="badges_contact_team">Contactar amb l\'equip de SimpleX</string>
+    <string name="badges_contact_team">Contactar amb l\'equip de NOX</string>
     <string name="badges_credential_next_check">Propera comprovació</string>
     <string name="badges_subscription_disclosure_monthly">Es renova per %1$s al mes fins que la cancel·leu a Google Play.</string>
     <string name="badges_subscription_disclosure_annual">Es renova per %1$s a l\'any fins que la cancel·leu a Google Play.</string>
@@ -2652,7 +2652,7 @@
     <string name="v7_1_invest">Sigueu copropietaris de SimpleX Chat! 🚀</string>
     <string name="v7_1_supporter_badge_title">Insígnies de mecenes</string>
     <string name="v7_1_supporter_badge_descr">Fitxers més grans disponibles durant més temps.</string>
-    <string name="v7_1_supporter_badge_get">Doneu suport a SimpleX i obteniu una insígnia.</string>
+    <string name="v7_1_supporter_badge_get">Doneu suport a NOX i obteniu una insígnia.</string>
     <string name="v7_1_supporter_badge_have">Ja teniu una insígnia!</string>
     <string name="v7_1_simplex_names">Noms públics de NOX</string>
     <string name="v7_1_simplex_names_descr">El registre s\'obre el 12 de desembre.</string>

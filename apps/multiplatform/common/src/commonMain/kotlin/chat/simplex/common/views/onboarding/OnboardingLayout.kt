@@ -90,40 +90,18 @@ fun OnboardingImage(
     modifier: Modifier = Modifier,
     aspectRatio: Float = 1f
 ) {
-    if (BuildConfigCommon.SIMPLEX_ASSETS) {
-        Image(
-            painterResource(if (isInDarkTheme()) darkImage else lightImage),
+    Box(
+        modifier
+            .aspectRatio(aspectRatio)
+            .then(Modifier.fillMaxWidth()),
+        contentAlignment = Alignment.Center
+    ) {
+        Icon(
+            painterResource(fallbackIcon),
             contentDescription = null,
-            contentScale = ContentScale.Fit,
-            modifier = Modifier.fillMaxWidth().then(modifier)
+            modifier = Modifier.size(72.dp),
+            tint = MaterialTheme.colors.onBackground
         )
-    } else {
-        val isDark = isInDarkTheme()
-        val stops = if (isDark) darkStops else lightStops
-        val scale = if (isDark) 1.5f else 1.2f
-        Box(
-            modifier
-                .aspectRatio(aspectRatio)
-                .clip(RoundedCornerShape(24.dp))
-                .drawBehind {
-                    val gp = gradientPoints(size.height / size.width, scale)
-                    drawRect(
-                        Brush.linearGradient(
-                            colorStops = stops,
-                            start = Offset(gp.startX * size.width, gp.startY * size.height),
-                            end = Offset(gp.endX * size.width, gp.endY * size.height)
-                        )
-                    )
-                },
-            contentAlignment = Alignment.Center
-        ) {
-            Icon(
-                painterResource(fallbackIcon),
-                contentDescription = null,
-                modifier = Modifier.size(80.dp),
-                tint = MaterialTheme.colors.primary
-            )
-        }
     }
 }
 

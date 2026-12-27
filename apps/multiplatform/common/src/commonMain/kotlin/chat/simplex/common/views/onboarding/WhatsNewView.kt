@@ -975,13 +975,8 @@ private val versionDescriptions: List<VersionDescription> = listOf(
   VersionDescription(
     // the trailing space differs from the previously released "v7.0", so that What's new is shown again
     version = if (isInUs()) "v7.0.1" else "v7.0",
-    post = "https://simplex.chat/blog/20260819-simplex-chat-crowdfunding.html",
+    post = null,
     features = listOf(
-      VersionFeature.FeatureView(
-        icon = null,
-        titleId = MR.strings.v7_1_invest,
-        view = { modalManager -> InvestInSimpleXChatView(modalManager) }
-      ),
       VersionFeature.FeatureDescription(
         icon = MR.images.ic_alternate_email,
         titleId = MR.strings.v7_0_simplex_names,
@@ -1010,11 +1005,6 @@ private val versionDescriptions: List<VersionDescription> = listOf(
         descrId = MR.strings.v7_1_4_security_audit_descr,
         learnMoreLink = "https://simplex.chat/blog/20261121-simplex-chat-security-audit-trail-of-bits-security-process.html",
         learnMoreLine = MR.strings.v7_1_4_security_audit_link
-      ),
-      VersionFeature.FeatureView(
-        icon = null,
-        titleId = MR.strings.v7_1_invest,
-        view = { modalManager -> InvestInSimpleXChatView(modalManager) }
       ),
       VersionFeature.FeatureView(
         icon = null,
@@ -1135,15 +1125,7 @@ else
 
 // Google Play policy restricts promoting investments, so Play builds only show it in the US
 @Composable
-fun crowdfundingAvailable(): Boolean {
-  if (!platform.androidIsPlayStoreBuild) return true
-  if (androidPlayStoreCountry.value == null) {
-    LaunchedEffect(Unit) {
-      if (androidPlayStoreCountry.value == null) platform.androidLoadPlayStoreCountry()
-    }
-  }
-  return androidPlayStoreCountry.value != null && isInUs()
-}
+fun crowdfundingAvailable(): Boolean = false
 
 fun isInUs(): Boolean =
   androidPlayStoreCountry.value == "US"

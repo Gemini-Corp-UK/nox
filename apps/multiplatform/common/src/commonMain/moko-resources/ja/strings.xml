@@ -7,9 +7,9 @@
     <string name="v4_2_group_links_desc">管理者はグループの参加リンクを発行できます。</string>
     <string name="network_settings">ネットワーク詳細設定</string>
     <string name="chat_item_ttl_month">1ヶ月</string>
-    <string name="about_simplex">SimpleXについて</string>
+    <string name="about_simplex">NOXについて</string>
     <string name="a_plus_b">a + b</string>
-    <string name="about_simplex_chat">SimpleX Chatについて</string>
+    <string name="about_simplex_chat">NOXについて</string>
     <string name="color_primary">アクセントカラー</string>
     <string name="accept_contact_button">承諾</string>
     <string name="accept_connection_request__question">接続リクエストを承認しますか？</string>
@@ -175,7 +175,7 @@
     <string name="clear_chat_menu_action">消す</string>
     <string name="image_will_be_received_when_contact_is_online">連絡先がオンラインになったら受信されます。しばらくお待ちください。</string>
     <string name="v4_4_verify_connection_security_desc">連絡先とセキュリティコードを確認</string>
-    <string name="install_simplex_chat_for_terminal">ターミナル版の SimpleX Chat をインストール</string>
+    <string name="install_simplex_chat_for_terminal">ターミナル版の NOX をインストール</string>
     <string name="v4_3_improved_server_configuration">サーバ設定の向上</string>
     <string name="v4_3_improved_privacy_and_security">プライバシーとセキュリティ強化</string>
     <string name="settings_section_title_incognito">シークレットモード</string>
@@ -835,7 +835,7 @@
     <string name="send_us_an_email">メールを送る</string>
     <string name="share_image">メディア共有…</string>
     <string name="simplex_link_mode">NOXリンク</string>
-    <string name="settings_section_title_support">SimpleX Chatを支援</string>
+    <string name="settings_section_title_support">NOXを支援</string>
     <string name="smp_servers_test_servers">テストサーバ</string>
     <string name="switch_receiving_address_desc">受信アドレスは別のサーバーに変更されます。アドレス変更は送信者がオンラインになった後に完了します。</string>
     <string name="group_main_profile_sent">あなたのチャットプロフィールが他のグループメンバーに公開されます。</string>
@@ -1464,7 +1464,7 @@
     <string name="block_member_desc">%s からの新しいメッセージはすべて非表示になります！</string>
     <string name="verify_connection">接続を確認</string>
     <string name="no_connected_mobile">未接続のモバイル</string>
-    <string name="search_or_paste_simplex_link">検索またはNOXリンクをペースト</string>
+    <string name="search_or_paste_simplex_link">検索またはリンクをペースト</string>
     <string name="blocked_item_description">ブロック済</string>
     <string name="agent_internal_error_title">内部エラー</string>
     <string name="agent_critical_error_title">重大エラー</string>
@@ -2266,7 +2266,7 @@
     <string name="onboarding_private_and_secure">プライベートで安全なメッセージング。</string>
     <string name="onboarding_first_network">連絡先とグループを\nあなた自身が所有する初めてのネットワーク。</string>
     <string name="get_started">始める</string>
-    <string name="why_simplex_is_built">SimpleXが作られた理由。</string>
+    <string name="why_simplex_is_built">NOXが作られた理由。</string>
     <string name="onboarding_your_profile">あなたのプロフィール</string>
     <string name="onboarding_on_your_phone">サーバではなく、あなたのスマートフォンに。</string>
     <string name="onboarding_no_account">アカウント不要。電話番号不要。メール不要。ID不要。\n最も安全な暗号化。</string>
@@ -2720,9 +2720,9 @@
     <string name="tray_tooltip_unread">NOX — %d 件の未読</string>
     <string name="appearance_minimize_to_tray">閉じる時にトレイへ</string>
     <string name="appearance_minimize_to_tray_desc">メッセージを受信するためにバックグラウンドで実行します</string>
-    <string name="badge_supports_simplex">%s は SimpleX Chat をサポートしています。</string>
-    <string name="badge_supported_simplex">%1$s は SimpleX Chat をサポートしました。バッジは %2$s に期限切れになりました。</string>
-    <string name="badge_invested">%s は SimpleX Chat のクラウドファンディングに出資しました。</string>
+    <string name="badge_supports_simplex">%s は NOX をサポートしています。</string>
+    <string name="badge_supported_simplex">%1$s は NOX をサポートしました。バッジは %2$s に期限切れになりました。</string>
+    <string name="badge_invested">%s は NOX のクラウドファンディングに出資しました。</string>
     <string name="badge_unverified_title">未検証のバッジ</string>
     <string name="badge_unverified_desc">このバッジは検証できず、本物ではない可能性があります。</string>
     <string name="badge_unknown_key_title">バッジを検証できません</string>

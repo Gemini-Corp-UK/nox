@@ -356,31 +356,17 @@ private fun ChatListCard(
 private const val BANNER_IMAGE_RATIO = 800f / 505f
 
 @Composable
-private fun BannerGradientBox(isDark: Boolean, content: @Composable () -> Unit) {
-  val stops = if (isDark) darkStops else lightStops
-  val scale = if (isDark) 1.5f else 1.2f
-  val gp = gradientPoints(1f / BANNER_IMAGE_RATIO, scale)
-  var size by remember { mutableStateOf(IntSize.Zero) }
-  val brush = remember(size, isDark) {
-    if (size.width > 0 && size.height > 0) {
-      Brush.linearGradient(
-        colorStops = stops,
-        start = Offset(gp.startX * size.width, gp.startY * size.height),
-        end = Offset(gp.endX * size.width, gp.endY * size.height)
-      )
-    } else {
-      Brush.linearGradient(colorStops = stops)
-    }
-  }
+private fun BannerIconBox(icon: ImageResource) {
   Box(
-    Modifier.fillMaxWidth().aspectRatio(BANNER_IMAGE_RATIO).background(brush).onSizeChanged { size = it },
+    Modifier.fillMaxWidth().aspectRatio(BANNER_IMAGE_RATIO).background(MaterialTheme.colors.surface),
     contentAlignment = Alignment.Center
-  ) { content() }
+  ) {
+    Icon(painterResource(icon), contentDescription = null, modifier = Modifier.size(40.dp), tint = MaterialTheme.colors.onBackground)
+  }
 }
 
 @Composable
 private fun ConnectBannerCard() {
-  val isDark = isInDarkTheme()
   val labelBg = MaterialTheme.colors.background.mixWith(MaterialTheme.colors.onBackground, 0.97f)
     .copy(alpha = appPrefs.inAppBarsAlpha.get())
   val buttonSize = 30.dp * fontSizeSqrtMultiplier
@@ -415,27 +401,9 @@ private fun ConnectBannerCard() {
           }
         }
       ) {
-        if (BuildConfigCommon.SIMPLEX_ASSETS) {
-          Image(
-            painterResource(if (isDark) MR.images.banner_create_link_light else MR.images.banner_create_link),
-            contentDescription = null,
-            contentScale = ContentScale.FillWidth,
-            modifier = Modifier.fillMaxWidth().aspectRatio(BANNER_IMAGE_RATIO)
-          )
-        } else {
-          BannerGradientBox(isDark) {
-            Icon(painterResource(MR.images.ic_add_link), contentDescription = null, modifier = Modifier.size(40.dp), tint = MaterialTheme.colors.primary)
-          }
-        }
+        BannerIconBox(MR.images.ic_add_link)
         Box(Modifier.fillMaxWidth().background(labelBg).padding(vertical = 8.dp), contentAlignment = Alignment.Center) {
-          if (BuildConfigCommon.SIMPLEX_ASSETS) {
-            Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-              Icon(painterResource(MR.images.ic_add_link), contentDescription = null, modifier = Modifier.size(18.dp), tint = MaterialTheme.colors.primary)
-              Text(stringResource(MR.strings.new_1_time_link), style = MaterialTheme.typography.body2, color = MaterialTheme.colors.onBackground)
-            }
-          } else {
-            Text(stringResource(MR.strings.new_1_time_link), style = MaterialTheme.typography.body2, color = MaterialTheme.colors.onBackground)
-          }
+          Text(stringResource(MR.strings.new_1_time_link), style = MaterialTheme.typography.body2, color = MaterialTheme.colors.onBackground)
         }
       }
       Spacer(Modifier.width(2.dp).fillMaxHeight().background(MaterialTheme.colors.background))
@@ -446,27 +414,9 @@ private fun ConnectBannerCard() {
           }
         }
       ) {
-        if (BuildConfigCommon.SIMPLEX_ASSETS) {
-          Image(
-            painterResource(if (isDark) MR.images.banner_paste_link_light else MR.images.banner_paste_link),
-            contentDescription = null,
-            contentScale = ContentScale.FillWidth,
-            modifier = Modifier.fillMaxWidth().aspectRatio(BANNER_IMAGE_RATIO)
-          )
-        } else {
-          BannerGradientBox(isDark) {
-            Icon(painterResource(MR.images.ic_qr_code_scanner), contentDescription = null, modifier = Modifier.size(40.dp), tint = MaterialTheme.colors.primary)
-          }
-        }
+        BannerIconBox(MR.images.ic_qr_code_scanner)
         Box(Modifier.fillMaxWidth().background(labelBg).padding(vertical = 8.dp), contentAlignment = Alignment.Center) {
-          if (BuildConfigCommon.SIMPLEX_ASSETS) {
-            Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-              Icon(painterResource(MR.images.ic_qr_code_scanner), contentDescription = null, modifier = Modifier.size(18.dp), tint = MaterialTheme.colors.primary)
-              Text(stringResource(if (appPlatform.isAndroid) MR.strings.scan_paste_link else MR.strings.paste_link), style = MaterialTheme.typography.body2, color = MaterialTheme.colors.onBackground)
-            }
-          } else {
-            Text(stringResource(if (appPlatform.isAndroid) MR.strings.scan_paste_link else MR.strings.paste_link), style = MaterialTheme.typography.body2, color = MaterialTheme.colors.onBackground)
-          }
+          Text(stringResource(if (appPlatform.isAndroid) MR.strings.scan_paste_link else MR.strings.paste_link), style = MaterialTheme.typography.body2, color = MaterialTheme.colors.onBackground)
         }
       }
     }
@@ -523,7 +473,7 @@ private fun BoxScope.NewChatSheetFloatingButton(oneHandUI: State<Boolean>, stopp
       focusedElevation = 0.dp,
     ),
     backgroundColor = if (!stopped) MaterialTheme.colors.primary else MaterialTheme.colors.secondary,
-    contentColor = Color.White
+    contentColor = if (!stopped) MaterialTheme.colors.onPrimary else MaterialTheme.colors.onBackground
   ) {
     Icon(painterResource(MR.images.ic_edit_filled), stringResource(MR.strings.add_contact_or_create_group), Modifier.size(22.dp * fontSizeSqrtMultiplier))
   }
@@ -535,13 +485,14 @@ private fun ConnectButton(text: String, onClick: () -> Unit) {
     onClick,
     shape = RoundedCornerShape(21.dp),
     colors = ButtonDefaults.textButtonColors(
-      backgroundColor = MaterialTheme.colors.primaryVariant
+      backgroundColor = MaterialTheme.colors.primary,
+      contentColor = MaterialTheme.colors.onPrimary
     ),
     elevation = null,
     contentPadding = PaddingValues(horizontal = DEFAULT_PADDING, vertical = DEFAULT_PADDING_HALF),
     modifier = Modifier.height(42.dp)
   ) {
-    Text(text, color = Color.White)
+    Text(text, color = MaterialTheme.colors.onPrimary)
   }
 }
 
@@ -626,7 +577,7 @@ private fun ChatListToolbar(userPickerState: MutableStateFlow<AnimatedViewState>
               painterResource(MR.images.ic_edit_filled),
               stringResource(MR.strings.add_contact_or_create_group),
               Modifier.size(sp16),
-              tint = Color.White
+              tint = MaterialTheme.colors.onPrimary
             )
           }
         }
@@ -971,7 +922,8 @@ val LocalChatListHidden = compositionLocalOf { false }
 internal fun chatsShownInList(): List<Chat> {
   val hidden = LocalChatListHidden.current
   val hiddenChats = remember(hidden) { if (hidden) Snapshot.withoutReadObservation { chatModel.chats.value.toList() } else null }
-  return hiddenChats ?: chatModel.chats.value
+  val chats = hiddenChats ?: chatModel.chats.value
+  return chats.filter { (it.chatInfo as? ChatInfo.Direct)?.contact?.isUnusedInheritedSupportContact != true }
 }
 
 enum class ScrollDirection {
@@ -1017,12 +969,6 @@ private fun BoxScope.ChatList(searchText: MutableState<TextFieldValue>, listStat
   val oneHandUI = remember { appPrefs.oneHandUI.state }
   val oneHandUICardShown = remember { appPrefs.oneHandUICardShown.state }
   val addressCreationCardShown = remember { appPrefs.addressCreationCardShown.state }
-  val supporterBannerShown = remember { appPrefs.supporterBannerShown.state }
-  val supporterBannerTapped = remember { appPrefs.supporterBannerTapped.state }
-  val getStakeBannerTapped = remember { appPrefs.getStakeBannerTapped.state }
-  val getStakeBannerDismissed = remember { appPrefs.getStakeBannerDismissed.state }
-  // read here rather than in the LazyColumn: it launches an effect, so it needs a composable scope
-  val crowdfunding = crowdfundingAvailable()
   val activeFilter = remember { chatModel.activeChatTagFilter }
 
   LaunchedEffect(listState.firstVisibleItemIndex, listState.firstVisibleItemScrollOffset) {
@@ -1139,31 +1085,6 @@ private fun BoxScope.ChatList(searchText: MutableState<TextFieldValue>, listStat
             }
             is BadgeAlertKind.PrepaidEnding, is BadgeAlertKind.Unknown -> {}
           }
-        }
-      }
-    } else if (chatModel.bannerSlotFree(ChatListBanner.BadgePitch) && !supporterBannerShown.value && noShownBadge() && allChats.size > 3) {
-      item {
-        SideEffect { chatModel.chatListBanner = ChatListBanner.BadgePitch }
-        Box(Modifier.zIndex(1f).padding(16.dp)) {
-          SupportSimpleXBanner(
-            showDismiss = supporterBannerTapped.value,
-            onTap = {
-              appPrefs.supporterBannerTapped.set(true)
-              ModalManager.start.showCustomModal(id = ModalViewId.BADGES) { close -> BadgesView(ModalManager.start, close) }
-            },
-            onDismiss = ::showSupportSimpleXDismissAlert
-          )
-        }
-      }
-    } else if (chatModel.bannerSlotFree(ChatListBanner.GetStake) && crowdfunding && !getStakeBannerDismissed.value) {
-      item {
-        SideEffect { chatModel.chatListBanner = ChatListBanner.GetStake }
-        Box(Modifier.zIndex(1f).padding(16.dp)) {
-          GetStakeBanner(
-            showDismiss = getStakeBannerTapped.value && allChats.isNotEmpty(),
-            onTap = { openGetStake(ModalManager.start) },
-            onDismiss = { appPrefs.getStakeBannerDismissed.set(true) }
-          )
         }
       }
     }

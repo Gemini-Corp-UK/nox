@@ -10,7 +10,7 @@
     <string name="abort_switch_receiving_address_confirm">لغو</string>
     <string name="abort_switch_receiving_address">لغو تغییر نشانی</string>
     <string name="abort_switch_receiving_address_question">تغییر نشانی را لغو می‌کنید؟</string>
-    <string name="about_simplex">درباره سیمپل‌اکس(SimpleX)</string>
+    <string name="about_simplex">درباره NOX</string>
     <string name="connect_via_contact_link">با نشانی مخاطب ارتباط برقرار شود؟</string>
     <string name="connect_via_invitation_link">با لینک یک بار مصرف ارتباط برقرار شود؟</string>
     <string name="connect_use_new_incognito_profile">استفاده از پروفایل ناشناس جدید</string>
@@ -48,9 +48,9 @@
     <string name="error_showing_content">خطا در نمایش محتوا</string>
     <string name="decryption_error">خطا در رمزگشایی</string>
     <string name="send_disappearing_message_5_minutes">۵ دقیقه</string>
-    <string name="learn_more_about_address">درباره نشانی سیمپل‌اکس(NOX)</string>
+    <string name="learn_more_about_address">درباره نشانی NOX</string>
     <string name="one_time_link_short">لینک یک بار مصرف</string>
-    <string name="about_simplex_chat">درباره سیمپل‌اکس چت(SimpleX Chat)</string>
+    <string name="about_simplex_chat">درباره NOX</string>
     <string name="alert_text_decryption_error_too_many_skipped">%1$d پیام از قلم افتاد.</string>
     <string name="chat_item_ttl_month">۱ ماه</string>
     <string name="chat_item_ttl_week">۱ هفته</string>
@@ -356,7 +356,7 @@
     <string name="your_chats">چت‌ها</string>
     <string name="group_preview_you_are_invited">شما به گروه دعوت شده‌اید</string>
     <string name="group_preview_join_as">پیوستن به عنوان %s</string>
-    <string name="search_or_paste_simplex_link">جستجو یا الصاق لینک NOX</string>
+    <string name="search_or_paste_simplex_link">جستجو یا الصاق لینک</string>
     <string name="share_message">اشتراک‌گذاری پیام…</string>
     <string name="icon_descr_waiting_for_image">در انتظار تصویر</string>
     <string name="voice_message_send_text">پیام صوتی…</string>
@@ -464,7 +464,7 @@
     <string name="how_to_use_your_servers">چگونه از سرورهای خود استفاده کنید</string>
     <string name="image_descr_link_preview">تصویر پیش‌نمایش لینک</string>
     <string name="your_chat_profiles">پروفایل‌های چت شما</string>
-    <string name="install_simplex_chat_for_terminal">SimpleX Chat را برای ترمینال نصب کنید</string>
+    <string name="install_simplex_chat_for_terminal">NOX را برای ترمینال نصب کنید</string>
     <string name="star_on_github">در GitHub ستاره بدهید</string>
     <string name="contribute">همکاری کنید</string>
     <string name="image_descr_qr_code">کد QR</string>
@@ -736,7 +736,7 @@
     <string name="la_mode_off">خاموش</string>
     <string name="receipts_groups_override_enabled">ارسال رسید برای %d گروه فعال است</string>
     <string name="receipts_groups_override_disabled">ارسال رسید برای %d گروه غیرفعال است</string>
-    <string name="settings_section_title_support">حمایت از SimpleX Chat</string>
+    <string name="settings_section_title_support">حمایت از NOX</string>
     <string name="settings_section_title_use_from_desktop">استفاده از کامپیوتر</string>
     <string name="new_database_archive">آرشیو پایگاه داده جدید</string>
     <string name="old_database_archive">آرشیو پایگاه داده قدیمی</string>
@@ -1819,7 +1819,7 @@
     <string name="archive_report">بایگانی گزارش</string>
     <string name="report_archive_alert_title">گزارش بایگانی شود؟</string>
     <string name="error_parsing_uri_title">پیوند نامعتبر</string>
-    <string name="error_parsing_uri_desc">لطفاً بررسی کنید که لینک سیمپلکس درست است.</string>
+    <string name="error_parsing_uri_desc">لطفاً بررسی کنید که لینک درست است.</string>
     <string name="report_item_visibility_submitter">فقط شما و ناظران آن را می‌بینید</string>
     <string name="report_item_visibility_moderators">فقط فرستنده و ناظران آن را می‌بینند</string>
     <string name="display_name_requested_to_connect">درخواست اتصال داد</string>
@@ -2421,7 +2421,7 @@
     <string name="only_you_can_send_files">فقط شما می‌توانید فایل و رسانه ارسال کنید.</string>
     <string name="only_your_contact_can_send_files">فقط مخاطب شما می‌تواند فایل‌ها و رسانه‌ها را ارسال کند.</string>
     <string name="files_prohibited_in_this_chat">ارسال فایل‌ها و رسانه‌ها در این چت ممنوع است.</string>
-    <string name="simplex_link_relay">پل ارتباطی سیمپلکس</string>
+    <string name="simplex_link_relay">نشانی رله</string>
     <string name="no_names_servers_enabled">سروری برای تفکیک نام‌ها وجود ندارد.</string>
     <string name="error_marking_member_support_chat_read">خطا در علامت گذاری به عنوان خوانده شده</string>
     <string name="proxy_destination_error_unknown_ca">اثر انگشت در نشانی سرور مقصد با گواهی مطابقت ندارد: ‎%1$s.</string>
@@ -2463,9 +2463,9 @@
     <string name="button_delete_member_messages">پاک کردن پیام کاربر</string>
     <string name="operator_use_for_names">برای تفکیک نام‌ها</string>
     <string name="error_prefix">خطا</string>
-    <string name="badge_supports_simplex">%s از SimpleX Chat حمایت می‌کند.</string>
-    <string name="badge_supported_simplex">%1$s از SimpleX Chat حمایت کرده است. نشان در %2$s منقضی شد.</string>
-    <string name="badge_invested">%s در تأمین مالی جمعی SimpleX Chat سرمایه‌گذاری کرده است.</string>
+    <string name="badge_supports_simplex">%s از NOX حمایت می‌کند.</string>
+    <string name="badge_supported_simplex">%1$s از NOX حمایت کرده است. نشان در %2$s منقضی شد.</string>
+    <string name="badge_invested">%s در تأمین مالی جمعی NOX سرمایه‌گذاری کرده است.</string>
     <string name="badge_unverified_title">نشان تاییدنشده</string>
     <string name="badge_unverified_desc">این نشان قابل تایید نیست و ممکن است اصل نباشد.</string>
     <string name="badge_unknown_key_title">نشان قابل تایید نیست</string>
@@ -2494,9 +2494,9 @@
     <string name="badges_choose_your_badge_title">نشان خود را انتخاب کنید</string>
     <string name="badges_choose_your_badge_lede">فایل‌های بزرگ‌تر که مدت بیشتری در دسترس می‌مانند.</string>
     <string name="badges_how_long_title">چه مدت؟</string>
-    <string name="badges_support_simplex_title">حمایت از SimpleX</string>
+    <string name="badges_support_simplex_title">حمایت از NOX</string>
     <string name="badges_support_simplex_body">یک نشان دریافت کنید تا فایل‌های بزرگ‌تر (۲ تا ۵ GB) را که مدت بیشتری (۷ تا ۲۱ روز) در دسترس می‌مانند ارسال کنید و آن را در پروفایل خود نمایش دهید.</string>
-    <string name="badges_why_simplex_is_built">چرا SimpleX ساخته شده است.</string>
+    <string name="badges_why_simplex_is_built">چرا NOX ساخته شده است.</string>
     <string name="badges_redeem_code_button">فعال‌سازی کد نشان</string>
     <string name="badges_continue">ادامه</string>
     <string name="badges_how_it_works_button">نشان‌ها چگونه از حریم خصوصی شما محافظت می‌کنند</string>
@@ -2506,10 +2506,10 @@
     <string name="badges_how_it_works_p3">هیچ‌کس نمی‌تواند دو اثبات متفاوت را به یکدیگر یا به خرید مرتبط کند.</string>
     <string name="badges_how_it_works_read_more_with_link"><![CDATA[مطالعه بیشتر در <font color="#0088ff">وبلاگ ما</font>.]]></string>
     <string name="badges_preview_my_nickname">نام مستعار من</string>
-    <string name="badges_banner_title">حمایت از SimpleX</string>
+    <string name="badges_banner_title">حمایت از NOX</string>
     <string name="badges_banner_subtitle">دریافت نشان + فایل‌های بهتر</string>
-    <string name="badges_banner_dismiss_message">می‌توانید بعداً از طریق تنظیمات از SimpleX حمایت کنید.</string>
-    <string name="badges_larger_files_longer">از SimpleX حمایت کنید تا فایل‌های بزرگ‌تری ارسال کنید که مدت بیشتری در دسترس می‌مانند</string>
+    <string name="badges_banner_dismiss_message">می‌توانید بعداً از طریق تنظیمات از NOX حمایت کنید.</string>
+    <string name="badges_larger_files_longer">از NOX حمایت کنید تا فایل‌های بزرگ‌تری ارسال کنید که مدت بیشتری در دسترس می‌مانند</string>
     <string name="badges_purchase_error">خطای خرید</string>
     <string name="badges_check_your_order_title">سفارش خود را بررسی کنید</string>
     <string name="badges_order_duration">مدت</string>
@@ -2599,7 +2599,7 @@
     <string name="badges_error_unexpected">خطای غیرمنتظره: %1$s</string>
     <string name="badges_error_since">از زمان</string>
     <string name="badges_error_last_attempt">آخرین تلاش</string>
-    <string name="badges_contact_team">تماس با تیم SimpleX</string>
+    <string name="badges_contact_team">تماس با تیم NOX</string>
     <string name="badges_credential_next_check">بررسی بعدی</string>
     <string name="badges_subscription_disclosure_monthly">با مبلغ %1$s در ماه تمدید می‌شود تا زمانی که آن را در Google Play لغو کنید.</string>
     <string name="badges_subscription_disclosure_annual">با مبلغ %1$s در سال تمدید می‌شود تا زمانی که آن را در Google Play لغو کنید.</string>
@@ -2646,7 +2646,7 @@
     <string name="v7_1_invest">سهمی از SimpleX Chat داشته باشید! 🚀</string>
     <string name="v7_1_supporter_badge_title">نشان‌های حامی</string>
     <string name="v7_1_supporter_badge_descr">فایل‌های بزرگ‌تر، در دسترس برای مدت طولانی‌تر.</string>
-    <string name="v7_1_supporter_badge_get">از SimpleX حمایت کنید و یک نشان دریافت کنید.</string>
+    <string name="v7_1_supporter_badge_get">از NOX حمایت کنید و یک نشان دریافت کنید.</string>
     <string name="v7_1_supporter_badge_have">شما از قبل یک نشان دارید!</string>
     <string name="v7_1_simplex_names">نام‌های عمومی NOX</string>
     <string name="v7_1_simplex_names_descr">ثبت نام‌ها از ۱۲ دسامبر آغاز می‌شود.</string>

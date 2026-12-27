@@ -2,13 +2,13 @@
 <resources>
     <string name="chat_item_ttl_week">1 個星期</string>
     <string name="a_plus_b">a + b</string>
-    <string name="about_simplex">關於 SimpleX</string>
+    <string name="about_simplex">關於 NOX</string>
     <string name="accept_call_on_lock_screen">接受</string>
     <string name="accept_feature">接受</string>
     <string name="chat_item_ttl_day">1 天</string>
     <string name="chat_item_ttl_month">1 個月</string>
     <string name="accept_contact_button">接受</string>
-    <string name="about_simplex_chat">關於 SimpleX Chat</string>
+    <string name="about_simplex_chat">關於 NOX</string>
     <string name="accept_connection_request__question">接受連接請求？</string>
     <string name="callstatus_accepted">已接受通話</string>
     <string name="network_enable_socks_info">要在端口啟用 SOCKS 代理伺服器嗎 %d？在啟用這個選項之前，必須先啟用代理伺服器。</string>
@@ -59,7 +59,7 @@
     <string name="share_invitation_link">分享一次性連結</string>
     <string name="chat_with_the_founder">傳送問題和想法給開發者</string>
     <string name="how_to_use_simplex_chat">如何使用</string>
-    <string name="install_simplex_chat_for_terminal">使用終端機安裝 SimpleX Chat</string>
+    <string name="install_simplex_chat_for_terminal">使用終端機安裝 NOX</string>
     <string name="app_version_title">應用程式版本</string>
     <string name="all_your_contacts_will_remain_connected">你的所有聯絡人會保持連接。</string>
     <string name="app_version_code">應用程式建構：%s</string>
@@ -631,7 +631,7 @@
     <string name="settings_section_title_device">裝置</string>
     <string name="settings_section_title_help">幫助</string>
     <string name="settings_section_title_settings">設定</string>
-    <string name="settings_section_title_support">幫助 SimpleX Chat</string>
+    <string name="settings_section_title_support">幫助 NOX</string>
     <string name="settings_section_title_chats">聊天</string>
     <string name="settings_developer_tools">開發者工具</string>
     <string name="restart_the_app_to_use_imported_chat_database">重新啟動應用程式以匯入對話資料庫。</string>
@@ -2101,7 +2101,7 @@
     <string name="open_to_connect">開啟以連接</string>
     <string name="open_to_use_bot">開啟以使用機械人</string>
     <string name="open_to_accept">開啟以接受</string>
-    <string name="search_or_paste_simplex_link">搜尋或貼上 NOX 連結</string>
+    <string name="search_or_paste_simplex_link">搜尋或貼上連結</string>
     <string name="max_group_mentions_per_message_reached">你的每個訊息最多可以提及 %1$s 位成員！</string>
     <string name="sent_via_proxy">已透過代理傳送</string>
     <string name="servers_info_reset_stats_alert_message">伺服器統計資料將被重設—此操作無法撤銷！</string>
@@ -2339,7 +2339,7 @@
     <string name="onboarding_private_and_secure">私密且安全的通訊。</string>
     <string name="onboarding_first_network">第一個讓你擁有\n自己聯絡人和群組的網路。</string>
     <string name="get_started">開始使用</string>
-    <string name="why_simplex_is_built">SimpleX 的打造初衷。</string>
+    <string name="why_simplex_is_built">NOX 的打造初衷。</string>
     <string name="onboarding_your_profile">你的個人檔案</string>
     <string name="onboarding_on_your_phone">在你的手機上，不在伺服器上。</string>
     <string name="onboarding_no_account">沒有帳戶。沒有電話。沒有電子郵件。沒有 ID。\n最安全的加密。</string>
@@ -2785,9 +2785,9 @@
     <string name="tray_tooltip_unread">NOX — %d 則未讀</string>
     <string name="appearance_minimize_to_tray">關閉到系統匣</string>
     <string name="appearance_minimize_to_tray_desc">在背景執行以接收訊息</string>
-    <string name="badge_supports_simplex">%s 支持 SimpleX Chat。</string>
-    <string name="badge_supported_simplex">%1$s 曾支持 SimpleX Chat。此徽章已於 %2$s 過期。</string>
-    <string name="badge_invested">%s 投資了 SimpleX Chat 眾籌。</string>
+    <string name="badge_supports_simplex">%s 支持 NOX。</string>
+    <string name="badge_supported_simplex">%1$s 曾支持 NOX。此徽章已於 %2$s 過期。</string>
+    <string name="badge_invested">%s 投資了 NOX 眾籌。</string>
     <string name="badge_unverified_title">未驗證徽章</string>
     <string name="badge_unverified_desc">無法驗證此徽章，可能並非真實。</string>
     <string name="badge_unknown_key_title">無法驗證徽章</string>
@@ -2816,9 +2816,9 @@
     <string name="badges_choose_your_badge_title">選擇你的徽章</string>
     <string name="badges_choose_your_badge_lede">更大的檔案，保留更久。</string>
     <string name="badges_how_long_title">多久？</string>
-    <string name="badges_support_simplex_title">支持 SimpleX</string>
+    <string name="badges_support_simplex_title">支持 NOX</string>
     <string name="badges_support_simplex_body">取得徽章即可傳送更大的檔案（2-5 GB），保留更久（7-21 天），並在你的個人檔案上顯示徽章。</string>
-    <string name="badges_why_simplex_is_built">SimpleX 的打造初衷。</string>
+    <string name="badges_why_simplex_is_built">NOX 的打造初衷。</string>
     <string name="badges_redeem_code_button">兌換徽章代碼</string>
     <string name="badges_continue">繼續</string>
     <string name="badges_how_it_works_button">徽章如何保護你的隱私</string>
@@ -2828,10 +2828,10 @@
     <string name="badges_how_it_works_p3">沒有人能將兩個不同的證明互相關聯，或與購買關聯。</string>
     <string name="badges_how_it_works_read_more_with_link"><![CDATA[在<font color="#0088ff">我們的部落格</font>中了解更多。]]></string>
     <string name="badges_preview_my_nickname">我的暱稱</string>
-    <string name="badges_banner_title">支持 SimpleX</string>
+    <string name="badges_banner_title">支持 NOX</string>
     <string name="badges_banner_subtitle">取得徽章 + 更好的檔案功能</string>
-    <string name="badges_banner_dismiss_message">你可以稍後在「設定」中支持 SimpleX。</string>
-    <string name="badges_larger_files_longer">支持 SimpleX 即可傳送更大的檔案，且保留更久</string>
+    <string name="badges_banner_dismiss_message">你可以稍後在「設定」中支持 NOX。</string>
+    <string name="badges_larger_files_longer">支持 NOX 即可傳送更大的檔案，且保留更久</string>
     <string name="badges_purchase_error">購買錯誤</string>
     <string name="badges_check_your_order_title">檢查你的訂單</string>
     <string name="badges_order_duration">持續時間</string>
@@ -2921,7 +2921,7 @@
     <string name="badges_error_unexpected">預料外的錯誤：%1$s</string>
     <string name="badges_error_since">開始於</string>
     <string name="badges_error_last_attempt">上次嘗試</string>
-    <string name="badges_contact_team">聯絡 SimpleX 團隊</string>
+    <string name="badges_contact_team">聯絡 NOX 團隊</string>
     <string name="badges_credential_next_check">下次檢查</string>
     <string name="badges_subscription_disclosure_monthly">每月 %1$s 自動續訂，直到你在 Google Play 中取消。</string>
     <string name="badges_subscription_disclosure_annual">每年 %1$s 自動續訂，直到你在 Google Play 中取消。</string>
@@ -2968,7 +2968,7 @@
     <string name="v7_1_invest">擁有 SimpleX Chat 的一部分！🚀</string>
     <string name="v7_1_supporter_badge_title">支持者徽章</string>
     <string name="v7_1_supporter_badge_descr">更大的檔案，保留更久。</string>
-    <string name="v7_1_supporter_badge_get">支持 SimpleX 並取得徽章。</string>
+    <string name="v7_1_supporter_badge_get">支持 NOX 並取得徽章。</string>
     <string name="v7_1_supporter_badge_have">你已經擁有徽章！</string>
     <string name="v7_1_simplex_names">NOX 公開名稱</string>
     <string name="v7_1_simplex_names_descr">12 月 12 日開放註冊。</string>

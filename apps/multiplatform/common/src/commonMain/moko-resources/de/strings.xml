@@ -324,7 +324,7 @@
     <string name="your_settings">Einstellungen</string>
     <string name="your_simplex_contact_address">Ihre NOX-Adresse</string>
     <string name="database_passphrase_and_export">Datenbank-Passwort und -Export</string>
-    <string name="about_simplex_chat">Über SimpleX Chat</string>
+    <string name="about_simplex_chat">Über NOX</string>
     <string name="how_to_use_simplex_chat">Wie man NOX nutzt</string>
     <string name="markdown_help">Markdown-Hilfe</string>
     <string name="markdown_in_messages">Markdown in Nachrichten</string>
@@ -348,7 +348,7 @@
     <string name="smp_servers_invalid_address">Ungültige Serveradresse!</string>
     <string name="smp_servers_check_address">Überprüfen Sie die Serveradresse und versuchen Sie es nochmal.</string>
     <string name="smp_servers_delete_server">Server löschen</string>
-    <string name="install_simplex_chat_for_terminal">Installieren Sie SimpleX Chat als Terminalanwendung</string>
+    <string name="install_simplex_chat_for_terminal">Installieren Sie NOX als Terminalanwendung</string>
     <string name="star_on_github">Stern auf GitHub vergeben</string>
     <string name="contribute">Unterstützen Sie uns</string>
     <string name="rate_the_app">Bewerten Sie die App</string>
@@ -402,7 +402,7 @@
     <string name="profile_is_only_shared_with_your_contacts">Das Profil wird nur mit Ihren Kontakten geteilt.</string>
     <string name="display_name_cannot_contain_whitespace">Der angezeigte Name darf keine Leerzeichen enthalten.</string>
     <string name="display_name">Geben Sie Ihren Namen ein:</string>
-    <string name="about_simplex">Über SimpleX</string>
+    <string name="about_simplex">Über NOX</string>
     <!-- markdown demo - MarkdownHelpView.kt -->
     <string name="how_to_use_markdown">Wie Sie Markdowns anwenden</string>
     <string name="you_can_use_markdown_to_format_messages__prompt">Sie können Markdowns verwenden, um Nachrichten zu formatieren:</string>
@@ -507,7 +507,7 @@
     <string name="settings_section_title_you">Meine Daten</string>
     <string name="settings_section_title_settings">Einstellungen</string>
     <string name="settings_section_title_help">Hilfe</string>
-    <string name="settings_section_title_support">Unterstützung von SimpleX Chat</string>
+    <string name="settings_section_title_support">Unterstützung von NOX</string>
     <string name="settings_section_title_device">Gerät</string>
     <string name="settings_section_title_chats">Chats</string>
     <string name="settings_developer_tools">Entwicklertools</string>
@@ -1546,7 +1546,7 @@
     <string name="tap_to_scan">Zum Scannen tippen</string>
     <string name="keep_invitation_link">Behalten</string>
     <string name="tap_to_paste_link">Tippen, um den Link einzufügen</string>
-    <string name="search_or_paste_simplex_link">Suchen oder NOX-Link einfügen</string>
+    <string name="search_or_paste_simplex_link">Suchen oder Link einfügen</string>
     <string name="chat_is_stopped_you_should_transfer_database">Der Chat wurde gestoppt. Wenn diese Datenbank bereits auf einem anderen Gerät von Ihnen verwendet wurde, sollten Sie diese dorthin zurück übertragen, bevor Sie den Chat starten.</string>
     <string name="start_chat_question">Chat starten?</string>
     <string name="show_internal_errors">Interne Fehler anzeigen</string>
@@ -2763,7 +2763,7 @@
     <string name="onboarding_configure_routers">Router einrichten</string>
     <string name="members_can_chat_with_admins_channel">Abonnenten können mit Administratoren chatten.</string>
     <string name="onboarding_first_network">Das erste Netzwerk,\nin dem Sie Ihre Kontakte und Gruppen besitzen.</string>
-    <string name="why_simplex_is_built">Warum SimpleX entwickelt wurde.</string>
+    <string name="why_simplex_is_built">Warum NOX entwickelt wurde.</string>
     <string name="onboarding_your_network">Ihr Netzwerk</string>
     <string name="onboarding_your_profile">Ihr Profil</string>
     <string name="one_hand_ui_bottom_bar">Untere Leiste</string>
@@ -2805,7 +2805,7 @@
     <string name="channel_owner_count_singular">%1$d Eigentümer</string>
     <string name="channel_owner_count_plural">%1$d Eigentümer</string>
     <string name="channel_owners_contributors_count">%1$d Eigentümer und Mitwirkende</string>
-    <string name="badge_supported_simplex">%1$s hat SimpleX Chat unterstützt. Der Badge ist am %2$s abgelaufen.</string>
+    <string name="badge_supported_simplex">%1$s hat NOX unterstützt. Der Badge ist am %2$s abgelaufen.</string>
     <string name="relay_status_acknowledged_roster">Bestätigter Relaisbestand</string>
     <string name="webpage_code_footer">Fügen Sie diesen Code in Ihre Webseite ein. Er zeigt die Vorschau Ihres Kanals / Ihrer Gruppe an.</string>
     <string name="advanced_options">Erweiterte Optionen</string>
@@ -2827,8 +2827,8 @@
     <string name="webpage_url_footer">Dies wird Abonnenten angezeigt und zum Laden der Vorschau genutzt.</string>
     <string name="more_privacy">Weitere Privatsphäre</string>
     <string name="embed_only_your_page">Nur Ihre oben genannte Seite kann die Vorschau anzeigen.</string>
-    <string name="badge_invested">%s hat sich am SimpleX Chat-Crowdfunding beteiligt.</string>
-    <string name="badge_supports_simplex">%s unterstützt SimpleX Chat.</string>
+    <string name="badge_invested">%s hat sich am NOX-Crowdfunding beteiligt.</string>
+    <string name="badge_supports_simplex">%s unterstützt NOX.</string>
     <string name="group_member_role_observer_channel">Abonnent</string>
     <string name="settings_section_title_support_project">Unterstützen Sie das Projekt</string>
     <string name="badge_unknown_key_desc">Der Badge ist mit einem Schlüssel signiert, den diese App‑Version nicht erkennt. Aktualisieren Sie die App, um diesen Badge zu verifizieren.</string>
@@ -2948,8 +2948,8 @@
     <string name="badges_level_supporter">Unterstützer</string>
     <string name="v7_1_supporter_badge_title">Unterstützer-Badges</string>
     <string name="supporter_perks">Vorteile für Unterstützer</string>
-    <string name="badges_support_simplex_title">SimpleX unterstützen</string>
-    <string name="badges_banner_title">SimpleX unterstützen</string>
+    <string name="badges_support_simplex_title">NOX unterstützen</string>
+    <string name="badges_banner_title">NOX unterstützen</string>
     <string name="badges_error_bad_service_response">Der Badge-Dienst hat eine unerwartete Antwort zurückgegeben: %1$s</string>
     <string name="badges_error_unknown">Der Code konnte nicht eingelöst werden.</string>
     <string name="badges_error_badge_ended">Der Code wurde akzeptiert, aber der zugehörige Badge ist bereits abgelaufen.</string>
@@ -2963,8 +2963,8 @@
     <string name="badges_error_code_invalid">Dieser Code wurde nicht erkannt.</string>
     <string name="badges_error_already_active">Dieses Profil hat bereits einen Badge.</string>
     <string name="badges_error_rate_limited">Zu viele Versuche. Bitte versuchen Sie es später erneut.</string>
-    <string name="badges_why_simplex_is_built">Warum SimpleX entwickelt wurde.</string>
-    <string name="badges_banner_dismiss_message">Sie können SimpleX später in den Einstellungen unterstützen.</string>
+    <string name="badges_why_simplex_is_built">Warum NOX entwickelt wurde.</string>
+    <string name="badges_banner_dismiss_message">Sie können NOX später in den Einstellungen unterstützen.</string>
     <string name="badges_your_badge">Ihr Badge</string>
     <string name="badges_how_it_works_p2">Um einem Kontakt oder Server nachzuweisen, dass Sie einen Badge besitzen, erzeugt die App einen neuen Nachweis, der nur den Badge-Typ und das auf eine Woche gerundete Ablaufdatum offenlegt.</string>
     <string name="badges_support_ended_on">Ihr Badge ist am %1$s abgelaufen.</string>
@@ -2987,7 +2987,7 @@
     <string name="badges_checking_purchases_title">Ihre Einkäufe werden überprüft</string>
     <string name="badges_check_your_order_title">Überprüfen Sie Ihre Bestellung</string>
     <string name="badges_choose_your_badge_title">Wählen Sie Ihren Badge aus</string>
-    <string name="badges_contact_team">Kontakt mit dem SimpleX-Team aufnehmen</string>
+    <string name="badges_contact_team">Kontakt mit dem NOX-Team aufnehmen</string>
     <string name="badges_copy_purchase_key">Einkaufs-Schlüssel kopieren</string>
     <string name="badges_credential">Credential</string>
     <string name="badges_ledger_date">Datum</string>
@@ -3000,7 +3000,7 @@
     <string name="badges_level_supporter_file_size">Dateien bis zu 2 GB</string>
     <string name="badges_level_legend_file_size">Dateien bis zu 5 GB</string>
     <string name="emoji_category_flags">Flaggen</string>
-    <string name="follow_simplex_network_news">Folgen Sie den SimpleX-Netzwerk-Neuigkeiten</string>
+    <string name="follow_simplex_network_news">Folgen Sie den NOX-Netzwerk-Neuigkeiten</string>
     <string name="emoji_category_food">Speisen und Getränke</string>
     <string name="group_invitation_for_member_only">Nur für %1$s</string>
     <string name="markdown_formatted_view">Formatierte Ansicht</string>
@@ -3041,7 +3041,7 @@
     <string name="badges_level_legend_file_storage">Für 21 Tage gespeichert</string>
     <string name="badges_level_supporter_file_storage">Für 7 Tage gespeichert</string>
     <string name="badges_level_supporter_summary">Unterstützer: Dateien bis 2 GB sind 7 Tage lang verfügbar.</string>
-    <string name="badges_larger_files_longer">Unterstützen Sie SimpleX, um größere Dateien zu senden, die länger verfügbar bleiben.</string>
+    <string name="badges_larger_files_longer">Unterstützen Sie NOX, um größere Dateien zu senden, die länger verfügbar bleiben.</string>
     <string name="emoji_category_symbols">Symbole</string>
     <string name="keystore_key_storage_tee">TEE</string>
     <string name="chat_layout_terminal">Terminal</string>
@@ -3130,7 +3130,7 @@
     <string name="badges_investor_offer_learn_more">Mehr erfahren auf Wefunder</string>
     <string name="v7_1_invest">Werden Sie Miteigentümer von SimpleX Chat! 🚀</string>
     <string name="v7_1_supporter_badge_descr">Größere Dateien, die länger verfügbar bleiben.</string>
-    <string name="v7_1_supporter_badge_get">Unterstützen Sie SimpleX und erhalten Sie einen Badge.</string>
+    <string name="v7_1_supporter_badge_get">Unterstützen Sie NOX und erhalten Sie einen Badge.</string>
     <string name="v7_1_supporter_badge_have">Sie haben bereits einen Badge!</string>
     <string name="v7_1_simplex_names">Öffentliche NOX-Namen</string>
     <string name="v7_1_simplex_names_descr">Die Registrierung startet am 12. Dezember.</string>

@@ -29,9 +29,9 @@
     <string name="abort_switch_receiving_address">Afbryd adresseændring</string>
     <string name="abort_switch_receiving_address_question">Afbryd adresseændring?</string>
     <string name="onboarding_network_about_operators">Om operatører</string>
-    <string name="about_simplex">Om SimpleX</string>
+    <string name="about_simplex">Om NOX</string>
     <string name="learn_more_about_address">Om NOX-adressen</string>
-    <string name="about_simplex_chat">Om SimpleX Chat</string>
+    <string name="about_simplex_chat">Om NOX</string>
     <string name="above_then_preposition_continuation">over, så:</string>
     <string name="color_primary">Farveaccent</string>
     <string name="accept_contact_button">Acceptere</string>
@@ -532,7 +532,7 @@
     <string name="open_to_accept">Åben for at acceptere</string>
     <string name="contact_should_accept">kontakten skal acceptere…</string>
     <string name="connect_with_contact_name_question">Forbinde med %1$s?</string>
-    <string name="search_or_paste_simplex_link">Søg eller indsæt NOX-link</string>
+    <string name="search_or_paste_simplex_link">Søg eller indsæt link</string>
     <string name="no_selected_chat">Ingen chat valgt</string>
     <string name="selected_chat_items_nothing_selected">Intet er valgt</string>
     <string name="selected_chat_items_selected_n">Valgte %d</string>
@@ -872,7 +872,7 @@
     <string name="relay_bar_relays_removed">%1$d relays fjernet</string>
     <string name="channel_subscriber_count_singular">%1$d abonnent</string>
     <string name="channel_subscriber_count_plural">%1$d abonnenter</string>
-    <string name="badge_supported_simplex">%1$s støttede SimpleX Chat. Mærket udløb den %2$s.</string>
+    <string name="badge_supported_simplex">%1$s støttede NOX. Mærket udløb den %2$s.</string>
     <string name="relay_status_accepted">accepteret</string>
     <string name="v7_0_channels_contributors">Tilføj bidragsydere.</string>
     <string name="add_description">Tilføj beskrivelse</string>

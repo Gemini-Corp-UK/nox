@@ -267,31 +267,19 @@ private fun ProfileStepView(
           Modifier
             .fillMaxWidth()
             .padding(vertical = DEFAULT_PADDING_HALF),
-          horizontalArrangement = if (BuildConfigCommon.SIMPLEX_ASSETS) Arrangement.SpaceEvenly else Arrangement.Center,
+          horizontalArrangement = Arrangement.Center,
           verticalAlignment = Alignment.CenterVertically
         ) {
-          // Padding offsets transparent space built into 3D asset
-          Box(
-            modifier = if (BuildConfigCommon.SIMPLEX_ASSETS) Modifier.padding(horizontal = 3.dp) else Modifier,
-            contentAlignment = Alignment.Center
-          ) {
+          Box(contentAlignment = Alignment.Center) {
             Box(contentAlignment = Alignment.TopEnd) {
               Box(contentAlignment = Alignment.Center) {
-                ProfileImage(107.dp, image = profileImage.value, icon = MR.images.ic_avatar_channel, modifier = Modifier.centeredIn(128.dp))
+                ProfileImage(107.dp, image = profileImage.value, icon = MR.images.ic_bigtop_updates, modifier = Modifier.centeredIn(128.dp))
                 EditImageButton { scope.launch { bottomSheetModalState.show() } }
               }
               if (profileImage.value != null) {
                 DeleteImageButton { profileImage.value = null }
               }
             }
-          }
-          if (BuildConfigCommon.SIMPLEX_ASSETS) {
-            Image(
-              painterResource(if (isInDarkTheme()) MR.images.create_channel_light else MR.images.create_channel),
-              contentDescription = null,
-              contentScale = ContentScale.Fit,
-              modifier = Modifier.height(140.dp)
-            )
           }
         }
         Row(

@@ -322,7 +322,7 @@
     <string name="your_settings">Настройки</string>
     <string name="your_simplex_contact_address">Ваш адрес NOX</string>
     <string name="database_passphrase_and_export">Пароль и экспорт базы</string>
-    <string name="about_simplex_chat">Информация о SimpleX Chat</string>
+    <string name="about_simplex_chat">Информация о NOX</string>
     <string name="how_to_use_simplex_chat">Как использовать</string>
     <string name="markdown_help">Форматирование сообщений</string>
     <string name="markdown_in_messages">Форматирование сообщений</string>
@@ -346,7 +346,7 @@
     <string name="smp_servers_invalid_address">Ошибка в адресе сервера!</string>
     <string name="smp_servers_check_address">Проверьте адрес сервера и попробуйте снова.</string>
     <string name="smp_servers_delete_server">Удалить сервер</string>
-    <string name="install_simplex_chat_for_terminal">SimpleX Chat для терминала</string>
+    <string name="install_simplex_chat_for_terminal">NOX для терминала</string>
     <string name="star_on_github">Поставить звёздочку на GitHub</string>
     <string name="contribute">Внести свой вклад</string>
     <string name="rate_the_app">Оценить приложение</string>
@@ -400,7 +400,7 @@
     <string name="profile_is_only_shared_with_your_contacts">Профиль отправляется только Вашим контактам.</string>
     <string name="display_name_cannot_contain_whitespace">Имя профиля не может содержать пробелы.</string>
     <string name="display_name">Имя:</string>
-    <string name="about_simplex">О SimpleX</string>
+    <string name="about_simplex">О NOX</string>
     <!-- markdown demo - MarkdownHelpView.kt -->
     <string name="how_to_use_markdown">Как форматировать</string>
     <string name="you_can_use_markdown_to_format_messages__prompt">Вы можете форматировать сообщения:</string>
@@ -508,7 +508,7 @@
     <string name="settings_section_title_you">Вы</string>
     <string name="settings_section_title_settings">Настройки</string>
     <string name="settings_section_title_help">Помощь</string>
-    <string name="settings_section_title_support">Поддержать SimpleX Chat</string>
+    <string name="settings_section_title_support">Поддержать NOX</string>
     <string name="settings_section_title_device">Устройство</string>
     <string name="settings_section_title_chats">Чаты</string>
     <string name="settings_developer_tools">Инструменты разработчика</string>
@@ -1546,7 +1546,7 @@
     <string name="error_creating_message">Ошибка создания сообщения</string>
     <string name="error_deleting_note_folder">Ошибка удаления заметки</string>
     <string name="v5_5_new_interface_languages">Венгерский и Турецкий интерфейс</string>
-    <string name="search_or_paste_simplex_link">Искать или вставить ссылку NOX</string>
+    <string name="search_or_paste_simplex_link">Искать или вставить ссылку</string>
     <string name="code_you_scanned_is_not_simplex_link_qr_code">Этот QR-код не является NOX-ccылкой.</string>
     <string name="v5_5_private_notes_descr">С зашифрованными файлами и медиа.</string>
     <string name="v5_5_message_delivery_descr">С уменьшенным потреблением батареи.</string>
@@ -2677,7 +2677,7 @@
     <string name="onboarding_private_and_secure">Конфиденциальный и безопасный обмен сообщениями.</string>
     <string name="onboarding_first_network">Первая сеть, в которой Вы владеете\nсвоими контактами и группами.</string>
     <string name="get_started">Начать</string>
-    <string name="why_simplex_is_built">Зачем создан SimpleX.</string>
+    <string name="why_simplex_is_built">Зачем создан NOX.</string>
     <string name="onboarding_your_profile">Ваш профиль</string>
     <string name="onboarding_on_your_phone">На Вашем телефоне, не на серверах.</string>
     <string name="onboarding_no_account">Без аккаунта. Без номера. Без email. Без ID.\nСамое безопасное шифрование.</string>
@@ -2776,7 +2776,7 @@
     <string name="channel_owner_count_singular">%1$d владелец</string>
     <string name="channel_owner_count_plural">%1$d владельцев</string>
     <string name="channel_owners_contributors_count">%1$d владельцев и участников канала</string>
-    <string name="badge_supported_simplex">%1$s поддерживал SimpleX Chat. Срок действия бейджа истек %2$s.</string>
+    <string name="badge_supported_simplex">%1$s поддерживал NOX. Срок действия бейджа истек %2$s.</string>
     <string name="advanced_settings">Продвинутые настройки</string>
     <string name="another_instance_title">Приложение уже запущено</string>
     <string name="app_update_required">Необходимо обновление приложения</string>
@@ -2788,8 +2788,8 @@
     <string name="badge_unknown_key_desc">Этот значок подписан ключом, который неизвестен текущей версии приложения. Обновите приложение, чтобы проверить его подлинность.</string>
     <string name="badge_unverified_desc">Не удалось проверить подлинность этого значка. Возможно, он не является подлинным.</string>
     <string name="badge_unverified_title">Неподтвержденный значок</string>
-    <string name="badge_invested">%s инвестировал(а) в краудфандинг SimpleX Chat.</string>
-    <string name="badge_supports_simplex">%s поддерживает SimpleX Chat.</string>
+    <string name="badge_invested">%s инвестировал(а) в краудфандинг NOX.</string>
+    <string name="badge_supports_simplex">%s поддерживает NOX.</string>
     <string name="appearance_minimize_to_tray_desc">Работает в фоновом режиме для получения сообщений</string>
     <string name="no_names_servers_enabled">Нет серверов для разрешения имён.</string>
     <string name="advanced_options">Продвинутые настройки</string>
@@ -2927,9 +2927,9 @@
     <string name="badges_choose_your_badge_title">Выберите значок</string>
     <string name="badges_choose_your_badge_lede">Файлы большего размера, которые доступны дольше.</string>
     <string name="badges_how_long_title">На какой срок?</string>
-    <string name="badges_support_simplex_title">Поддержать SimpleX</string>
+    <string name="badges_support_simplex_title">Поддержать NOX</string>
     <string name="badges_support_simplex_body">Получите значок, чтобы отправлять файлы большего размера (2-5GB), которые доступны дольше (7-21 день), и показывать его в своём профиле.</string>
-    <string name="badges_why_simplex_is_built">Зачем создан SimpleX.</string>
+    <string name="badges_why_simplex_is_built">Зачем создан NOX.</string>
     <string name="badges_redeem_code_button">Активировать код значка</string>
     <string name="badges_continue">Продолжить</string>
     <string name="badges_how_it_works_button">Как значки защищают Вашу конфиденциальность</string>
@@ -2939,10 +2939,10 @@
     <string name="badges_how_it_works_p3">Никто не может связать два разных доказательства друг с другом или с покупкой.</string>
     <string name="badges_how_it_works_read_more_with_link"><![CDATA[Подробнее в <font color="#0088ff">нашем блоге</font>.]]></string>
     <string name="badges_preview_my_nickname">Мой никнейм</string>
-    <string name="badges_banner_title">Поддержать SimpleX</string>
+    <string name="badges_banner_title">Поддержать NOX</string>
     <string name="badges_banner_subtitle">Получите значок + большие файлы</string>
-    <string name="badges_banner_dismiss_message">Вы можете поддержать SimpleX позже в Настройках.</string>
-    <string name="badges_larger_files_longer">Поддержите SimpleX, чтобы отправлять файлы большего размера, которые доступны дольше</string>
+    <string name="badges_banner_dismiss_message">Вы можете поддержать NOX позже в Настройках.</string>
+    <string name="badges_larger_files_longer">Поддержите NOX, чтобы отправлять файлы большего размера, которые доступны дольше</string>
     <string name="badges_purchase_error">Ошибка покупки</string>
     <string name="badges_check_your_order_title">Проверьте заказ</string>
     <string name="badges_order_duration">Длительность</string>
@@ -3032,7 +3032,7 @@
     <string name="badges_error_unexpected">Неожиданная ошибка: %1$s</string>
     <string name="badges_error_since">Начиная с</string>
     <string name="badges_error_last_attempt">Последняя попытка</string>
-    <string name="badges_contact_team">Связаться с командой SimpleX</string>
+    <string name="badges_contact_team">Связаться с командой NOX</string>
     <string name="badges_credential_next_check">Следующая проверка</string>
     <string name="badges_subscription_disclosure_monthly">Продлевается за %1$s в месяц, пока Вы не отмените подписку в Google Play.</string>
     <string name="badges_subscription_disclosure_annual">Продлевается за %1$s в год, пока Вы не отмените подписку в Google Play.</string>
@@ -3079,7 +3079,7 @@
     <string name="v7_1_invest">Станьте совладельцем SimpleX Chat! 🚀</string>
     <string name="v7_1_supporter_badge_title">Значки сторонников</string>
     <string name="v7_1_supporter_badge_descr">Файлы большего размера доступны дольше.</string>
-    <string name="v7_1_supporter_badge_get">Поддержите SimpleX и получите значок.</string>
+    <string name="v7_1_supporter_badge_get">Поддержите NOX и получите значок.</string>
     <string name="v7_1_supporter_badge_have">У Вас уже есть значок!</string>
     <string name="v7_1_simplex_names">Публичные NOX имена</string>
     <string name="v7_1_simplex_names_descr">Регистрация откроется 12 декабря.</string>
