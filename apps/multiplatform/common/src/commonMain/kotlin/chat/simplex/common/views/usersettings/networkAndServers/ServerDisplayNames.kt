@@ -4,7 +4,7 @@ import chat.simplex.common.model.ServerProtocol
 import chat.simplex.common.model.UserChatRelay
 import chat.simplex.common.model.UserServer
 import chat.simplex.common.views.helpers.generalGetString
-import chat.simplex.res.MR
+import chat.simplex.res.*
 
 private val inheritedRelayName = Regex("^SimpleX Chat Relay (\\d+)$")
 
