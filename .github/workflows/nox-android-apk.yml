@@ -116,11 +116,33 @@ jobs:
             built="android/build/intermediates/apk/foss/release/android-foss-arm64-v8a-release-unsigned.apk"
             out_name="${{ env.APK_RELEASE }}"
           fi
-          ./gradlew --no-daemon --console=plain \
-            -Dorg.gradle.jvmargs="-Xmx4096m -Dfile.encoding=UTF-8" \
-            -Psimplex.assets.dir=../../assets \
-            -Pandroid.injected.build.abi=arm64-v8a \
-            "$task"
+          gradle_log="$RUNNER_TEMP/gradle-android.log"
+          gradle_ok=0
+          for attempt in 1 2 3 4 5; do
+            echo "Gradle attempt $attempt of 5"
+            set +e
+            ./gradlew --no-daemon --console=plain \
+              -Dorg.gradle.jvmargs="-Xmx4096m -Dfile.encoding=UTF-8" \
+              -Psimplex.assets.dir=../../assets \
+              -Pandroid.injected.build.abi=arm64-v8a \
+              "$task" 2>&1 | tee "$gradle_log"
+            gradle_status=${PIPESTATUS[0]}
+            set -e
+            if [ "$gradle_status" -eq 0 ]; then
+              gradle_ok=1
+              break
+            fi
+            if ! grep -q 'Received status code 429' "$gradle_log"; then
+              exit "$gradle_status"
+            fi
+            echo "Maven Central returned 429; retrying after backoff"
+            if [ "$attempt" -lt 5 ]; then
+              sleep $((attempt * 45))
+            fi
+          done
+          if [ "$gradle_ok" -ne 1 ]; then
+            exit 1
+          fi
           mkdir -p "$RUNNER_TEMP/apk"
           if [ "${{ inputs.debug }}" = "true" ]; then
             cp "$built" "$RUNNER_TEMP/apk/$out_name"
