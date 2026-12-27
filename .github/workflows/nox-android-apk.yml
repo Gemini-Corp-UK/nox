@@ -1,0 +1,154 @@
+# Build an installable SimpleX FOSS arm64 APK on GitHub-hosted Ubuntu x86_64.
+# Reuses SimpleX's Nix core build and Gradle steps from linux-apps CI, without emulator smoke tests.
+name: nox-android-apk
+
+on:
+  workflow_dispatch:
+    inputs:
+      debug:
+        description: Build assembleFossDebug instead of the release APK (faster iteration)
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+  actions: read
+
+concurrency:
+  group: nox-android-apk-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  JAVA_VER: "17"
+  CORE_PKG: android-core-arm64-v8a.tar.gz
+  APK_RELEASE: android-foss-arm64-v8a-release.apk
+  APK_DEBUG: android-foss-arm64-v8a-debug.apk
+
+jobs:
+  apk:
+    name: Android FOSS APK
+    runs-on: ubuntu-24.04
+    timeout-minutes: 360
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v6
+
+      - name: Core artifact name
+        id: names
+        run: |
+          echo "core=android-core-${{ hashFiles('src/**', 'cabal.project', 'simplex-chat.cabal', 'PRIVACY.md', 'flake.nix', 'flake.lock', 'scripts/nix/**', 'scripts/ci/android/build-core.sh') }}" >> "$GITHUB_OUTPUT"
+
+      - name: Setup Java
+        uses: actions/setup-java@v5
+        with:
+          distribution: corretto
+          java-version: ${{ env.JAVA_VER }}
+
+      - name: Restore Gradle cache
+        id: gradle-cache
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            ~/.gradle/caches/modules-2
+            ~/.gradle/wrapper
+          key: gradle-apps-${{ hashFiles('apps/multiplatform/**/*.gradle.kts', 'apps/multiplatform/gradle.properties', 'apps/multiplatform/gradle/wrapper/gradle-wrapper.properties') }}
+          restore-keys: |
+            gradle-apps-
+            gradle-
+
+      - name: Find Android core from an earlier run
+        id: core
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: scripts/ci/desktop-linux/earlier-run.sh "${{ steps.names.outputs.core }}"
+
+      - name: Restore Nix store from cache
+        if: steps.core.outputs.run-id == ''
+        uses: actions/cache/restore@v4
+        with:
+          path: ~/nix-cache
+          key: nix-android-aarch64-${{ hashFiles('flake.nix', 'flake.lock', 'cabal.project', 'scripts/nix/**') }}
+          restore-keys: nix-android-aarch64-
+
+      - name: Build Android core (libsimplex.so)
+        id: build-core
+        if: steps.core.outputs.run-id == ''
+        env:
+          NIX_CACHE_DIR: /home/runner/nix-cache
+        run: scripts/ci/android/build-core.sh ~/core/${{ env.CORE_PKG }}
+
+      - name: Upload Android core for reuse
+        if: steps.build-core.outcome == 'success'
+        uses: actions/upload-artifact@v7
+        with:
+          name: ${{ steps.names.outputs.core }}
+          path: ~/core/${{ env.CORE_PKG }}
+          compression-level: 0
+          retention-days: 30
+          if-no-files-found: error
+
+      - name: Download Android core
+        if: steps.core.outputs.run-id != ''
+        uses: actions/download-artifact@v8
+        with:
+          name: ${{ steps.names.outputs.core }}
+          path: ~/core
+          run-id: ${{ steps.core.outputs.run-id }}
+          github-token: ${{ github.token }}
+
+      - name: Install Android core into the tree
+        id: android-core
+        if: steps.build-core.outcome != 'failure'
+        run: scripts/ci/android/install-core.sh ~/core/${{ env.CORE_PKG }}
+
+      - name: Build Android app
+        id: android-build
+        if: steps.android-core.outcome == 'success'
+        working-directory: apps/multiplatform
+        run: |
+          if [ "${{ inputs.debug }}" = "true" ]; then
+            task=":android:assembleFossDebug"
+            built="android/build/outputs/apk/foss/debug/android-foss-arm64-v8a-debug.apk"
+            out_name="${{ env.APK_DEBUG }}"
+          else
+            task=":android:assembleFossRelease"
+            built="android/build/intermediates/apk/foss/release/android-foss-arm64-v8a-release-unsigned.apk"
+            out_name="${{ env.APK_RELEASE }}"
+          fi
+          ./gradlew --no-daemon --console=plain \
+            -Dorg.gradle.jvmargs="-Xmx4096m -Dfile.encoding=UTF-8" \
+            -Psimplex.assets.dir=../../assets \
+            -Pandroid.injected.build.abi=arm64-v8a \
+            "$task"
+          mkdir -p "$RUNNER_TEMP/apk"
+          if [ "${{ inputs.debug }}" = "true" ]; then
+            cp "$built" "$RUNNER_TEMP/apk/$out_name"
+          else
+            keytool -genkeypair -keystore "$RUNNER_TEMP/ci.jks" -storepass cicicici -keypass cicicici -alias ci \
+              -keyalg RSA -keysize 2048 -validity 30 -dname CN=ci > /dev/null
+            "$(find "$ANDROID_HOME/build-tools" -name apksigner | sort -V | tail -n 1)" sign --ks "$RUNNER_TEMP/ci.jks" --ks-pass pass:cicicici \
+              --out "$RUNNER_TEMP/apk/$out_name" "$built"
+          fi
+          echo "apk_path=$RUNNER_TEMP/apk/$out_name" >> "$GITHUB_OUTPUT"
+          ls -la "$RUNNER_TEMP/apk"
+          unzip -l "$RUNNER_TEMP/apk/$out_name" | grep -E ' lib/'
+
+      - name: Save Gradle cache
+        if: steps.android-build.outcome == 'success' && steps.gradle-cache.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            ~/.gradle/caches/modules-2
+            ~/.gradle/wrapper
+          key: ${{ steps.gradle-cache.outputs.cache-primary-key }}
+
+      - name: Upload APK
+        if: steps.android-build.outcome == 'success'
+        uses: actions/upload-artifact@v7
+        with:
+          name: nox-android-apk
+          path: ${{ steps.android-build.outputs.apk_path }}
+          compression-level: 0
+          retention-days: 14
+          if-no-files-found: error
