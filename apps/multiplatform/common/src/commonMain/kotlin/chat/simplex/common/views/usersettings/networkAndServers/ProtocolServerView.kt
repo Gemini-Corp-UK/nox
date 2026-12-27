@@ -42,7 +42,8 @@ fun ProtocolServerView(
   onDelete: () -> Unit,
   onUpdate: (UserServer) -> Unit,
   close: () -> Unit,
-  rhId: Long?
+  rhId: Long?,
+  displayTitle: String? = null
 ) {
   val testing = remember { mutableStateOf(false) }
   val scope = rememberCoroutineScope()
@@ -91,6 +92,7 @@ fun ProtocolServerView(
         serverProtocol,
         userServers,
         testing.value,
+        displayTitle,
         testServer = {
           testing.value = true
           withLongRunningApi {
@@ -124,11 +126,12 @@ private fun ProtocolServerLayout(
   serverProtocol: ServerProtocol,
   userServers: MutableState<List<UserOperatorServers>>,
   testing: Boolean,
+  displayTitle: String?,
   testServer: () -> Unit,
   onDelete: () -> Unit,
 ) {
   ColumnWithScrollBar {
-    AppBarTitle(stringResource(if (serverProtocol == ServerProtocol.XFTP) MR.strings.xftp_server else MR.strings.smp_server))
+    AppBarTitle(displayTitle ?: stringResource(if (serverProtocol == ServerProtocol.XFTP) MR.strings.xftp_server else MR.strings.smp_server))
 
     if (server.value.preset) {
       PresetServer(server, testing, testServer)

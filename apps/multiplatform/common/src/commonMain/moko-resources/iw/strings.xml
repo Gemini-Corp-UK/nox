@@ -11,7 +11,7 @@
     <string name="chat_item_ttl_day">יום</string>
     <string name="chat_item_ttl_month">חודש</string>
     <string name="a_plus_b">a + b</string>
-    <string name="above_then_preposition_continuation">למעלה, אז:</string>
+    <string name="above_then_preposition_continuation">, then:</string>
     <string name="accept">אשר</string>
     <string name="callstatus_accepted">שיחה שהתקבלה</string>
     <string name="allow_verb">אפשר</string>
@@ -958,7 +958,7 @@
     <string name="v4_5_italian_interface_descr">בזכות המשתמשים – תרמו באמצעות Weblate!</string>
     <string name="smp_servers_test_server">בדוק שרת</string>
     <string name="smp_servers_test_servers">בדוק שרתים</string>
-    <string name="chat_help_tap_button">הקישו על הכפתור</string>
+    <string name="chat_help_tap_button">Tap the new chat button</string>
     <string name="group_invitation_tap_to_join_incognito">הקישו כדי להצטרף עם זהות נסתרת</string>
     <string name="tap_to_activate_profile">הקישו כדי להפעיל את הפרופיל.</string>
     <string name="v4_6_chinese_spanish_interface_descr">בזכות המשתמשים – תרמו באמצעות Weblate!</string>
@@ -995,7 +995,7 @@
     <string name="database_backup_can_be_restored">הניסיון לשנות את סיסמת מסד הנתונים לא הושלם.</string>
     <string name="color_title">כותרת</string>
     <string name="group_is_decentralized">הקבוצה מבוזרת לחלוטין - היא גלויה רק לחברי הקבוצה.</string>
-    <string name="using_simplex_chat_servers">משתמש בשרתי SimpleX Chatז</string>
+    <string name="using_simplex_chat_servers">Using default servers.</string>
     <string name="trying_to_connect_to_server_to_receive_messages">מנסה להתחבר לשרת המשמש לקבלת הודעות מאיש קשר זה.</string>
     <string name="connection_error_auth_desc">אלא אם איש הקשר שלכם מחק את החיבור או שהקישור הזה כבר היה בשימוש, זה עשוי להיות באג - אנא דווחו על כך. \nכדי להתחבר, אנא בקשו מאיש הקשר שלכם ליצור קישור חיבור נוסף ובידקו שיש לכם חיבור יציב לרשת.</string>
     <string name="la_notice_to_protect_your_information_turn_on_simplex_lock_you_will_be_prompted_to_complete_authentication_before_this_feature_is_enabled">כדי להגן על המידע שלכם, הפעילו את NOX Lock. \nתתבקשו להשלים את האימות לפני שתכונה זו תופעל.</string>
@@ -1021,7 +1021,7 @@
     <string name="simplex_link_mode_browser">דרך הדפדפן</string>
     <string name="unmute_chat">בטל השתקה</string>
     <string name="network_enable_socks">להשתמש בפרוקסי SOCKS?</string>
-    <string name="use_simplex_chat_servers__question">להשתמש בשרתי SimpleX Chat?</string>
+    <string name="use_simplex_chat_servers__question">Use default servers?</string>
     <string name="network_disable_socks">להשתמש בחיבור ישיר לאינטרנט?</string>
     <string name="to_reveal_profile_enter_password">כדי לחשוף את הפרופיל המוסתר שלכם, הזינו סיסמה מלאה בשדה חיפוש בדף פרופילי צ׳אט.</string>
     <string name="update_database">עדכן</string>
@@ -2036,7 +2036,7 @@
     <string name="servers_info_private_data_disclaimer">החל מ-%s.\nכל הנתונים נשמרים פרטיים במכשיר שלך.</string>
     <string name="network_smp_web_port_all">כל השרתים</string>
     <string name="onboarding_conditions_private_chats_not_accessible">צ\'אטים פרטיים, קבוצות ואנשי הקשר שלך אינם נגישים למפעילי השרת.</string>
-    <string name="onboarding_network_operators_app_will_use_for_routing">לדוגמה, אם איש הקשר שלך מקבל הודעות דרך שרת SimpleX Chat, האפליקציה שלך תעביר אותן דרך שרת Flux.</string>
+    <string name="onboarding_network_operators_app_will_use_for_routing">For example, if your contact receives messages via a default server, your app will deliver them via a Flux server.</string>
     <string name="onboarding_conditions_privacy_policy_and_conditions_of_use">Conditions of use.</string>
     <string name="privacy_chat_list_open_links_no">לא</string>
     <string name="settings_message_shape_tail">זנב לבועה</string>

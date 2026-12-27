@@ -90,8 +90,8 @@
     <string name="choose_file_title">Dosyakê hilbijêre</string>
     <string name="gallery_image_button">Sûret</string>
     <string name="gallery_video_button">Vîdyo</string>
-    <string name="chat_help_tap_button">Pêl pişkokê bike</string>
-    <string name="above_then_preposition_continuation">li ser, piştre:</string>
+    <string name="chat_help_tap_button">Tap the new chat button</string>
+    <string name="above_then_preposition_continuation">, then:</string>
     <string name="create_group_button_to_create_new_group"><![CDATA[<b>Komekê çêke</b>: ji bo çêkirina komeke nû.]]></string>
     <string name="accept_contact_button">Qebûl bike</string>
     <string name="reject_contact_button">Red bike</string>
@@ -160,7 +160,7 @@
     <string name="chat_with_the_founder">Pirsan û fikran bişîne</string>
     <string name="send_us_an_email">E-poste ji me re bişîne</string>
     <string name="smp_servers_use_server">Server bi kar bîne</string>
-    <string name="using_simplex_chat_servers">Serverên SimpleX Chat tên şuxulandin.</string>
+    <string name="using_simplex_chat_servers">Using default servers.</string>
     <string name="how_to">Çilo</string>
     <string name="how_to_use_your_servers">Çilo yek serverên xwe dişuxulîne</string>
     <string name="network_use_onion_hosts_required">Mecbûrî</string>
@@ -761,7 +761,7 @@
     <string name="select_chat_profile">Profîla sihbetê hilbijêre</string>
     <string name="your_chat_profiles">Profîlên te yên siḧbetê</string>
     <string name="create_chat_profile">Profîla siḧbetê çêke</string>
-    <string name="use_simplex_chat_servers__question">Ber serverên SimpleX Chatê werin şuxulandin?</string>
+    <string name="use_simplex_chat_servers__question">Use default servers?</string>
     <string name="network_session_mode_user">Profîla siḧbetê</string>
     <string name="settings_section_title_chats">Siḧbet</string>
     <string name="settings_section_title_chat_colors">Rengên siḧbetê</string>
@@ -1078,7 +1078,7 @@
     <string name="creating_channel">Qenal tê çêkirin</string>
     <string name="cancel_creating_channel_question">Çêkirina qenalê betal bike?</string>
     <string name="close_behavior_dialog_close">Aplîkasyonê bigire</string>
-    <string name="badge_supports_simplex">%s pişt dide Simple Chatê.</string>
+    <string name="badge_supports_simplex">%s has a verified badge.</string>
     <string name="connect_plan_open_new_chat">Siḧbeta nû veke</string>
     <string name="new_message">Mesaja nû</string>
     <string name="smp_servers_new_server">Servera nû</string>

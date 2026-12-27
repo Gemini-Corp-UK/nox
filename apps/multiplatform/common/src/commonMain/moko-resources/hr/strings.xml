@@ -38,7 +38,7 @@
     <string name="from_gallery_button">Iz Galerije</string>
     <string name="group_reports_active_one">1 izveštaj</string>
     <string name="learn_more_about_address">O NOX adresama</string>
-    <string name="above_then_preposition_continuation">iznad, onda:</string>
+    <string name="above_then_preposition_continuation">, then:</string>
     <string name="accept_connection_request__question">Prihvati zahtev za vezu?</string>
     <string name="email_invite_body">Zdravo!\nPoveži se sa mnom pomoću NOX Razgovora: %s</string>
     <string name="icon_descr_group_inactive">Grupa neaktivna</string>
@@ -798,7 +798,7 @@
     <string name="button_create_group_link">Napraviti vezu</string>
     <string name="received_message">Primljena poruka</string>
     <string name="contact_tap_to_connect">Dodirnuti za Povezivanje</string>
-    <string name="chat_help_tap_button">Dodirnuti dugme</string>
+    <string name="chat_help_tap_button">Tap the new chat button</string>
     <string name="open_port_in_firewall_title">Otvoriti port u firewallu</string>
     <string name="share_text_received_at">Primljeno u: %s</string>
     <string name="simplex_link_mode_browser">Pomoću pretraživača</string>

@@ -224,7 +224,7 @@
     <string name="wallpaper_advanced_settings">Προχωρημένες ρυθμίσεις</string>
     <string name="v5_6_safer_groups_descr">Οι διαχειριστές μπορούν να αποκλείσουν ένα μέλος για όλους.</string>
     <string name="acknowledged">Αναγνωρισμένο</string>
-    <string name="above_then_preposition_continuation">παραπάνω, λοιπόν:</string>
+    <string name="above_then_preposition_continuation">, then:</string>
     <string name="add_address_to_your_profile">Πρόσθεσε τη διεύθυνση στο προφίλ σου, έτσι ώστε οι επαφές σου να μπορούν να τη διαμοιραστούν με άλλα άτομα. Το ενημέρωμένο σου προφίλ θα αποσταλεί στις επαφές σου.</string>
     <string name="feature_roles_admins">διαχειριστές</string>
     <string name="acknowledgement_errors">Λάθη αναγνώρισης</string>
@@ -903,7 +903,7 @@
     <string name="for_chat_profile">Για το προφίλ συνομιλίας %s:</string>
     <string name="section_title_for_console">Για κονσόλα</string>
     <string name="for_everybody">Για όλους</string>
-    <string name="onboarding_network_operators_app_will_use_for_routing">Για παράδειγμα, αν η επαφή σου λαμβάνει μηνύματα μέσω κάποιου SimpleX Chat διακομιιστή, η εφαρμογή σου θα τα παραδίδει μέσω ενός Flux διακομιστή.</string>
+    <string name="onboarding_network_operators_app_will_use_for_routing">For example, if your contact receives messages via a default server, your app will deliver them via a Flux server.</string>
     <string name="report_archive_for_me">Για μένα</string>
     <string name="operator_use_for_messages_private_routing">Για ιδιωτική δρομολόγηση</string>
     <string name="for_social_media">Για μέσα κοινωνικής δικτύωσης</string>
@@ -1438,7 +1438,7 @@
     <string name="use_servers_of_operator_x">Χρήση %s</string>
     <string name="smp_servers_use_server">Χρήση διακομιστή</string>
     <string name="operator_use_operator_toggle_description">Χρήση διακομιστών</string>
-    <string name="use_simplex_chat_servers__question">Χρήση διακομιστών SimpleX Chat;</string>
+    <string name="use_simplex_chat_servers__question">Use default servers?</string>
     <string name="network_socks_toggle_use_socks_proxy">Χρήση δικομιστή μεσολάβησης SOCKS</string>
     <string name="network_enable_socks">Χρήση διακομιστή μεσολάβησης SOCKS;</string>
     <string name="network_smp_web_port_footer">Χρήση της θύρας TCP %1$s όταν δεν έχει καθοριστεί θύρα.</string>
@@ -1446,7 +1446,7 @@
     <string name="v5_6_picture_in_picture_calls_descr">Χρήση της εφαρμογής κατά τη διάρκεια μίας κλήσης.</string>
     <string name="v6_0_reachable_chat_toolbar_descr">Χρήση της εφαρμογής με το ένα χέρι</string>
     <string name="network_smp_web_port_toggle">Χρήση θύρας web</string>
-    <string name="using_simplex_chat_servers">Χρήση διακομιστών SimpleX Chat.</string>
+    <string name="using_simplex_chat_servers">Using default servers.</string>
     <string name="error_adding_members">Σφάλμα κατά την προσθήκη μέλους/ων</string>
     <string name="error_adding_server">Σφάλμα κατά την προσθήκη διακομιστή</string>
     <string name="error_blocking_member_for_all">Σφάλμα κατά το μπλοκάρισμα του μέλους, για όλους</string>
@@ -2252,7 +2252,7 @@
     <string name="la_lock_mode_system">Αυθεντικοποίηση συστήματος</string>
     <string name="system_mode_toast">Λειτουργία συστήματος</string>
     <string name="settings_message_shape_tail">Ουρά</string>
-    <string name="chat_help_tap_button">Πάτα το κουμπί</string>
+    <string name="chat_help_tap_button">Tap the new chat button</string>
     <string name="verify_code_on_mobile">Επαλήθευση κωδικού στο κινητό</string>
     <string name="verify_code_with_desktop">Επαλήθευση κωδικού με υπολογιστή</string>
     <string name="verify_connection">Επαλήθευση σύνδεσης</string>

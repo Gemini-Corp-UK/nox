@@ -3,7 +3,7 @@
     <string name="send_disappearing_message_1_minute">1 хвилина</string>
     <string name="about_simplex">Про NOX</string>
     <string name="accept_connection_request__question">Прийняти запит на з\'єднання?</string>
-    <string name="above_then_preposition_continuation">вище, а потім:</string>
+    <string name="above_then_preposition_continuation">, then:</string>
     <string name="accept_contact_button">Прийняти</string>
     <string name="accept_call_on_lock_screen">Прийняти</string>
     <string name="color_primary">Акцент</string>
@@ -321,7 +321,7 @@
     <string name="send_live_message_desc">Надішліть живе повідомлення - воно буде оновлюватися для одержувача(-ів), коли ви його набираєте</string>
     <string name="send_verb">Надіслати</string>
     <string name="to_start_a_new_chat_help_header">Щоб розпочати новий чат</string>
-    <string name="chat_help_tap_button">Натисніть кнопку</string>
+    <string name="chat_help_tap_button">Tap the new chat button</string>
     <string name="if_you_choose_to_reject_the_sender_will_not_be_notified">Якщо ви виберете відхилити, відправник НЕ буде повідомлений.</string>
     <string name="clear_chat_button">Очистити чат</string>
     <string name="invalid_contact_link">Неправильне посилання!</string>
@@ -333,7 +333,7 @@
     <string name="install_simplex_chat_for_terminal">Встановити NOX для терміналу</string>
     <string name="contribute">Внести вклад</string>
     <string name="rate_the_app">Оцініть додаток</string>
-    <string name="using_simplex_chat_servers">Використання серверів SimpleX Chat.</string>
+    <string name="using_simplex_chat_servers">Using default servers.</string>
     <string name="how_to">Як користуватися</string>
     <string name="callstatus_calling">дзвінок…</string>
     <string name="callstatus_missed">пропущений виклик</string>
@@ -586,7 +586,7 @@
     <string name="smp_servers_enter_manually">Ввести сервер вручну</string>
     <string name="smp_servers_your_server_address">Адреса вашого сервера</string>
     <string name="smp_servers_per_user">Сервери для нових підключень до вашого поточного профілю</string>
-    <string name="use_simplex_chat_servers__question">Використовувати сервери SimpleX Chat?</string>
+    <string name="use_simplex_chat_servers__question">Use default servers?</string>
     <string name="enter_one_ICE_server_per_line">Сервери ICE (один на рядок)</string>
     <string name="error_saving_ICE_servers">Помилка збереження серверів ICE</string>
     <string name="network_use_onion_hosts_required_desc">.Onion-хости будуть обов\'язковими для підключення. \nЗверніть увагу: ви не зможете підключитися до серверів без адреси .onion.</string>
@@ -2032,7 +2032,7 @@
     <string name="or_to_share_privately">Або поділитися приватно</string>
     <string name="onboarding_choose_server_operators">Оператори серверів</string>
     <string name="onboarding_network_operators">Мережеві оператори</string>
-    <string name="onboarding_network_operators_app_will_use_for_routing">Наприклад, якщо ваш контакт отримує повідомлення через сервер SimpleX Chat, ваш додаток доставлятиме їх через сервер Flux.</string>
+    <string name="onboarding_network_operators_app_will_use_for_routing">For example, if your contact receives messages via a default server, your app will deliver them via a Flux server.</string>
     <string name="onboarding_network_operators_configure_via_settings">You can configure servers via Settings.</string>
     <string name="operator_conditions_accepted">Прийняті умови</string>
     <string name="operator_conditions_accepted_for_enabled_operators_on">Умови будуть автоматично прийняті для увімкнених операторів: %s.</string>
@@ -2440,7 +2440,7 @@
     <string name="relay_bar_relays_removed">%1$d перемикачі видалені</string>
     <string name="channel_subscriber_count_singular">%1$d підписник</string>
     <string name="channel_subscriber_count_plural">%1$d підписники</string>
-    <string name="badge_supported_simplex">%1$s підтримував NOX. Завершення дії значка %2$s.</string>
+    <string name="badge_supported_simplex">%1$s had a badge that expired on %2$s.</string>
     <string name="relay_status_accepted">підтверджено</string>
     <string name="relay_status_acknowledged_roster">затверджений список</string>
     <string name="relay_status_active">активний</string>
@@ -2619,7 +2619,7 @@
     <string name="set_channel_simplex_name_footer">Дозвольте людям приєднуватися через ім\'я, зареєстроване з цим посиланням на канал.</string>
     <string name="action_button_channel_link">Посилання</string>
     <string name="operator_use_for_names">Для розпізнавання імен</string>
-    <string name="badge_supports_simplex">%s підтримує NOX.</string>
+    <string name="badge_supports_simplex">%s has a verified badge.</string>
     <string name="badge_invested">%s інвестував(ла) у краудфандинг NOX.</string>
     <string name="badge_unverified_title">Неперевірений значок</string>
     <string name="badge_unverified_desc">Цей значок не вдалося перевірити, і він може бути несправжнім.</string>

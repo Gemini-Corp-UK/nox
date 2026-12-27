@@ -314,7 +314,7 @@
     <string name="thank_you_for_installing_simplex">Paldies, ka instalējāt NOX</string>
     <string name="you_can_connect_to_simplex_chat_founder"><![CDATA[Jūs varat sazināties ar NOX čata dibinātāju]]></string>
     <string name="to_start_a_new_chat_help_header">Lai sāktu jaunu čatu, palīdzības virsraksts</string>
-    <string name="chat_help_tap_button">Čata palīdzības pieskāriena poga</string>
+    <string name="chat_help_tap_button">Tap the new chat button</string>
     <string name="keep_unused_invitation_question">Saglabāt neizmantoto uzaicinājuma jautājumu</string>
     <string name="you_can_view_invitation_link_again">Jūs varat vēlreiz apskatīt uzaicinājuma saiti</string>
     <string name="keep_invitation_link">Saglabāt uzaicinājuma saiti</string>
@@ -382,8 +382,8 @@
     <string name="star_on_github">Atzīmēt Ar Zvaigzni Github</string>
     <string name="contribute">Ziedot</string>
     <string name="rate_the_app">Novērtēt Aplikāciju</string>
-    <string name="use_simplex_chat_servers__question">Izmantot SimpleX Chat Serverus?</string>
-    <string name="using_simplex_chat_servers">Izmantojot SimpleX Chat Serverus</string>
+    <string name="use_simplex_chat_servers__question">Use default servers?</string>
+    <string name="using_simplex_chat_servers">Using default servers.</string>
     <string name="how_to">Kā to darīt</string>
     <string name="how_to_use_your_servers">Kā lietot savus serverus</string>
     <string name="saved_ICE_servers_will_be_removed">Saglabātie ICE serveri tiks noņemti</string>
@@ -1232,7 +1232,7 @@
     <string name="tap_to_scan">Noklikšķiniet, lai nolasītu</string>
     <string name="camera_not_available">Kamera nav pieejama</string>
     <string name="toast_permission_denied">Atļauja noraidīta</string>
-    <string name="above_then_preposition_continuation">Augstāk minētais, tad prievārds turpinājums</string>
+    <string name="above_then_preposition_continuation">, then:</string>
     <string name="add_contact_button_to_create_link_or_connect_via_link"><![CDATA[Pievienot kontaktu, lai izveidotu saiti vai savienotu, izmantojot saiti]]></string>
     <string name="create_group_button_to_create_new_group"><![CDATA[Izveidot grupu, lai izveidotu jaunu grupu]]></string>
     <string name="to_connect_via_link_title">Lai savienotu, izmantojot saiti</string>
@@ -1563,7 +1563,7 @@
     <string name="onboarding_network_operators_simplex_flux_agreement">Ievada tīkla operatori simplex flux vienošanās</string>
     <string name="onboarding_network_operators_app_will_use_different_operators">Ievada tīkla operatori lietotne izmantos citus operatorus</string>
     <string name="onboarding_network_operators_cant_see_who_talks_to_whom">Ievada tīkla operatori nevar redzēt, kas ar ko runā</string>
-    <string name="onboarding_network_operators_app_will_use_for_routing">Ievada tīkla operatori lietotne izmantos maršrutēšanai</string>
+    <string name="onboarding_network_operators_app_will_use_for_routing">For example, if your contact receives messages via a default server, your app will deliver them via a Flux server.</string>
     <string name="onboarding_network_about_operators">Ievada tīkls par operatoriem</string>
     <string name="how_it_helps_privacy">Kā tas palīdz privātumam</string>
     <string name="onboarding_network_operators_configure_via_settings">You can configure servers via Settings.</string>
@@ -2457,8 +2457,8 @@
     <string name="server_address">Servera adrese</string>
     <string name="max_group_mentions_per_message_reached">Sasniegts maksimālais grupas pieminējumu skaits ziņā.</string>
     <string name="error_prefix">Kļūda</string>
-    <string name="badge_supports_simplex">%s atbalsta NOX.</string>
-    <string name="badge_supported_simplex">%1$s atbalstīja NOX. Nozīmītes derīguma termiņš beidzās %2$s.</string>
+    <string name="badge_supports_simplex">%s has a verified badge.</string>
+    <string name="badge_supported_simplex">%1$s had a badge that expired on %2$s.</string>
     <string name="badge_invested">%s investēja NOX kolektīvajā finansēšanā.</string>
     <string name="badge_unverified_title">Neverificēta nozīmīte</string>
     <string name="badge_unverified_desc">Šo nozīmīti neizdevās verificēt, un tā var nebūt īsta.</string>

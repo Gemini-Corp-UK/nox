@@ -52,7 +52,7 @@
     <string name="add_address_to_your_profile">Thêm địa chỉ vào hồ sơ của bạn để các liên hệ NOX có thể chia sẻ địa chỉ đó với người khác. Thông tin hồ sơ đã cập nhật sẽ được gửi đến các liên hệ NOX của bạn.</string>
     <string name="allow_disappearing_messages_only_if">Cho phép nhắn tin nhắn tự xóa chỉ khi liên hệ của bạn cũng cho phép</string>
     <string name="allow_verb">Cho phép</string>
-    <string name="above_then_preposition_continuation">theo như ở trên, thì:</string>
+    <string name="above_then_preposition_continuation">, then:</string>
     <string name="clear_chat_warning">Tất cả tin nhắn sẽ bị xóa - Quá trình này không thể hoàn tác được! Tin nhắn sẽ CHỈ bị xóa ở phía bạn.</string>
     <string name="color_primary_variant">Biến thể của màu sơ cấp</string>
     <string name="color_secondary">Màu thứ cấp</string>
@@ -1368,7 +1368,7 @@
     <string name="direct_messages_are_prohibited_in_chat">Tin nhắn trực tiếp giữa các thành viên bị cấm trong cuộc trò chuyện này.</string>
     <string name="for_chat_profile">Dành cho hồ sơ trò chuyện %s:</string>
     <string name="onboarding_notifications_mode_periodic_desc_short">Kiểm tra tin nhắn mỗi 10 phút.</string>
-    <string name="onboarding_network_operators_app_will_use_for_routing">Ví dụ, nếu liên hệ của bạn nhận tin nhắn thông qua một máy chủ SimpleX Chat, ứng dụng của bạn sẽ gửi chúng qua một máy chủ Flux.</string>
+    <string name="onboarding_network_operators_app_will_use_for_routing">For example, if your contact receives messages via a default server, your app will deliver them via a Flux server.</string>
     <string name="how_it_helps_privacy">Cách nó cải thiện sự riêng tư</string>
     <string name="invite_to_chat_button">Mời để trò chuyện</string>
     <string name="button_leave_chat">Rời cuộc trò chuyện</string>
@@ -1842,7 +1842,7 @@
     <string name="system_mode_toast">Chế độ hệ thống</string>
     <string name="settings_section_title_support">Hỗ trợ NOX</string>
     <string name="temporary_file_error">Lỗi tệp tạm thời</string>
-    <string name="chat_help_tap_button">Nhấn nút</string>
+    <string name="chat_help_tap_button">Tap the new chat button</string>
     <string name="network_option_tcp_connection">Kết nối TCP</string>
     <string name="la_mode_system">Hệ thống</string>
     <string name="whats_new_thanks_to_users_contribute_weblate">Xin gửi lời cảm ơn tới các người dùng đã góp công qua Weblate!</string>
@@ -2012,7 +2012,7 @@
     <string name="operator_use_operator_toggle_description">Sử dụng các máy chủ</string>
     <string name="v5_6_picture_in_picture_calls_descr">Dùng ứng dụng khi đang trong cuộc gọi.</string>
     <string name="verify_connection">Xác minh kết nối</string>
-    <string name="using_simplex_chat_servers">Đang sử dụng các máy chủ SimpleX Chat.</string>
+    <string name="using_simplex_chat_servers">Using default servers.</string>
     <string name="verify_connections">Xác minh các kết nối</string>
     <string name="operator_use_for_messages">Sử dụng cho các tin nhắn</string>
     <string name="network_proxy_username">Tên người dùng</string>
@@ -2025,7 +2025,7 @@
     <string name="smp_servers_use_server_for_new_conn">Sử dụng cho các kết nối mới</string>
     <string name="smp_servers_use_server">Sử dụng máy chủ</string>
     <string name="network_enable_socks">Sử dụng proxy SOCKS?</string>
-    <string name="use_simplex_chat_servers__question">Sử dụng các máy chủ SimpleX Chat?</string>
+    <string name="use_simplex_chat_servers__question">Use default servers?</string>
     <string name="migrate_from_device_verify_passphrase">Xác minh mật khẩu</string>
     <string name="verify_code_with_desktop">Xác minh mã với máy tính</string>
     <string name="use_random_passphrase">Sử dụng mật khẩu ngẫu nhiên</string>
@@ -2420,7 +2420,7 @@
     <string name="relay_bar_relays_removed">%1$d thiết bị đã bị loại bỏ</string>
     <string name="channel_subscriber_count_singular">%1$d người theo dõi</string>
     <string name="channel_subscriber_count_plural">%1$d người theo dõi</string>
-    <string name="badge_supported_simplex">%1$s đã hỗ trợ NOX. Huy hiệu đã hết hạn vào %2$s.</string>
+    <string name="badge_supported_simplex">%1$s had a badge that expired on %2$s.</string>
     <string name="v6_4_1_new_interface_languages">4 ngôn ngữ giao diện mới</string>
     <string name="webpage_code_footer">Hãy thêm đoạn mã này vào trang web của bạn. Nó sẽ hiển thị bản xem trước (preview) cho kênh hoặc nhóm của bạn.</string>
     <string name="advanced_settings">Cài đặt nâng cao</string>
@@ -2478,7 +2478,7 @@
     <string name="member_info_section_title_subscriber">Người theo dõi</string>
     <string name="group_member_role_observer_channel">người theo dõi</string>
     <string name="operator_use_for_names">Để phân giải tên</string>
-    <string name="badge_supports_simplex">%s hỗ trợ NOX.</string>
+    <string name="badge_supports_simplex">%s has a verified badge.</string>
     <string name="badge_invested">%s đã đầu tư vào đợt gây quỹ cộng đồng của NOX.</string>
     <string name="badge_unverified_title">Huy hiệu chưa được xác minh</string>
     <string name="badge_unverified_desc">Không thể xác minh huy hiệu này và nó có thể không phải là thật.</string>

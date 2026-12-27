@@ -60,7 +60,7 @@
     <string name="camera_not_available">Càmera no disponible</string>
     <string name="cancel_verb">Cancelar</string>
     <string name="icon_descr_cancel_live_message">Cancel·la el missatge en directe</string>
-    <string name="above_then_preposition_continuation">a dalt, aleshores:</string>
+    <string name="above_then_preposition_continuation">, then:</string>
     <string name="create_group_button_to_create_new_group"><![CDATA[<b>Crea grup</b>: per crear un grup nou.]]></string>
     <string name="desktop_scan_QR_code_from_app_via_scan_QR_code"><![CDATA[💻 ordinador: escaneja el codi QR que es mostra des de l\'aplicació, mitjançant <b>Escaneja el codi QR</b>.]]></string>
     <string name="mobile_tap_open_in_mobile_app_then_tap_connect_in_app"><![CDATA[📱 mòbil: toca <b>Obre a l\'aplicació per a mòbils</b> i després toca <b>Connecta</b> a l\'aplicació.]]></string>
@@ -934,7 +934,7 @@
     <string name="exit_without_saving">Sortir sense desar</string>
     <string name="hidden_profile_password">Contrasenya de perfil amagada</string>
     <string name="permissions_required">Concedir permisos</string>
-    <string name="onboarding_network_operators_app_will_use_for_routing">Per exemple, si el vostre contacte rep missatges mitjançant un servidor SimpleX Chat, la vostra aplicació els lliurarà mitjançant un servidor Flux.</string>
+    <string name="onboarding_network_operators_app_will_use_for_routing">For example, if your contact receives messages via a default server, your app will deliver them via a Flux server.</string>
     <string name="icon_descr_flip_camera">Gira la càmera</string>
     <string name="enabled_self_destruct_passcode">Activar codi d\'autodestrucció</string>
     <string name="receipts_contacts_title_enable">Activar els rebuts?</string>
@@ -1732,7 +1732,7 @@
     <string name="voice_messages_prohibited">Missatges de veu prohibits!</string>
     <string name="thank_you_for_installing_simplex">Gràcies per instal·lar NOX Xat!</string>
     <string name="to_start_a_new_chat_help_header">Per iniciar un xat nou</string>
-    <string name="chat_help_tap_button">Toqueu el botó</string>
+    <string name="chat_help_tap_button">Tap the new chat button</string>
     <string name="if_you_choose_to_reject_the_sender_will_not_be_notified">Si decideixes rebutjar, el remitent NO rebrà notificació.</string>
     <string name="if_you_received_simplex_invitation_link_you_can_open_in_browser">Si heu rebut l\'enllaç d\'invitació de NOX, podeu obrir-lo al vostre navegador:</string>
     <string name="reject_contact_button">Rebutjar</string>
@@ -1815,8 +1815,8 @@
     <string name="saved_ICE_servers_will_be_removed">Els servidors WebRTC ICE desats s\'eliminaran.</string>
     <string name="subscription_percentage">Mostrar percentatge</string>
     <string name="star_on_github">Estrela a GitHub</string>
-    <string name="use_simplex_chat_servers__question">Utilitzar servidors SimpleX Xat?</string>
-    <string name="using_simplex_chat_servers">Usant servidors SimpleX Xat.</string>
+    <string name="use_simplex_chat_servers__question">Use default servers?</string>
+    <string name="using_simplex_chat_servers">Using default servers.</string>
     <string name="your_ICE_servers">Servidors ICE</string>
     <string name="network_and_servers">Xarxa i servidors</string>
     <string name="network_proxy_auth">Autenticació d\'intermediari</string>
@@ -2469,8 +2469,8 @@
     <string name="remove_member_delete_messages_confirmation">Eliminar membre i els seus missatges</string>
     <string name="operator_use_for_names">Per resoldre noms</string>
     <string name="error_prefix">Error</string>
-    <string name="badge_supports_simplex">%s dona suport a NOX.</string>
-    <string name="badge_supported_simplex">%1$s va donar suport a NOX. La insígnia va caducar el %2$s.</string>
+    <string name="badge_supports_simplex">%s has a verified badge.</string>
+    <string name="badge_supported_simplex">%1$s had a badge that expired on %2$s.</string>
     <string name="badge_invested">%s ha invertit en el micromecenatge de NOX.</string>
     <string name="badge_unverified_title">Insígnia no verificada</string>
     <string name="badge_unverified_desc">Aquesta insígnia no s\'ha pogut verificar i pot no ser autèntica.</string>

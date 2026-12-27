@@ -694,16 +694,28 @@ private fun ServerOperatorRow(
       }
     }
   ) {
-    Image(
-      painterResource(operator.logo),
-      operator.tradeName,
-      modifier = Modifier.size(24.dp),
-      colorFilter = if (operator.enabled) null else ColorFilter.colorMatrix(ColorMatrix().apply {
-        setToSaturation(0f)
-      })
-    )
+    if (operator.operatorTag == OperatorTag.SimpleX) {
+      Icon(
+        painterResource(MR.images.ic_dns),
+        stringResource(MR.strings.default_servers),
+        modifier = Modifier.size(24.dp),
+        tint = if (operator.enabled) MaterialTheme.colors.onBackground else MaterialTheme.colors.secondary
+      )
+    } else {
+      Image(
+        painterResource(operator.logo),
+        operator.tradeName,
+        modifier = Modifier.size(24.dp),
+        colorFilter = if (operator.enabled) null else ColorFilter.colorMatrix(ColorMatrix().apply {
+          setToSaturation(0f)
+        })
+      )
+    }
     TextIconSpaced()
-    Text(operator.tradeName, color = if (operator.enabled) MaterialTheme.colors.onBackground else MaterialTheme.colors.secondary)
+    Text(
+      if (operator.operatorTag == OperatorTag.SimpleX) stringResource(MR.strings.default_servers) else operator.tradeName,
+      color = if (operator.enabled) MaterialTheme.colors.onBackground else MaterialTheme.colors.secondary
+    )
 
     if (currUserServers.value.getOrNull(index) != userServers.value.getOrNull(index)) {
       Spacer(Modifier.weight(1f))

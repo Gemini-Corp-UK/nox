@@ -29,8 +29,6 @@ import kotlinx.coroutines.*
 // Each dot-separated label is ASCII letters/digits with single internal hyphens (mirrors simplexmq SimplexName.hs nameLabelP).
 private val simplexNameLabelRegex = Regex("[A-Za-z0-9]+(-[A-Za-z0-9]+)*")
 
-private const val SIMPLEX_DOMAINS_URL = "https://simplex.domains/"
-
 // Set the user's own (prefix "@") or a channel's (prefix "#") SimpleX name.
 // The field is prefilled with the full prefixed name; `save` receives the encoded name (or null to
 // clear) and returns true on success (it shows its own error alert otherwise).
@@ -175,15 +173,7 @@ fun SetSimplexDomainView(
           }
         }
       }
-      SectionTextFooter(buildAnnotatedString {
-        append(generalGetString(MR.strings.names_registered_at))
-        append(" ")
-        withLink(LinkAnnotation.Url(SIMPLEX_DOMAINS_URL) { uriHandler.openUriCatching(SIMPLEX_DOMAINS_URL) }) {
-          withStyle(SpanStyle(color = MaterialTheme.colors.primary)) {
-            append("simplex.domains")
-          }
-        }
-      })
+      SectionTextFooter(stringResource(MR.strings.names_registration_unavailable))
       SectionBottomSpacer()
     }
   }

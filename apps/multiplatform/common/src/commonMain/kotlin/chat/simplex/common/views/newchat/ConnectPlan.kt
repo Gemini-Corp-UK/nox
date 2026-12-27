@@ -19,7 +19,6 @@ import dev.icerock.moko.resources.compose.stringResource
 import chat.simplex.common.model.*
 import chat.simplex.common.platform.*
 import chat.simplex.common.views.chat.item.bansGuideLink
-import chat.simplex.common.views.chat.item.openBrowserAlert
 import chat.simplex.common.views.chat.subscriberCountStr
 import chat.simplex.common.views.chatlist.*
 import chat.simplex.common.views.helpers.*
@@ -136,8 +135,6 @@ suspend fun planAndConnect(
   return planAndConnectTask(rhId, shortOrFullLink, linkOwnerSig, close, cleanup, filterKnownContact, filterKnownGroup, showLocalChats, inProgress)
 }
 
-private fun openNameHowTo(uriHandler: UriHandler, clipboard: ClipboardManager) = openBrowserAlert("https://simplex.domains", uriHandler, clipboard)
-
 fun showNameWarningAlert(
   rhId: Long?,
   domain: SimplexDomain,
@@ -186,22 +183,18 @@ fun showNameWarningAlert(
     ) else alert(
       generalGetString(MR.strings.simplex_name_own_expired),
       if (warning.graceUntil != null) String.format(generalGetString(MR.strings.simplex_name_own_expired_desc), nameStr, badgeDateText(warning.expiredAt), badgeDateText(warning.graceUntil))
-      else String.format(generalGetString(MR.strings.simplex_name_own_expired_no_date_desc), nameStr, badgeDateText(warning.expiredAt)),
-      generalGetString(MR.strings.simplex_name_renew) to ::openNameHowTo
+      else String.format(generalGetString(MR.strings.simplex_name_own_expired_no_date_desc), nameStr, badgeDateText(warning.expiredAt))
     )
     is NameWarning.Available -> if (!own) alert(
       generalGetString(if (openExistingChat == null) MR.strings.simplex_name_not_registered else MR.strings.simplex_name_no_longer_registered),
-      String.format(generalGetString(MR.strings.simplex_name_available_registration_desc), nameStr),
-      generalGetString(MR.strings.simplex_name_register) to ::openNameHowTo
+      String.format(generalGetString(MR.strings.simplex_name_available_registration_desc), nameStr)
     ) else alert(
       generalGetString(MR.strings.simplex_name_own_expired),
-      String.format(generalGetString(MR.strings.simplex_name_own_available_registration_desc), nameStr),
-      generalGetString(MR.strings.simplex_name_re_register) to ::openNameHowTo
+      String.format(generalGetString(MR.strings.simplex_name_own_available_registration_desc), nameStr)
     )
     NameWarning.ReservedForCommunity -> alert(
       generalGetString(MR.strings.simplex_name_not_registered),
-      String.format(generalGetString(MR.strings.simplex_name_reserved_community_desc), nameStr),
-      generalGetString(MR.strings.simplex_name_connect_simplex_team) to { uh: UriHandler, _: ClipboardManager -> uh.openVerifiedSimplexUri(simplexTeamUri) }
+      String.format(generalGetString(MR.strings.simplex_name_reserved_community_desc), nameStr)
     )
     NameWarning.NotRegistered -> alert(generalGetString(MR.strings.simplex_name_not_registered), generalGetString(MR.strings.simplex_name_not_found_desc))
   }

@@ -68,7 +68,7 @@
     <string name="chat_item_ttl_month">1 maand</string>
     <string name="about_simplex">Over NOX</string>
     <string name="about_simplex_chat">Over NOX</string>
-    <string name="above_then_preposition_continuation">hier boven, dan:</string>
+    <string name="above_then_preposition_continuation">, then:</string>
     <string name="users_delete_all_chats_deleted">Alle chats en berichten worden verwijderd, dit kan niet ongedaan worden gemaakt!</string>
     <string name="clear_chat_warning">Alle berichten worden verwijderd, dit kan niet ongedaan worden gemaakt! De berichten worden ALLEEN voor jou verwijderd.</string>
     <string name="allow_disappearing_messages_only_if">Sta verdwijnende berichten alleen toe als uw contact dit toestaat.</string>
@@ -660,7 +660,7 @@
     <string name="smp_servers_test_server">Server test</string>
     <string name="rate_the_app">Beoordeel de app</string>
     <string name="smp_servers_use_server">Gebruik server</string>
-    <string name="using_simplex_chat_servers">Gebruik SimpleX Chat servers.</string>
+    <string name="using_simplex_chat_servers">Using default servers.</string>
     <string name="smp_servers_your_server_address">Uw server adres</string>
     <string name="network_session_mode_transport_isolation">Transport isolation</string>
     <string name="save_preferences_question">Voorkeuren opslaan?</string>
@@ -843,7 +843,7 @@
     <string name="you_are_invited_to_group">Je bent uitgenodigd voor de groep</string>
     <string name="you_can_connect_to_simplex_chat_founder"><![CDATA[U kunt <font color="#0088ff">verbinding maken met NOX ontwikkelaars om vragen te stellen en updates te ontvangen</font>.]]></string>
     <string name="connection_error_auth_desc">Tenzij uw contact de verbinding heeft verwijderd of deze link al is gebruikt, kan het een bug zijn. Meld het alstublieft. \nOm verbinding te maken, vraagt u uw contact om een andere verbinding link te maken en te controleren of u een stabiele netwerkverbinding heeft.</string>
-    <string name="use_simplex_chat_servers__question">SimpleX Chat servers gebruiken?</string>
+    <string name="use_simplex_chat_servers__question">Use default servers?</string>
     <string name="voice_messages_are_prohibited">Spraak berichten zijn niet toegestaan.</string>
     <string name="personal_welcome">Welkom %1$s!</string>
     <string name="you_can_start_chat_via_setting_or_by_restarting_the_app">U kunt de chat starten via app Instellingen / Database of door de app opnieuw op te starten.</string>
@@ -876,7 +876,7 @@
     <string name="sender_you_pronoun">jij</string>
     <string name="description_you_shared_one_time_link">je hebt een eenmalige link gedeeld</string>
     <string name="description_you_shared_one_time_link_incognito">je hebt een eenmalige link incognito gedeeld</string>
-    <string name="chat_help_tap_button">Tik op de knop</string>
+    <string name="chat_help_tap_button">Tap the new chat button</string>
     <string name="integrity_msg_skipped">%1$d bericht(en) overgeslagen</string>
     <string name="moderated_description">gemodereerd</string>
     <string name="moderated_item_description">gemodereerd door %s</string>
@@ -2078,7 +2078,7 @@
     <string name="v6_2_improved_chat_navigation">Verbeterde chatnavigatie</string>
     <string name="v6_2_network_decentralization">Netwerk decentralisatie</string>
     <string name="v6_2_network_decentralization_descr">De tweede vooraf ingestelde operator in de app!</string>
-    <string name="onboarding_network_operators_app_will_use_for_routing">Als uw contactpersoon bijvoorbeeld berichten ontvangt via een SimpleX Chat-server, worden deze door uw app via een Flux-server verzonden.</string>
+    <string name="onboarding_network_operators_app_will_use_for_routing">For example, if your contact receives messages via a default server, your app will deliver them via a Flux server.</string>
     <string name="v6_2_network_decentralization_enable_flux">Schakel Flux in bij Netwerk- en serverinstellingen voor betere privacy van metagegevens.</string>
     <string name="message_deleted_or_not_received_error_title">Geen bericht</string>
     <string name="appearance_app_toolbars">App-werkbalken</string>
@@ -2372,8 +2372,8 @@
     <string name="set_channel_simplex_name_footer">Laat mensen deelnemen via een naam die is geregistreerd met deze kanaallink.</string>
     <string name="operator_use_for_names">Om namen om te zetten</string>
     <string name="error_prefix">Fout</string>
-    <string name="badge_supports_simplex">%s steunt NOX.</string>
-    <string name="badge_supported_simplex">%1$s steunde NOX. De badge is verlopen op %2$s.</string>
+    <string name="badge_supports_simplex">%s has a verified badge.</string>
+    <string name="badge_supported_simplex">%1$s had a badge that expired on %2$s.</string>
     <string name="badge_invested">%s heeft geïnvesteerd in de crowdfunding van NOX.</string>
     <string name="badge_unverified_title">Niet-geverifieerde badge</string>
     <string name="badge_unverified_desc">Deze badge kon niet worden geverifieerd en is mogelijk niet echt.</string>

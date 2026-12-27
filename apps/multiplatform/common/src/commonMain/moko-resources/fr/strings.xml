@@ -194,7 +194,7 @@
     <string name="gallery_image_button">Image</string>
     <string name="gallery_video_button">Vidéo</string>
     <string name="to_start_a_new_chat_help_header">Pour démarrer une nouvelle conversation</string>
-    <string name="chat_help_tap_button">Appuyez sur le bouton</string>
+    <string name="chat_help_tap_button">Tap the new chat button</string>
     <string name="to_connect_via_link_title">Pour se connecter via un lien</string>
     <string name="if_you_received_simplex_invitation_link_you_can_open_in_browser">Si vous avez reçu un lien d\'invitation NOX, vous pouvez l\'ouvrir dans votre navigateur :</string>
     <string name="desktop_scan_QR_code_from_app_via_scan_QR_code"><![CDATA[💻 ordinateur : scannez le QR code affiché depuis l’application, via <b>Scanner le QR code</b>.]]></string>
@@ -274,7 +274,7 @@
     <string name="use_camera_button">Appareil\nphoto</string>
     <string name="thank_you_for_installing_simplex">Merci d\'avoir installé NOX !</string>
     <string name="you_can_connect_to_simplex_chat_founder"><![CDATA[Vous pouvez <font color="#0088ff">vous connecter aux développeurs de NOX pour leur poser des questions et recevoir des réponses :</font>.]]></string>
-    <string name="above_then_preposition_continuation">ci-dessus, puis :</string>
+    <string name="above_then_preposition_continuation">, then:</string>
     <string name="if_you_choose_to_reject_the_sender_will_not_be_notified">Si vous choisissez de la rejeter, l\'expéditeur·rice NE sera PAS notifié·e.</string>
     <string name="accept_contact_button">Accepter</string>
     <string name="mute_chat">Mettre en sourdine</string>
@@ -293,7 +293,7 @@
     <string name="to_verify_compare">Pour vérifier le chiffrement de bout en bout avec votre contact, comparez (ou scannez) le code sur vos appareils.</string>
     <string name="smp_servers_add">Ajouter un serveur</string>
     <string name="markdown_in_messages">Markdown dans les messages</string>
-    <string name="use_simplex_chat_servers__question">Utiliser les serveurs SimpleX Chat ?</string>
+    <string name="use_simplex_chat_servers__question">Use default servers?</string>
     <string name="smp_servers_delete_server">Supprimer le serveur</string>
     <string name="ensure_ICE_server_address_are_correct_format_and_unique">Assurez-vous que les adresses des serveurs WebRTC ICE sont au bon format et ne sont pas dupliquées, un par ligne.</string>
     <string name="network_enable_socks_info">Accéder aux serveurs via un proxy SOCKS sur le port %d ? Le proxy doit être démarré avant d\'activer cette option.</string>
@@ -375,7 +375,7 @@
     <string name="smp_servers_your_server_address">Votre adresse de serveur</string>
     <string name="smp_servers_invalid_address">Adresse de serveur invalide !</string>
     <string name="smp_servers_check_address">Vérifiez l\'adresse du serveur et réessayez.</string>
-    <string name="using_simplex_chat_servers">Vous utilisez les serveurs SimpleX Chat.</string>
+    <string name="using_simplex_chat_servers">Using default servers.</string>
     <string name="how_to">Comment faire</string>
     <string name="enter_one_ICE_server_per_line">Serveurs ICE (un par ligne)</string>
     <string name="error_saving_ICE_servers">Erreur lors de la sauvegarde des serveurs ICE</string>
@@ -2124,7 +2124,7 @@
     <string name="v6_2_network_decentralization_enable_flux">Activez Flux dans les paramètres Réseau et serveurs pour une meilleure confidentialité des métadonnées.</string>
     <string name="message_deleted_or_not_received_error_desc">Ce message a été supprimé ou n\'a pas encore été reçu.</string>
     <string name="share_address_publicly">Partager publiquement votre adresse</string>
-    <string name="onboarding_network_operators_app_will_use_for_routing">Par exemple, si votre contact reçoit des messages via un serveur SimpleX Chat, votre application les transmettra via un serveur Flux.</string>
+    <string name="onboarding_network_operators_app_will_use_for_routing">For example, if your contact receives messages via a default server, your app will deliver them via a Flux server.</string>
     <string name="only_chat_owners_can_change_prefs">Seuls les propriétaires peuvent modifier les préférences.</string>
     <string name="member_role_will_be_changed_with_notification_chat">Le rôle sera remplacé par %s. Tous les participants à la conversation en seront informés.</string>
     <string name="error_creating_chat_tags">Erreur lors de la création d\'une liste de conversations</string>
@@ -2807,8 +2807,8 @@
     <string name="tray_tooltip_unread">NOX — %d non lus</string>
     <string name="appearance_minimize_to_tray">Fermer dans la zone de notification</string>
     <string name="appearance_minimize_to_tray_desc">Fonctionne en arrière-plan pour recevoir les messages</string>
-    <string name="badge_supports_simplex">%s soutient NOX.</string>
-    <string name="badge_supported_simplex">%1$s a soutenu NOX. Le badge a expiré le %2$s.</string>
+    <string name="badge_supports_simplex">%s has a verified badge.</string>
+    <string name="badge_supported_simplex">%1$s had a badge that expired on %2$s.</string>
     <string name="badge_invested">%s a investi dans le financement participatif de NOX.</string>
     <string name="badge_unverified_title">Badge non vérifié</string>
     <string name="badge_unverified_desc">Ce badge n’a pas pu être vérifié et peut ne pas être authentique.</string>

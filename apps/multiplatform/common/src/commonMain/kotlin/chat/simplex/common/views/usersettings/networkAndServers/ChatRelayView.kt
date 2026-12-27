@@ -194,7 +194,7 @@ private fun PresetRelay(relay: MutableState<UserChatRelay>, testing: MutableStat
   SectionDividerSpaced()
   SectionView(stringResource(MR.strings.preset_relay_name)) {
     SectionItemView {
-      Text(relay.value.displayName)
+      Text(presetRelayDisplayName(relay.value.displayName))
     }
   }
   SectionDividerSpaced()
@@ -333,7 +333,7 @@ fun ChatRelayViewLink(
       }
     }
     Spacer(Modifier.padding(horizontal = 4.dp))
-    val displayName = relay.displayName.ifEmpty { relay.domains.firstOrNull() ?: relay.address }
+    val displayName = relayDisplayName(relay)
     if (relay.enabled) {
       Text(displayName, color = MaterialTheme.colors.onBackground, maxLines = 1)
     } else {

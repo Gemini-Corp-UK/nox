@@ -2,7 +2,7 @@
 <resources>
     <string name="send_disappearing_message_1_minute">1 นาที</string>
     <string name="send_disappearing_message_30_seconds">30 วินาที</string>
-    <string name="above_then_preposition_continuation">ด้านบน, จากนั้น:</string>
+    <string name="above_then_preposition_continuation">, then:</string>
     <string name="accept_contact_button">รับ</string>
     <string name="accept_contact_incognito_button">ยอมรับโหมดไม่ระบุตัวตน</string>
     <string name="about_simplex_chat">เกี่ยวกับ NOX</string>
@@ -941,7 +941,7 @@
     <string name="switch_receiving_address_question">เปลี่ยนที่อยู่ผู้รับ?</string>
     <string name="add_contact_or_create_group">เริ่มแชทใหม่</string>
     <string name="thank_you_for_installing_simplex">ขอบคุณสำหรับการติดตั้ง NOX!</string>
-    <string name="chat_help_tap_button">แตะปุ่ม</string>
+    <string name="chat_help_tap_button">Tap the new chat button</string>
     <string name="connection_you_accepted_will_be_cancelled">การเชื่อมต่อที่คุณยอมรับแล้วจะถูกยกเลิก!</string>
     <string name="contact_you_shared_link_with_wont_be_able_to_connect">ผู้ติดต่อที่คุณแชร์ลิงก์นี้ด้วยจะไม่สามารถเชื่อมต่อได้!</string>
     <string name="show_QR_code">แสดงคิวอาร์โค้ด</string>
@@ -976,9 +976,9 @@
     <string name="network_session_mode_transport_isolation">การแยกการขนส่ง</string>
     <string name="unhide_chat_profile">ยกเลิกการซ่อนโปรไฟล์การแชท</string>
     <string name="update_database">อัปเดต</string>
-    <string name="use_simplex_chat_servers__question">ใช้เซิร์ฟเวอร์ SimpleX Chat ไหม?</string>
+    <string name="use_simplex_chat_servers__question">Use default servers?</string>
     <string name="video_call_no_encryption">การสนทนาทางวิดีโอ (ไม่ได้ encrypt จากต้นจนจบ)</string>
-    <string name="using_simplex_chat_servers">กำลังใช้เซิร์ฟเวอร์ SimpleX Chat อยู่</string>
+    <string name="using_simplex_chat_servers">Using default servers.</string>
     <string name="v5_1_better_messages_descr">- ข้อความเสียงนานสุด 5 นาที \n- เวลาที่กำหนดเองที่จะหายไป \n- ประวัติการแก้ไข</string>
     <string name="callstate_waiting_for_confirmation">รอการยืนยัน…</string>
     <string name="whats_new">มีอะไรใหม่</string>

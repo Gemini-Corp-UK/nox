@@ -98,7 +98,7 @@
     <string name="about_simplex">Sobre o NOX</string>
     <string name="network_settings">Definições de rede avançadas</string>
     <string name="about_simplex_chat">Sobre o NOX</string>
-    <string name="above_then_preposition_continuation">acima e depois:</string>
+    <string name="above_then_preposition_continuation">, then:</string>
     <string name="users_delete_all_chats_deleted">Todas as conversas e mensagens serão eliminadas - esta ação não pode ser revertida!</string>
     <string name="all_group_members_will_remain_connected">Todos os membros do grupo permanecerão ligados.</string>
     <string name="clear_chat_warning">Todas as mensagens serão eliminadas - esta ação não pode ser revertida! As mensagens serão eliminadas APENAS para si.</string>
@@ -723,7 +723,7 @@
     <string name="receipts_section_groups">Grupos pequenos (máx. 20)</string>
     <string name="non_fatal_errors_occured_during_import">Ocorreram alguns erros não fatais durante a importação:</string>
     <string name="conn_event_disabled_pq">encriptação de ponta a ponta padrão</string>
-    <string name="chat_help_tap_button">Toque no botão</string>
+    <string name="chat_help_tap_button">Tap the new chat button</string>
     <string name="tap_to_activate_profile">Toque para ativar o perfil.</string>
     <string name="stop_snd_file__title">Parar de enviar o ficheiro?</string>
     <string name="v4_4_french_interface_descr">Obrigado aos utilizadores – contribua através do Weblate!</string>
@@ -1720,8 +1720,8 @@
     <string name="reset_all_hints">Repor todas as dicas</string>
     <string name="star_on_github">Dar uma estrela no GitHub</string>
     <string name="rate_the_app">Avaliar a aplicação</string>
-    <string name="use_simplex_chat_servers__question">Usar os servidores do SimpleX Chat?</string>
-    <string name="using_simplex_chat_servers">A utilizar os servidores do SimpleX Chat.</string>
+    <string name="use_simplex_chat_servers__question">Use default servers?</string>
+    <string name="using_simplex_chat_servers">Using default servers.</string>
     <string name="how_to">Como</string>
     <string name="how_to_use_your_servers">Como utilizar os seus servidores</string>
     <string name="saved_ICE_servers_will_be_removed">Os servidores WebRTC ICE guardados serão removidos.</string>
@@ -1885,7 +1885,7 @@
     <string name="onboarding_network_operators_simplex_flux_agreement">O SimpleX Chat e a Flux fizeram um acordo para incluir servidores operados pela Flux na aplicação.</string>
     <string name="onboarding_network_operators_app_will_use_different_operators">A aplicação protege a sua privacidade ao usar operadores diferentes em cada conversa.</string>
     <string name="onboarding_network_operators_cant_see_who_talks_to_whom">Quando mais do que um operador está ativado, nenhum deles tem metadados para saber quem comunica com quem.</string>
-    <string name="onboarding_network_operators_app_will_use_for_routing">Por exemplo, se o seu contacto receber mensagens através de um servidor SimpleX Chat, a sua aplicação entregá-las-á através de um servidor Flux.</string>
+    <string name="onboarding_network_operators_app_will_use_for_routing">For example, if your contact receives messages via a default server, your app will deliver them via a Flux server.</string>
     <string name="how_it_helps_privacy">Como ajuda a privacidade</string>
     <string name="onboarding_network_operators_configure_via_settings">You can configure servers via Settings.</string>
     <string name="onboarding_your_network">A sua rede</string>
@@ -2865,8 +2865,8 @@
     <string name="tray_tooltip_unread">NOX — %d por ler</string>
     <string name="appearance_minimize_to_tray">Fechar para a barra de estado</string>
     <string name="appearance_minimize_to_tray_desc">Funciona em segundo plano para receber mensagens</string>
-    <string name="badge_supports_simplex">%s apoia o NOX.</string>
-    <string name="badge_supported_simplex">%1$s apoiou o NOX. O distintivo expirou em %2$s.</string>
+    <string name="badge_supports_simplex">%s has a verified badge.</string>
+    <string name="badge_supported_simplex">%1$s had a badge that expired on %2$s.</string>
     <string name="badge_invested">%s investiu no financiamento colaborativo do NOX.</string>
     <string name="badge_unverified_title">Distintivo não verificado</string>
     <string name="badge_unverified_desc">Não foi possível verificar este distintivo, pelo que pode não ser genuíno.</string>

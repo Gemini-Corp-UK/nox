@@ -10,7 +10,7 @@
     <string name="abort_switch_receiving_address_confirm">থামুন</string>
     <string name="abort_switch_receiving_address_question">ঠিকানা পরিবর্তন বাতিল করতে চান?</string>
     <string name="send_disappearing_message_5_minutes">৫ মিনিট</string>
-    <string name="above_then_preposition_continuation">উপরে, তারপর</string>
+    <string name="above_then_preposition_continuation">, then:</string>
     <string name="accept">গ্রহণ করুন</string>
     <string name="accept_call_on_lock_screen">গ্রহণ করুন</string>
     <string name="abort_switch_receiving_address">ঠিকানা পরিবর্তন থামান</string>

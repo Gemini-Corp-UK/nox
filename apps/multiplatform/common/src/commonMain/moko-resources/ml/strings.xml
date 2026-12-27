@@ -6,7 +6,7 @@
     <string name="notifications">അറിയിപ്പുകൾ</string>
     <string name="icon_descr_server_status_connected">ബന്ധിപ്പിച്ചിരിക്കുന്നു</string>
     <string name="ok">ശരി</string>
-    <string name="above_then_preposition_continuation">മുകളിൽ, പിന്നെ:</string>
+    <string name="above_then_preposition_continuation">, then:</string>
     <string name="delete_contact_menu_action">ഇല്ലാതാക്കുക</string>
     <string name="invite_friends">സുഹൃത്തുക്കളെ ക്ഷണിക്കുക</string>
     <string name="delete_address">വിലാസം ഇല്ലാതാക്കുക</string>

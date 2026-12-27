@@ -238,7 +238,7 @@
     <string name="video_decoding_exception_desc">امکان کدبرداری ویدئو وجود ندارد. لطفا، ویدئوی دیگری را امتحان کنید یا با توسعه‌دهندگان تماس بگیرید.</string>
     <string name="image_descr">تصویر</string>
     <string name="file_not_found">فایل پیدا نشد</string>
-    <string name="chat_help_tap_button">لمس دکمه</string>
+    <string name="chat_help_tap_button">Tap the new chat button</string>
     <string name="create_group_button_to_create_new_group"><![CDATA[<b>ایجاد گروه</b>: برای ایجاد یک گروه جدید.]]></string>
     <string name="system_restricted_background_in_call_title">بدون تماس‌های پس‌زمینه</string>
     <string name="system_restricted_background_in_call_warn"><![CDATA[برای برقراری تماس‌ها در پس‌زمینه، لطفا <b>مصرف باتری برنامه</b> / <b>نامحدود</b> را در تنظیمات برنامه انتخاب کنید.]]></string>
@@ -412,7 +412,7 @@
     <string name="ask_your_contact_to_enable_voice">لطفا از مخاطبتان بخواهید ارسال پیام‌های صوتی را فعال کند.</string>
     <string name="send_verb">ارسال</string>
     <string name="gallery_video_button">ویدئو</string>
-    <string name="above_then_preposition_continuation">بالا، سپس:</string>
+    <string name="above_then_preposition_continuation">, then:</string>
     <string name="delete_contact_question">مخاطب حذف شود؟</string>
     <string name="icon_descr_server_status_error">خطا</string>
     <string name="switch_receiving_address_desc">آدرس دریافت به سرور متفاوتی تغییر خواهد یافت. تغییر نشانی وقتی تکمیل خواهد شد که فرستنده آنلاین شود.</string>
@@ -505,7 +505,7 @@
     <string name="is_not_verified">%s تایید نشده است</string>
     <string name="to_verify_compare">برای تایید رمزنگاری انتها به انتها، روی دستگاه‌های خود، کد را با مخاطبتان مقایسه(یا اسکن) کنید.</string>
     <string name="how_to">روش استفاده</string>
-    <string name="using_simplex_chat_servers">در حال استفاده از سرورهای SimpleX Chat.</string>
+    <string name="using_simplex_chat_servers">Using default servers.</string>
     <string name="configure_ICE_servers">تنظیم سرورهای ICE</string>
     <string name="contact_wants_to_connect_with_you">می‌خواهد به شما متصل شود!</string>
     <string name="you_will_be_connected_when_your_contacts_device_is_online">وقتی دستگاه مخاطبتان آنلاین شد، متصل خواهید شد، لطفا صبر کنید یا بعدا بررسی کنید!</string>
@@ -521,7 +521,7 @@
     <string name="smp_servers_test_failed">عدم موفقیت آزمایش سرور!</string>
     <string name="smp_servers_test_some_failed">برخی از سرورها در تست ناموفق بودند:</string>
     <string name="smp_servers_scan_qr">اسکن کد QR سرور</string>
-    <string name="use_simplex_chat_servers__question">از سرورهای SimpleX Chat استفاده شود؟</string>
+    <string name="use_simplex_chat_servers__question">Use default servers?</string>
     <string name="saved_ICE_servers_will_be_removed">سرورهای WebRTC ICE ذخیره شده حذف خواهند شد.</string>
     <string name="your_ICE_servers">سرورهای ICE شما</string>
     <string name="connect_button">اتصال</string>
@@ -2253,7 +2253,7 @@
     <string name="sync_connection_question">اتصال اصلاح شود؟</string>
     <string name="appearance_font_size">اندازه فونت</string>
     <string name="report_archive_for_all_moderators">برای همه مدیران</string>
-    <string name="onboarding_network_operators_app_will_use_for_routing">به عنوان مثال، اگر مخاطب شما پیام‌ها را از طریق یک سرور چت SimpleX دریافت کند، برنامه شما آن‌ها را از طریق یک سرور Flux تحویل خواهد داد.</string>
+    <string name="onboarding_network_operators_app_will_use_for_routing">For example, if your contact receives messages via a default server, your app will deliver them via a Flux server.</string>
     <string name="report_archive_for_me">برای من</string>
     <string name="operator_use_for_messages_private_routing">برای مسیریابی خصوصی</string>
     <string name="for_social_media">برای رسانه‌های اجتماعی</string>
@@ -2463,8 +2463,8 @@
     <string name="button_delete_member_messages">پاک کردن پیام کاربر</string>
     <string name="operator_use_for_names">برای تفکیک نام‌ها</string>
     <string name="error_prefix">خطا</string>
-    <string name="badge_supports_simplex">%s از NOX حمایت می‌کند.</string>
-    <string name="badge_supported_simplex">%1$s از NOX حمایت کرده است. نشان در %2$s منقضی شد.</string>
+    <string name="badge_supports_simplex">%s has a verified badge.</string>
+    <string name="badge_supported_simplex">%1$s had a badge that expired on %2$s.</string>
     <string name="badge_invested">%s در تأمین مالی جمعی NOX سرمایه‌گذاری کرده است.</string>
     <string name="badge_unverified_title">نشان تاییدنشده</string>
     <string name="badge_unverified_desc">این نشان قابل تایید نیست و ممکن است اصل نباشد.</string>

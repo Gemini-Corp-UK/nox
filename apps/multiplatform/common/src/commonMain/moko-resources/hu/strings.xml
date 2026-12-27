@@ -24,7 +24,7 @@
     <string name="network_enable_socks_info">Hozzáférés a kiszolgálókhoz SOCKS proxyn a következő porton keresztül: %d? A proxyt el kell indítani, mielőtt engedélyezné ezt a beállítást.</string>
     <string name="accept_feature">Elfogadás</string>
     <string name="accept_call_on_lock_screen">Elfogadás</string>
-    <string name="above_then_preposition_continuation">gombra fent, majd:</string>
+    <string name="above_then_preposition_continuation">, then:</string>
     <string name="accept_contact_incognito_button">Elfogadás inkognitóban</string>
     <string name="accept_connection_request__question">Elfogadja a kapcsolódási kérést?</string>
     <string name="accept_contact_button">Elfogadás</string>
@@ -1152,7 +1152,7 @@
     <string name="unfavorite_chat">Kedvenc megszüntetése</string>
     <string name="send_receipts">Kézbesítési jelentések küldése</string>
     <string name="icon_descr_address">NOX-cím</string>
-    <string name="chat_help_tap_button">Koppintson a</string>
+    <string name="chat_help_tap_button">Tap the new chat button</string>
     <string name="save_and_notify_contact">Mentés és a partner értesítése</string>
     <string name="icon_descr_call_rejected">Elutasított hívás</string>
     <string name="network_socks_proxy_settings">SOCKS proxybeállítások</string>
@@ -1225,8 +1225,8 @@
     <string name="color_received_message">Fogadott üzenetbuborék színe</string>
     <string name="only_your_contact_can_delete">Csak a partnere törölheti véglegesen az üzeneteket (Ön csak törlésre jelölheti meg azokat). (24 óra)</string>
     <string name="self_destruct_passcode_changed">Az önmegsemmisítő jelkód módosult!</string>
-    <string name="using_simplex_chat_servers">SimpleX Chat kiszolgálók használatban.</string>
-    <string name="use_simplex_chat_servers__question">SimpleX Chat kiszolgálók használata?</string>
+    <string name="using_simplex_chat_servers">Using default servers.</string>
+    <string name="use_simplex_chat_servers__question">Use default servers?</string>
     <string name="unhide_chat_profile">Csevegési profil felfedése</string>
     <string name="v5_0_large_files_support">Videók és fájlok legfeljebb 1GB méretig</string>
     <string name="network_option_tcp_connection_timeout">TCP-kapcsolat időtúllépése</string>
@@ -2046,7 +2046,7 @@
     <string name="onboarding_choose_server_operators">Kiszolgálóüzemeltetők</string>
     <string name="onboarding_network_operators">Hálózatüzemeltetők</string>
     <string name="onboarding_network_operators_app_will_use_different_operators">Az alkalmazás úgy védi az adatait, hogy minden egyes beszélgetéshez más-más üzemeltetőt használ.</string>
-    <string name="onboarding_network_operators_app_will_use_for_routing">Például, ha a partnere egy SimpleX Chat kiszolgálón keresztül fogadja az üzeneteket, akkor az Ön alkalmazása egy Flux kiszolgálón keresztül fogja azokat kézbesíteni.</string>
+    <string name="onboarding_network_operators_app_will_use_for_routing">For example, if your contact receives messages via a default server, your app will deliver them via a Flux server.</string>
     <string name="onboarding_network_operators_configure_via_settings">You can configure servers via Settings.</string>
     <string name="onboarding_network_operators_continue">Folytatás</string>
     <string name="operator_review_conditions">Feltételek felülvizsgálata</string>
@@ -2748,8 +2748,8 @@
     <string name="channel_owner_count_plural">%1$d tulajdonos</string>
     <string name="channel_owners_contributors_count">%1$d tulajdonos és közreműködő</string>
     <string name="relay_status_acknowledged_roster">visszaigazolt névsor</string>
-    <string name="badge_supports_simplex">%s támogatja a NOXet.</string>
-    <string name="badge_supported_simplex">%1$s támogatta a NOXet. A kitűző lejárt ekkor: %2$s.</string>
+    <string name="badge_supports_simplex">%s has a verified badge.</string>
+    <string name="badge_supported_simplex">%1$s had a badge that expired on %2$s.</string>
     <string name="badge_invested">%s befektetett a NOX közösségi finanszírozásába.</string>
     <string name="badge_unverified_title">Ellenőrizetlen kitűző</string>
     <string name="badge_unverified_desc">Nem sikerült ellenőrizni ezt a kitűzőt, és lehet, hogy nem eredeti.</string>

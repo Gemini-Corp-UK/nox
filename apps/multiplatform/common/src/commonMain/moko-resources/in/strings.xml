@@ -40,7 +40,7 @@
     <string name="connect_plan_already_joining_the_group">Sudah bergabung dengan grup!</string>
     <string name="contact_wants_to_connect_via_call">%1$s ingin menghubungimu lewat</string>
     <string name="abort_switch_receiving_address_question">Batalkan penggantian alamat?</string>
-    <string name="above_then_preposition_continuation">diatas, lalu:</string>
+    <string name="above_then_preposition_continuation">, then:</string>
     <string name="smp_servers_add_to_another_device">Tambahkan ke perangkat lain</string>
     <string name="turn_off_battery_optimization_button">Boleh</string>
     <string name="network_smp_proxy_mode_always">Selalu</string>
@@ -364,10 +364,10 @@
     <string name="message_servers">Server pesan</string>
     <string name="rate_the_app">Beri nilai aplikasi</string>
     <string name="star_on_github">Bintang di GitHub</string>
-    <string name="use_simplex_chat_servers__question">Gunakan server SimpleX Chat?</string>
+    <string name="use_simplex_chat_servers__question">Use default servers?</string>
     <string name="network_proxy_auth_mode_username_password">Kredensial Anda mungkin dikirim tidak terenkripsi.</string>
     <string name="network_proxy_username">Username</string>
-    <string name="using_simplex_chat_servers">Gunakan server SimpleX Chat.</string>
+    <string name="using_simplex_chat_servers">Using default servers.</string>
     <string name="network_proxy_auth_mode_isolate_by_auth_entity">Gunakan kredensial proxy yang berbeda untuk setiap koneksi.</string>
     <string name="network_proxy_password">Kata sandi</string>
     <string name="network_proxy_port">port %d</string>
@@ -1535,7 +1535,7 @@
     <string name="onboarding_notifications_mode_off_desc_short">Tiada layanan latar belakang</string>
     <string name="onboarding_notifications_mode_service_desc_short">Aplikasi selalu berjalan di latar belakang</string>
     <string name="onboarding_notifications_mode_periodic_desc_short">Periksa pesan setiap 10 menit</string>
-    <string name="onboarding_network_operators_app_will_use_for_routing">Misalnya, jika kontak Anda menerima pesan melalui server SimpleX Chat, aplikasi Anda akan mengirimkannya melalui server Flux.</string>
+    <string name="onboarding_network_operators_app_will_use_for_routing">For example, if your contact receives messages via a default server, your app will deliver them via a Flux server.</string>
     <string name="how_it_helps_privacy">Bagaimana ini membantu privasi</string>
     <string name="onboarding_network_operators_continue">Lanjutkan</string>
     <string name="onboarding_network_operators_configure_via_settings">You can configure servers via Settings.</string>
@@ -2061,7 +2061,7 @@
     <string name="verify_security_code">Verifikasi kode keamanan</string>
     <string name="you_can_still_view_conversation_with_contact">Anda masih dapat melihat percakapan dengan %1$s dalam daftar obrolan.</string>
     <string name="voice_messages_prohibited">Pesan suara dilarang!</string>
-    <string name="chat_help_tap_button">Tombol ketuk</string>
+    <string name="chat_help_tap_button">Tap the new chat button</string>
     <string name="unfavorite_chat">Batal favorit</string>
     <string name="you_invited_a_contact">Anda mengundang kontak</string>
     <string name="icon_descr_address">Alamat NOX</string>
@@ -2449,7 +2449,7 @@
     <string name="relay_bar_relays_removed">%1$d relay dihapus</string>
     <string name="channel_subscriber_count_singular">%1$d pelanggan</string>
     <string name="channel_subscriber_count_plural">%1$d pelanggan</string>
-    <string name="badge_supported_simplex">%1$s mendukung NOX. Lencana berakhir pada %2$s.</string>
+    <string name="badge_supported_simplex">%1$s had a badge that expired on %2$s.</string>
     <string name="relay_status_accepted">diterima</string>
     <string name="relay_status_acknowledged_roster">daftar yang di akui</string>
     <string name="relay_status_active">aktif</string>
@@ -2672,7 +2672,7 @@
     <string name="set_user_simplex_name_footer">Izinkan orang terhubung dengan Anda melalui nama yang terdaftar dengan alamat NOX Anda.</string>
     <string name="set_channel_simplex_name_footer">Izinkan orang bergabung melalui nama yang terdaftar dengan tautan saluran ini.</string>
     <string name="operator_use_for_names">Untuk meresolusi nama</string>
-    <string name="badge_supports_simplex">%s mendukung NOX.</string>
+    <string name="badge_supports_simplex">%s has a verified badge.</string>
     <string name="badge_invested">%s berinvestasi dalam urun dana NOX.</string>
     <string name="badge_unverified_title">Lencana tidak terverifikasi</string>
     <string name="badge_unverified_desc">Lencana ini tidak dapat diverifikasi dan mungkin tidak asli.</string>

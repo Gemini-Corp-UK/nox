@@ -216,7 +216,18 @@
   <string name="simplex_name_server_no_resolver_desc">Server %1$s does not support name resolution. Configure servers, or use a connection link.</string>
   <string name="simplex_name_not_found">Name not registered</string>
   <string name="simplex_name_not_found_desc">This NOX name is not registered. Please check the name.</string>
-  <string name="simplex_name_not_registered_desc">This NOX name is not registered. See if it is available at simplex.domains.</string>
+  <string name="simplex_name_not_registered_desc">This name is not registered.</string>
+  <string name="names_registration_unavailable">Public name registration is not available in NOX.</string>
+  <string name="default_servers">Default servers</string>
+  <string name="nox_default_servers_title">NOX — Default servers</string>
+  <string name="chat_relay_n">Chat Relay %s</string>
+  <string name="messaging_server_n">Messaging server %s</string>
+  <string name="file_server_n">File server %s</string>
+  <string name="about_nox_version">Version %s</string>
+  <string name="large_file_exceeds_limit">This file is larger than the currently supported maximum size (%1$s).</string>
+  <string name="upstream_app_version">Upstream app version: v%s</string>
+  <string name="nox_whats_new_title">NOX</string>
+  <string name="nox_whats_new_body">NOX v1.01 is the first NOX release. The app uses a black and white interface for private messaging over independently operated servers.</string>
   <string name="open_simplex_domains">Open simplex.domains</string>
   <string name="simplex_name_resolver_error_desc">Resolver error: %1$s</string>
   <string name="simplex_name_no_valid_link">No valid link</string>
@@ -888,8 +899,8 @@
   <string name="thank_you_for_installing_simplex">Thank you for installing NOX!</string>
   <string name="you_can_connect_to_simplex_chat_founder"><![CDATA[You can <font color="#0088ff">connect to NOX developers to ask any questions and to receive updates</font>.]]></string>
   <string name="to_start_a_new_chat_help_header">To start a new chat</string>
-  <string name="chat_help_tap_button">Tap button</string>
-  <string name="above_then_preposition_continuation">above, then:</string>
+  <string name="chat_help_tap_button">Tap the new chat button</string>
+  <string name="above_then_preposition_continuation">, then:</string>
   <string name="add_contact_button_to_create_link_or_connect_via_link"><![CDATA[<b>Add contact</b>: to create a new invitation link, or connect via a link you received.]]></string>
   <string name="create_group_button_to_create_new_group"><![CDATA[<b>Create group</b>: to create a new group.]]></string>
   <string name="to_connect_via_link_title">To connect via link</string>
@@ -1120,8 +1131,8 @@
   <string name="star_on_github">Star on GitHub</string>
   <string name="contribute">Contribute</string>
   <string name="rate_the_app">Rate the app</string>
-  <string name="use_simplex_chat_servers__question">Use SimpleX Chat servers?</string>
-  <string name="using_simplex_chat_servers">Using SimpleX Chat servers.</string>
+  <string name="use_simplex_chat_servers__question">Use default servers?</string>
+  <string name="using_simplex_chat_servers">Using default servers.</string>
   <string name="how_to">How to</string>
   <string name="how_to_use_your_servers">How to use your servers</string>
   <string name="saved_ICE_servers_will_be_removed">Saved WebRTC ICE servers will be removed.</string>
@@ -1446,7 +1457,7 @@
   <string name="onboarding_network_operators_nox_summary">NOX supports independently operated messaging servers, including servers operated by Flux.\n\nYou can configure servers via Settings.</string>
   <string name="onboarding_network_operators_app_will_use_different_operators">The app protects your privacy by using different operators in each conversation.</string>
   <string name="onboarding_network_operators_cant_see_who_talks_to_whom">When more than one operator is enabled, none of them has metadata to learn who communicates with whom.</string>
-  <string name="onboarding_network_operators_app_will_use_for_routing">For example, if your contact receives messages via a SimpleX Chat server, your app will deliver them via a Flux server.</string>
+  <string name="onboarding_network_operators_app_will_use_for_routing">For example, if your contact receives messages via a default server, your app will deliver them via a Flux server.</string>
   <string name="onboarding_network_about_operators">About operators</string>
   <string name="how_it_helps_privacy">How it helps privacy</string>
   <string name="onboarding_network_operators_configure_via_settings">You can configure servers via Settings.</string>
@@ -3295,8 +3306,8 @@
   <string name="tray_tooltip_unread">NOX — %d unread</string>
   <string name="appearance_minimize_to_tray">Close to tray</string>
   <string name="appearance_minimize_to_tray_desc">Runs in background to receive messages</string>
-  <string name="badge_supports_simplex">%s supports NOX.</string>
-  <string name="badge_supported_simplex">%1$s supported NOX. The badge expired on %2$s.</string>
+  <string name="badge_supports_simplex">%s has a verified badge.</string>
+  <string name="badge_supported_simplex">%1$s had a badge that expired on %2$s.</string>
   <string name="badge_invested">%s invested in crowdfunding.</string>
   <string name="badge_unverified_title">Unverified badge</string>
   <string name="badge_unverified_desc">This badge could not be verified and may not be genuine.</string>

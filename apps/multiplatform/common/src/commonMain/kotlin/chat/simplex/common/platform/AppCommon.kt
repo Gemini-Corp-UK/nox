@@ -27,10 +27,13 @@ expect fun isAppVisibleAndFocused(): Boolean
 
 expect fun appLinkSchemeRegistered(): Boolean
 
+const val NOX_PUBLIC_VERSION = "1.01"
+const val NOX_UPSTREAM_APP_VERSION = "7.1.10"
+
 val appVersionInfo: Pair<String, Int?> = if (appPlatform == AppPlatform.ANDROID)
-  BuildConfigCommon.ANDROID_VERSION_NAME to BuildConfigCommon.ANDROID_VERSION_CODE
+  NOX_PUBLIC_VERSION to BuildConfigCommon.ANDROID_VERSION_CODE
 else
-  BuildConfigCommon.DESKTOP_VERSION_NAME to BuildConfigCommon.DESKTOP_VERSION_CODE
+  NOX_PUBLIC_VERSION to BuildConfigCommon.DESKTOP_VERSION_CODE
 
 val databaseBackend: String = if (appPlatform == AppPlatform.ANDROID) "sqlite" else BuildConfigCommon.DATABASE_BACKEND
 

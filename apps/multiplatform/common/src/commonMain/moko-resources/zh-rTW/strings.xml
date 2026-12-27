@@ -13,7 +13,7 @@
     <string name="callstatus_accepted">已接受通話</string>
     <string name="network_enable_socks_info">要在端口啟用 SOCKS 代理伺服器嗎 %d？在啟用這個選項之前，必須先啟用代理伺服器。</string>
     <string name="group_member_role_admin">管理員</string>
-    <string name="above_then_preposition_continuation">然後，選按：</string>
+    <string name="above_then_preposition_continuation">, then:</string>
     <string name="smp_servers_add">新增伺服器</string>
     <string name="accept">接受</string>
     <string name="auth_unavailable">認證無效</string>
@@ -165,7 +165,7 @@
     <string name="v4_4_disappearing_messages">自動銷毀訊息</string>
     <string name="add_contact_or_create_group">開啟新的對話</string>
     <string name="create_group">建立私密群組</string>
-    <string name="chat_help_tap_button">點擊按鈕</string>
+    <string name="chat_help_tap_button">Tap the new chat button</string>
     <string name="thank_you_for_installing_simplex">感謝你安裝 NOX！</string>
     <string name="mute_chat">靜音</string>
     <string name="unmute_chat">解除靜音</string>
@@ -457,8 +457,8 @@
     <string name="smp_servers_use_server_for_new_conn">用於新的連接</string>
     <string name="smp_servers_invalid_address">無效的伺服器地址！</string>
     <string name="smp_servers_per_user">此伺服器用於你目前的個人檔案</string>
-    <string name="use_simplex_chat_servers__question">使用 SimpleX Chat 伺服器？</string>
-    <string name="using_simplex_chat_servers">目前使用 SimpleX Chat 伺服器。</string>
+    <string name="use_simplex_chat_servers__question">Use default servers?</string>
+    <string name="using_simplex_chat_servers">Using default servers.</string>
     <string name="how_to">如何</string>
     <string name="configure_ICE_servers">配置 ICE 伺服器</string>
     <string name="saved_ICE_servers_will_be_removed">已儲存的 WebRTC ICE 伺服器將移除。</string>
@@ -2360,7 +2360,7 @@
     <string name="onboarding_network_operators_simplex_flux_agreement">SimpleX Chat 與 Flux 達成協議，將 Flux 營運的伺服器納入應用程式。</string>
     <string name="onboarding_network_operators_app_will_use_different_operators">應用程式會在每個對話中使用不同營運商，以保護你的私隱。</string>
     <string name="onboarding_network_operators_cant_see_who_talks_to_whom">啟用多於一個營運商時，沒有任何一方擁有足以得知誰與誰通訊的中繼資料。</string>
-    <string name="onboarding_network_operators_app_will_use_for_routing">例如，如果你的聯絡人透過 SimpleX Chat 伺服器接收訊息，你的應用程式會透過 Flux 伺服器傳送訊息。</string>
+    <string name="onboarding_network_operators_app_will_use_for_routing">For example, if your contact receives messages via a default server, your app will deliver them via a Flux server.</string>
     <string name="how_it_helps_privacy">這如何有助於私隱</string>
     <string name="onboarding_network_operators_configure_via_settings">You can configure servers via Settings.</string>
     <string name="onboarding_your_network">你的網路</string>
@@ -2785,8 +2785,8 @@
     <string name="tray_tooltip_unread">NOX — %d 則未讀</string>
     <string name="appearance_minimize_to_tray">關閉到系統匣</string>
     <string name="appearance_minimize_to_tray_desc">在背景執行以接收訊息</string>
-    <string name="badge_supports_simplex">%s 支持 NOX。</string>
-    <string name="badge_supported_simplex">%1$s 曾支持 NOX。此徽章已於 %2$s 過期。</string>
+    <string name="badge_supports_simplex">%s has a verified badge.</string>
+    <string name="badge_supported_simplex">%1$s had a badge that expired on %2$s.</string>
     <string name="badge_invested">%s 投資了 NOX 眾籌。</string>
     <string name="badge_unverified_title">未驗證徽章</string>
     <string name="badge_unverified_desc">無法驗證此徽章，可能並非真實。</string>

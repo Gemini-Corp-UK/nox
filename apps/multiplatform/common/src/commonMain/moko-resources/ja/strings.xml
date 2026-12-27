@@ -801,15 +801,15 @@
     <string name="add_contact_or_create_group">新しいチャットを始める</string>
     <string name="you_can_connect_to_simplex_chat_founder"><![CDATA[<font color="#0088ff">NOXの開発者と繋がれば、質問したり、速報を受けたりすることができます</font>。]]></string>
     <string name="to_start_a_new_chat_help_header">新しいチャットを始めるには</string>
-    <string name="chat_help_tap_button">ボタンをタップ</string>
+    <string name="chat_help_tap_button">Tap the new chat button</string>
     <string name="unmute_chat">ミュート解除</string>
     <string name="set_contact_name">連絡先を設定</string>
     <string name="contact_wants_to_connect_with_you">あなたと接続を希望しています！</string>
     <string name="your_chat_profiles">チャットプロフィール</string>
     <string name="smp_servers_scan_qr">サーバのQRコードを読み込む</string>
     <string name="smp_servers_test_some_failed">テストに失敗したサーバがあります：</string>
-    <string name="use_simplex_chat_servers__question">SimpleX Chatサーバを使いますか？</string>
-    <string name="using_simplex_chat_servers">SimpleX Chatサーバを使用中。</string>
+    <string name="use_simplex_chat_servers__question">Use default servers?</string>
+    <string name="using_simplex_chat_servers">Using default servers.</string>
     <string name="share_link">リンクを送る</string>
     <string name="core_simplexmq_version">simplexmq: バージョン%s (%2s)</string>
     <string name="callstate_waiting_for_answer">応答を待機中…</string>
@@ -922,7 +922,7 @@
     <string name="opening_database">データベースを開いています…</string>
     <string name="observer_cant_send_message_title">メッセージを送信できませんでした！</string>
     <string name="gallery_video_button">ビデオ</string>
-    <string name="above_then_preposition_continuation">← から：</string>
+    <string name="above_then_preposition_continuation">, then:</string>
     <string name="network_socks_proxy_settings">SOCKSプロキシー設定</string>
     <string name="add_address_to_your_profile">プロフィールにアドレスを追加し、連絡先があなたのアドレスを他の人と共有できるようにします。プロフィールの更新は連絡先に送信されます。</string>
     <string name="auto_accept_contact">自動承認</string>
@@ -2285,7 +2285,7 @@
     <string name="onboarding_network_operators">ネットワーク運営者</string>
     <string name="onboarding_network_operators_app_will_use_different_operators">アプリは会話ごとに異なる運営者を使用することで、あなたのプライバシーを保護します。</string>
     <string name="onboarding_network_operators_cant_see_who_talks_to_whom">複数の運営者が有効な場合、どの運営者も誰が誰と通信しているかを知るためのメタデータを持ちません。</string>
-    <string name="onboarding_network_operators_app_will_use_for_routing">例えば、あなたの連絡先がSimpleX Chatのサーバ経由でメッセージを受信する場合、あなたのアプリはFluxのサーバ経由でそれらを配信します。</string>
+    <string name="onboarding_network_operators_app_will_use_for_routing">For example, if your contact receives messages via a default server, your app will deliver them via a Flux server.</string>
     <string name="how_it_helps_privacy">プライバシーにどう役立つか</string>
     <string name="onboarding_your_network">あなたのネットワーク</string>
     <string name="onboarding_network_routers_cannot_know">Your network is designed to minimise what servers can learn about your connections.</string>
@@ -2720,8 +2720,8 @@
     <string name="tray_tooltip_unread">NOX — %d 件の未読</string>
     <string name="appearance_minimize_to_tray">閉じる時にトレイへ</string>
     <string name="appearance_minimize_to_tray_desc">メッセージを受信するためにバックグラウンドで実行します</string>
-    <string name="badge_supports_simplex">%s は NOX をサポートしています。</string>
-    <string name="badge_supported_simplex">%1$s は NOX をサポートしました。バッジは %2$s に期限切れになりました。</string>
+    <string name="badge_supports_simplex">%s has a verified badge.</string>
+    <string name="badge_supported_simplex">%1$s had a badge that expired on %2$s.</string>
     <string name="badge_invested">%s は NOX のクラウドファンディングに出資しました。</string>
     <string name="badge_unverified_title">未検証のバッジ</string>
     <string name="badge_unverified_desc">このバッジは検証できず、本物ではない可能性があります。</string>

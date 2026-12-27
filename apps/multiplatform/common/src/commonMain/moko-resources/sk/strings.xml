@@ -51,7 +51,7 @@
     <string name="channel_subscriber_count_plural">%1$d odberateľov</string>
     <string name="group_info_section_title_num_members">%1$s členov</string>
     <string name="forward_files_messages_deleted_after_selection_title">%1$s správ nepreposlaných</string>
-    <string name="badge_supported_simplex">%1$s podporilo NOX. Odznak vypršal %2$s.</string>
+    <string name="badge_supported_simplex">%1$s had a badge that expired on %2$s.</string>
     <string name="contact_wants_to_connect_via_call">%1$s sa s vami chce spojiť prostredníctvom</string>
     <string name="group_new_support_chat_one">1 chat s členom</string>
     <string name="chat_item_ttl_day">1 deň</string>
@@ -74,7 +74,7 @@
     <string name="about_simplex">O NOX</string>
     <string name="learn_more_about_address">O adrese NOX</string>
     <string name="about_simplex_chat">O NOX</string>
-    <string name="above_then_preposition_continuation">vyššie, potom:</string>
+    <string name="above_then_preposition_continuation">, then:</string>
     <string name="color_primary">Sfarbenie</string>
     <string name="network_enable_socks_info">Pristupovať k serverom cez SOCKS proxy na porte %d? Pred povolením tejto možnosti musí byť spustená proxy.</string>
     <string name="relay_status_active">aktívne</string>

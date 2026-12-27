@@ -261,9 +261,10 @@ fun ModalData.WhatsNewView(updatedConditions: Boolean = false, viaSettings: Bool
         Spacer(Modifier.fillMaxHeight().weight(1f))
       }
 
-      Spacer(Modifier.fillMaxHeight().weight(1f))
-
-      pagination()
+      if (versionDescriptions.size > 1) {
+        Spacer(Modifier.fillMaxHeight().weight(1f))
+        pagination()
+      }
     }
   }
 }
@@ -320,6 +321,19 @@ private val APP_UTM_SOURCE = if (appPlatform.isAndroid) "app_android" else "app_
 private val simplexNamesRegistrationStart = Instant.parse("2026-12-12T18:00:00Z")
 
 private val versionDescriptions: List<VersionDescription> = listOf(
+  VersionDescription(
+    version = "v1.01",
+    features = listOf(
+      VersionFeature.FeatureDescription(
+        icon = MR.images.ic_info,
+        titleId = MR.strings.nox_whats_new_title,
+        descrId = MR.strings.nox_whats_new_body
+      ),
+    ),
+  ),
+)
+
+private val inheritedVersionDescriptions: List<VersionDescription> = listOf(
   VersionDescription(
     version = "v4.2",
     post = "https://simplex.chat/blog/20221108-simplex-chat-v4.2-security-audit-new-website.html",

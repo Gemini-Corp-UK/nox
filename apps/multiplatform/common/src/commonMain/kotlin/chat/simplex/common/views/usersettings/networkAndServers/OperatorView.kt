@@ -69,7 +69,17 @@ fun OperatorView(
 
   Box {
     ColumnWithScrollBar(Modifier.alpha(if (testing.value) 0.6f else 1f)) {
-      AppBarTitle(String.format(stringResource(MR.strings.operator_servers_title), operator.tradeName))
+      if (operator.operatorTag == OperatorTag.SimpleX) {
+        Image(
+          painterResource(if (isInDarkTheme()) MR.images.logo_light else MR.images.logo),
+          stringResource(MR.strings.image_descr_simplex_logo),
+          modifier = Modifier.padding(horizontal = DEFAULT_PADDING).height(28.dp)
+        )
+      }
+      AppBarTitle(
+        if (operator.operatorTag == OperatorTag.SimpleX) stringResource(MR.strings.nox_default_servers_title)
+        else String.format(stringResource(MR.strings.operator_servers_title), operator.tradeName)
+      )
       OperatorViewLayout(
         currUserServers,
         userServers,
@@ -117,6 +127,11 @@ fun navigateToProtocolView(
         }
         close()
       },
+      displayTitle = presetServerDisplayName(
+        if (protocol == ServerProtocol.SMP) userServers.value[operatorIndex].smpServers else userServers.value[operatorIndex].xftpServers,
+        serverIndex,
+        protocol
+      ),
       onUpdate = { updatedServer ->
         userServers.value = userServers.value.toMutableList().apply {
           this[operatorIndex] = this[operatorIndex].copy(
@@ -200,7 +215,13 @@ fun OperatorViewLayout(
               setToSaturation(0f)
             })
           )
-          Spacer(Modifier.fillMaxWidth().weight(1f))
+          Spacer(Modifier.width(12.dp))
+          Column(Modifier.weight(1f)) {
+            Text(operator.tradeName, color = if (operator.enabled) MaterialTheme.colors.onBackground else MaterialTheme.colors.secondary)
+            operator.legalName?.let { legalName ->
+              Text(legalName, color = MaterialTheme.colors.secondary, fontSize = 14.sp)
+            }
+          }
           Box(Modifier.padding(horizontal = 2.dp)) {
             Icon(painterResource(MR.images.ic_info), null, Modifier.size(24.dp), tint = MaterialTheme.colors.primaryVariant)
           }
@@ -342,7 +363,8 @@ fun OperatorViewLayout(
               ProtocolServerViewLink(
                 srv = server,
                 serverProtocol = ServerProtocol.SMP,
-                duplicateHosts = duplicateHosts
+                duplicateHosts = duplicateHosts,
+                displayLabel = presetServerDisplayName(userServers.value[operatorIndex].smpServers, i, ServerProtocol.SMP)
               )
             }
           }
@@ -425,7 +447,8 @@ fun OperatorViewLayout(
               ProtocolServerViewLink(
                 srv = server,
                 serverProtocol = ServerProtocol.XFTP,
-                duplicateHosts = duplicateHosts
+                duplicateHosts = duplicateHosts,
+                displayLabel = presetServerDisplayName(userServers.value[operatorIndex].xftpServers, i, ServerProtocol.XFTP)
               )
             }
           }
@@ -512,6 +535,7 @@ fun OperatorInfoView(serverOperator: ServerOperator) {
       SectionItemView {
         Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
           Image(painterResource(serverOperator.largeLogo), null, Modifier.height(48.dp))
+          Text(serverOperator.tradeName)
           if (serverOperator.legalName != null) {
             Text(serverOperator.legalName)
           }

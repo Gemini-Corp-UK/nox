@@ -250,7 +250,7 @@
     <string name="icon_descr_settings">Nustatymai</string>
     <string name="show_QR_code">Rodyti QR kodą</string>
     <string name="share_invitation_link">Bendrinti pakvietimo nuorodą</string>
-    <string name="use_simplex_chat_servers__question">Naudoti SimpleX Chat serverius?</string>
+    <string name="use_simplex_chat_servers__question">Use default servers?</string>
     <string name="network_disable_socks">Naudoti tiesioginį interneto ryšį?</string>
     <string name="update_network_settings_confirmation">Atnaujinti</string>
     <string name="update_network_settings_question">Atnaujinti tinklo nustatymus?</string>
@@ -308,7 +308,7 @@
     <string name="your_settings">Jūsų nustatymai</string>
     <string name="smp_servers_your_server_address">Jūsų serverio adresas</string>
     <string name="smp_servers_add_to_another_device">Pridėti į kitą įrenginį</string>
-    <string name="using_simplex_chat_servers">Naudojami SimpleX Chat serveriai.</string>
+    <string name="using_simplex_chat_servers">Using default servers.</string>
     <string name="network_settings">Išplėstiniai tinklo nustatymai</string>
     <string name="your_current_profile">Jūsų dabartinis profilis</string>
     <string name="your_profile_is_stored_on_device_and_shared_only_with_contacts_simplex_cannot_see_it">Your profile is stored on your device and shared only with your contacts. Servers cannot see your profile.</string>
@@ -395,7 +395,7 @@
     <string name="icon_descr_sent_msg_status_sent">išsiųsta</string>
     <string name="copied">Nukopijuota į iškarpinę</string>
     <string name="choose_file">Failas</string>
-    <string name="above_then_preposition_continuation">aukščiau, o tuomet:</string>
+    <string name="above_then_preposition_continuation">, then:</string>
     <string name="clear_chat_question">Išvalyti pokalbį?</string>
     <string name="mark_unread">Žymėti kaip neskaitytą</string>
     <string name="invalid_contact_link">Neteisinga nuoroda!</string>
@@ -1092,7 +1092,7 @@
     <string name="star_on_github">Pažvaigždinti ant GitHub</string>
     <string name="smp_servers_test_servers">Testuoti serverius</string>
     <string name="v4_6_chinese_spanish_interface_descr">Dėkojame naudotojams - prisidėkite per Weblate!</string>
-    <string name="chat_help_tap_button">Bakstelėkite mygtuką</string>
+    <string name="chat_help_tap_button">Tap the new chat button</string>
     <string name="whats_new_thanks_to_users_contribute_weblate">Dėkojame naudotojams - prisidėkite per Weblate!</string>
     <string name="la_lock_mode_system">Sistemos autentifikacija</string>
     <string name="non_fatal_errors_occured_during_import">Importuojant įvyko keletas nelemtingų klaidų – daugiau informacijos galite rasti pokalbių konsolėje.</string>

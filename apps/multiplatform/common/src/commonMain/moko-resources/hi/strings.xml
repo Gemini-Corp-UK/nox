@@ -7,7 +7,7 @@
     <string name="group_preview_you_are_invited">आपको समूह में आमंत्रित किया जाता है</string>
     <string name="icon_descr_server_status_connected">जुड़े हुए</string>
     <string name="use_camera_button">कैमरे का प्रयोग करें</string>
-    <string name="above_then_preposition_continuation">ऊपर,तब:</string>
+    <string name="above_then_preposition_continuation">, then:</string>
     <string name="accept_contact_button">स्वीकार करना</string>
     <string name="connect_button">जुडिये</string>
     <string name="smp_servers_add_to_another_device">दूसरे उपकरण में जोड़ें</string>

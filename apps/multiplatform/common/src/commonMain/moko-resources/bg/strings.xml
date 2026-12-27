@@ -11,7 +11,7 @@
     <string name="abort_switch_receiving_address">Откажи смяна на адрес</string>
     <string name="learn_more_about_address">Повече за NOX адреса</string>
     <string name="users_delete_all_chats_deleted">Всички чатове и съобщения ще бъдат изтрити - това не може да бъде отменено!</string>
-    <string name="above_then_preposition_continuation">по-горе, тогава:</string>
+    <string name="above_then_preposition_continuation">, then:</string>
     <string name="color_primary">Акцент</string>
     <string name="accept_connection_request__question">Приемане на заявка за връзка?</string>
     <string name="callstatus_accepted">обаждането прието</string>
@@ -1137,7 +1137,7 @@
     <string name="error_smp_test_failed_at_step">Тестът е неуспешен на стъпка %s.</string>
     <string name="database_initialization_error_desc">Базата данни не работи правилно. Докоснете, за да научите повече</string>
     <string name="image_decoding_exception_desc">Изображението не може да бъде декодирано. Моля, опитайте с друго изображение или се свържете с разработчиците.</string>
-    <string name="chat_help_tap_button">Докосни бутона</string>
+    <string name="chat_help_tap_button">Tap the new chat button</string>
     <string name="thank_you_for_installing_simplex">Благодарим Ви, че инсталирахте NOX!</string>
     <string name="save_and_notify_contacts">Запази и уведоми контактите</string>
     <string name="la_mode_system">Системна</string>
@@ -1152,8 +1152,8 @@
     <string name="your_settings">Настройки</string>
     <string name="your_simplex_contact_address">NOX адрес</string>
     <string name="smp_servers_use_server_for_new_conn">Използвай за нови връзки</string>
-    <string name="use_simplex_chat_servers__question">Използвай сървърите на SimpleX Chat?</string>
-    <string name="using_simplex_chat_servers">Използват се сървърите на SimpleX Chat.</string>
+    <string name="use_simplex_chat_servers__question">Use default servers?</string>
+    <string name="using_simplex_chat_servers">Using default servers.</string>
     <string name="your_ICE_servers">Вашите ICE сървъри</string>
     <string name="network_socks_toggle_use_socks_proxy">Използвай SOCKS прокси</string>
     <string name="network_enable_socks">Използвай SOCKS прокси?</string>
@@ -2032,7 +2032,7 @@
     <string name="simplex_address_or_1_time_link">NOX адрес или еднократен линк?</string>
     <string name="create_1_time_link">Създай еднократен линк</string>
     <string name="onboarding_network_operators_app_will_use_different_operators">Приложението защитава вашата поверителност, като използва различни оператори за всеки разговор.</string>
-    <string name="onboarding_network_operators_app_will_use_for_routing">Например, ако контактът ви получава съобщения чрез SimpleX Chat сървър, приложението ви ще ги достави чрез Flux сървър.</string>
+    <string name="onboarding_network_operators_app_will_use_for_routing">For example, if your contact receives messages via a default server, your app will deliver them via a Flux server.</string>
     <string name="onboarding_choose_server_operators">Сървърни оператори</string>
     <string name="onboarding_network_operators">Мрежови оператори</string>
     <string name="operator_conditions_accepted_for_enabled_operators_on">Условията ще бъдат автоматично приети за активираните оператори на: %s.</string>

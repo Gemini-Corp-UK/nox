@@ -19,6 +19,7 @@ import androidx.compose.ui.text.*
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import chat.simplex.common.model.ServerAddress.Companion.parseServerAddress
 import chat.simplex.common.views.helpers.*
 import chat.simplex.common.model.*
@@ -108,7 +109,8 @@ fun YourServersViewLayout(
             ProtocolServerViewLink(
               srv = server,
               serverProtocol = ServerProtocol.SMP,
-              duplicateHosts = duplicateHosts
+              duplicateHosts = duplicateHosts,
+              displayLabel = presetServerDisplayName(userServers.value[operatorIndex].smpServers, i, ServerProtocol.SMP)
             )
           }
         }
@@ -142,7 +144,8 @@ fun YourServersViewLayout(
             ProtocolServerViewLink(
               srv = server,
               serverProtocol = ServerProtocol.XFTP,
-              duplicateHosts = duplicateHosts
+              duplicateHosts = duplicateHosts,
+              displayLabel = presetServerDisplayName(userServers.value[operatorIndex].xftpServers, i, ServerProtocol.XFTP)
             )
           }
         }
@@ -226,8 +229,6 @@ fun YourServersViewLayout(
           }
         }
       )
-
-      HowToButton()
     }
     SectionBottomSpacer()
   }
@@ -313,7 +314,7 @@ fun showAddServerDialog(
 }
 
 @Composable
-fun ProtocolServerViewLink(serverProtocol: ServerProtocol, srv: UserServer, duplicateHosts: Set<String>) {
+fun ProtocolServerViewLink(serverProtocol: ServerProtocol, srv: UserServer, duplicateHosts: Set<String>, displayLabel: String? = null) {
   val address = parseServerAddress(srv.server)
   when {
     address == null || !address.valid || address.serverProtocol != serverProtocol || address.hostnames.any { it in duplicateHosts } -> InvalidServer()
@@ -321,11 +322,17 @@ fun ProtocolServerViewLink(serverProtocol: ServerProtocol, srv: UserServer, dupl
     else -> ShowTestStatus(srv)
   }
   Spacer(Modifier.padding(horizontal = 4.dp))
-  val text = address?.hostnames?.firstOrNull() ?: srv.server
-  if (srv.enabled) {
-    Text(text, color = MaterialTheme.colors.onBackground, maxLines = 1)
-  } else {
-    Text(text, maxLines = 1, color = MaterialTheme.colors.secondary)
+  val host = address?.hostnames?.firstOrNull() ?: srv.server
+  val text = displayLabel ?: host
+  Column {
+    if (srv.enabled) {
+      Text(text, color = MaterialTheme.colors.onBackground, maxLines = 1)
+    } else {
+      Text(text, maxLines = 1, color = MaterialTheme.colors.secondary)
+    }
+    if (displayLabel != null && displayLabel != host) {
+      Text(host, color = MaterialTheme.colors.secondary, maxLines = 1, fontSize = 13.sp)
+    }
   }
 }
 
@@ -432,7 +439,7 @@ private suspend fun runRelaysTest(relays: List<UserChatRelay>, onUpdated: (List<
       updatedRelays.add(index, relayState.value)
       onUpdated(updatedRelays.toList())
       if (f != null) {
-        val name = relayState.value.displayName.ifEmpty { relayState.value.domains.firstOrNull() ?: relayState.value.address }
+        val name = relayDisplayName(relayState.value)
         fs[name] = f
       }
     }

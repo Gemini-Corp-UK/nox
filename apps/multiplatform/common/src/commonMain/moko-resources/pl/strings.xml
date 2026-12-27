@@ -245,7 +245,7 @@
     <string name="icon_descr_profile_image_placeholder">miejsce na zdjęcie profilowe</string>
     <string name="reject_contact_button">Odrzuć</string>
     <string name="set_contact_name">Ustaw nazwę kontaktu</string>
-    <string name="chat_help_tap_button">Naciśnij przycisk</string>
+    <string name="chat_help_tap_button">Tap the new chat button</string>
     <string name="connection_you_accepted_will_be_cancelled">Zaakceptowane przez Ciebie połączenie zostanie anulowane!</string>
     <string name="contact_you_shared_link_with_wont_be_able_to_connect">Kontakt, któremu udostępniłeś ten link, NIE będzie mógł się połączyć!</string>
     <string name="to_connect_via_link_title">Aby połączyć przez link</string>
@@ -308,7 +308,7 @@
     <string name="smp_servers_test_servers">Przetestuj serwery</string>
     <string name="smp_servers_per_user">Serwery dla nowych połączeń bieżącego profilu czatu</string>
     <string name="smp_servers_use_server">Użyj serwera</string>
-    <string name="using_simplex_chat_servers">Używanie serwerów SimpleX Chat.</string>
+    <string name="using_simplex_chat_servers">Using default servers.</string>
     <string name="your_chat_profiles">Twoje profile czatu</string>
     <string name="your_ICE_servers">Twoje serwery ICE</string>
     <string name="smp_servers_your_server_address">Twój adres serwera</string>
@@ -845,7 +845,7 @@
     <string name="v4_6_chinese_spanish_interface_descr">Podziękowania dla użytkowników - wkład za pośrednictwem Weblate!</string>
     <string name="allow_your_contacts_irreversibly_delete">Zezwól swoim kontaktom na nieodwracalne usuwanie wysłanych wiadomości. (24 godziny)</string>
     <string name="about_simplex_chat">O NOX</string>
-    <string name="above_then_preposition_continuation">powyżej, wtedy:</string>
+    <string name="above_then_preposition_continuation">, then:</string>
     <string name="accept_connection_request__question">Zaakceptować prośbę o połączenie?</string>
     <string name="color_primary">Akcent</string>
     <string name="all_group_members_will_remain_connected">Wszyscy członkowie grupy pozostaną połączeni.</string>
@@ -945,7 +945,7 @@
     <string name="to_verify_compare">Aby zweryfikować szyfrowanie end-to-end z Twoim kontaktem porównaj (lub zeskanuj) kod na waszych urządzeniach.</string>
     <string name="smp_servers_use_server_for_new_conn">Użyj dla nowych połączeń</string>
     <string name="connection_error_auth_desc">O ile Twój kontakt nie usunął połączenia lub ten link był już użyty, może to być błąd - zgłoś go. \nAby się połączyć, poproś Twój kontakt o utworzenie kolejnego linku połączenia i sprawdź, czy masz stabilne połączenie z siecią.</string>
-    <string name="use_simplex_chat_servers__question">Używać serwerów SimpleX Chat?</string>
+    <string name="use_simplex_chat_servers__question">Use default servers?</string>
     <string name="icon_descr_simplex_team">Drużyna NOX</string>
     <string name="network_use_onion_hosts_prefer">Gdy dostępny</string>
     <string name="v4_2_auto_accept_contact_requests_desc">Z opcjonalną wiadomością powitalną.</string>
@@ -2196,7 +2196,7 @@
     <string name="sync_connection_question">Naprawić połączenie?</string>
     <string name="report_archive_for_all_moderators">Dla wszystkich moderatorów</string>
     <string name="for_chat_profile">Dla profilu czatu %s:</string>
-    <string name="onboarding_network_operators_app_will_use_for_routing">Na przykład, jeśli kontakt otrzyma wiadomości za pośrednictwem serwera czatu SimpleX, aplikacja dostarczy je za pośrednictwem serwera Flux.</string>
+    <string name="onboarding_network_operators_app_will_use_for_routing">For example, if your contact receives messages via a default server, your app will deliver them via a Flux server.</string>
     <string name="report_archive_for_me">Dla mnie</string>
     <string name="operator_use_for_messages_private_routing">Dla prywatnego routingu</string>
     <string name="for_social_media">Dla mediów społecznościowych</string>
@@ -2493,8 +2493,8 @@
     <string name="why_built_tagline">Ciesz się swobodą w swojej sieci.</string>
     <string name="operator_use_for_names">Żeby rozpoznawać nazwy</string>
     <string name="error_prefix">Błąd</string>
-    <string name="badge_supports_simplex">%s wspiera NOX.</string>
-    <string name="badge_supported_simplex">%1$s wspierał(a) NOX. Odznaka wygasła %2$s.</string>
+    <string name="badge_supports_simplex">%s has a verified badge.</string>
+    <string name="badge_supported_simplex">%1$s had a badge that expired on %2$s.</string>
     <string name="badge_invested">%s zainwestował(a) w crowdfunding NOX.</string>
     <string name="badge_unverified_title">Niezweryfikowana odznaka</string>
     <string name="badge_unverified_desc">Nie można zweryfikować tej odznaki i może ona nie być autentyczna.</string>

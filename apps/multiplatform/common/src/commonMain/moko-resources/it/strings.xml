@@ -234,7 +234,7 @@
     <string name="v4_3_improved_server_configuration_desc">Aggiungi server scansionando codici QR.</string>
     <string name="all_group_members_will_remain_connected">Tutti i membri del gruppo resteranno connessi.</string>
     <string name="allow_irreversible_message_deletion_only_if">Consenti l\'eliminazione irreversibile dei messaggi solo se il contatto la consente a te. (24 ore)</string>
-    <string name="above_then_preposition_continuation">sopra, quindi:</string>
+    <string name="above_then_preposition_continuation">, then:</string>
     <string name="accept_contact_button">Accetta</string>
     <string name="accept_connection_request__question">Accettare la richiesta di connessione?</string>
     <string name="accept_contact_incognito_button">Accetta in incognito</string>
@@ -509,7 +509,7 @@
     <string name="reject_contact_button">Rifiuta</string>
     <string name="scan_QR_code">Scansiona un codice QR</string>
     <string name="add_contact_or_create_group">Inizia una nuova conversazione</string>
-    <string name="chat_help_tap_button">Tocca il pulsante</string>
+    <string name="chat_help_tap_button">Tap the new chat button</string>
     <string name="thank_you_for_installing_simplex">Grazie per aver installato NOX!</string>
     <string name="to_connect_via_link_title">Per connettersi via link</string>
     <string name="to_start_a_new_chat_help_header">Per iniziare una nuova chat</string>
@@ -586,8 +586,8 @@
     <string name="network_disable_socks">Usare una connessione internet diretta?</string>
     <string name="network_use_onion_hosts">Usa gli host .onion</string>
     <string name="network_enable_socks">Usare il proxy SOCKS?</string>
-    <string name="use_simplex_chat_servers__question">Usare i server di SimpleX Chat?</string>
-    <string name="using_simplex_chat_servers">Stai usando i server di SimpleX Chat.</string>
+    <string name="use_simplex_chat_servers__question">Use default servers?</string>
+    <string name="using_simplex_chat_servers">Using default servers.</string>
     <string name="network_use_onion_hosts_prefer">Quando disponibili</string>
     <string name="your_ICE_servers">I tuoi server ICE</string>
     <string name="italic_text">corsivo</string>
@@ -2085,7 +2085,7 @@
     <string name="operator_conditions_will_be_accepted_on">Le condizioni verranno accettate il: %s.</string>
     <string name="error_accepting_operator_conditions">Errore di accettazione delle condizioni</string>
     <string name="failed_to_save_servers">Errore di salvataggio dei server</string>
-    <string name="onboarding_network_operators_app_will_use_for_routing">Ad esempio, se il tuo contatto riceve i messaggi tramite un server di SimpleX Chat, la tua app li consegnerà tramite un server di Flux.</string>
+    <string name="onboarding_network_operators_app_will_use_for_routing">For example, if your contact receives messages via a default server, your app will deliver them via a Flux server.</string>
     <string name="v6_2_improved_chat_navigation">Navigazione della chat migliorata</string>
     <string name="smp_servers_new_server">Nuovo server</string>
     <string name="operator_use_for_files">Usa per i file</string>
@@ -2722,7 +2722,7 @@
     <string name="channel_owner_count_singular">%1$d proprietario</string>
     <string name="channel_owner_count_plural">%1$d proprietari</string>
     <string name="channel_owners_contributors_count">%1$d proprietari e collaboratori</string>
-    <string name="badge_supported_simplex">%1$s ha sostenuto NOX. Il distintivo è scaduto il %2$s.</string>
+    <string name="badge_supported_simplex">%1$s had a badge that expired on %2$s.</string>
     <string name="relay_status_acknowledged_roster">lista riconosciuta</string>
     <string name="webpage_code_footer">Aggiungi questo codice alla tua pagina web. Mostrerà l\'anteprima del tuo canale / gruppo.</string>
     <string name="advanced_options">Opzioni avanzate</string>
@@ -2745,7 +2745,7 @@
     <string name="more_privacy">Più privacy</string>
     <string name="embed_only_your_page">Solo la tua pagina soprastante può mostrare l\'anteprima.</string>
     <string name="badge_invested">%s ha investito nella raccolta fondi di NOX.</string>
-    <string name="badge_supports_simplex">%s sostiene NOX.</string>
+    <string name="badge_supports_simplex">%s has a verified badge.</string>
     <string name="group_member_role_observer_channel">iscritto</string>
     <string name="settings_section_title_support_project">Sostieni il progetto</string>
     <string name="badge_unknown_key_desc">Il distintivo è firmato con una chiave che questa versione dell\'app non riconosce. Aggiorna l\'app per verificare questo distintivo.</string>

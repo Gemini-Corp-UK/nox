@@ -32,7 +32,7 @@
     <string name="about_simplex">Om NOX</string>
     <string name="learn_more_about_address">Om NOX-adressen</string>
     <string name="about_simplex_chat">Om NOX</string>
-    <string name="above_then_preposition_continuation">over, så:</string>
+    <string name="above_then_preposition_continuation">, then:</string>
     <string name="color_primary">Farveaccent</string>
     <string name="accept_contact_button">Acceptere</string>
     <string name="onboarding_conditions_accept">Acceptere</string>
@@ -872,7 +872,7 @@
     <string name="relay_bar_relays_removed">%1$d relays fjernet</string>
     <string name="channel_subscriber_count_singular">%1$d abonnent</string>
     <string name="channel_subscriber_count_plural">%1$d abonnenter</string>
-    <string name="badge_supported_simplex">%1$s støttede NOX. Mærket udløb den %2$s.</string>
+    <string name="badge_supported_simplex">%1$s had a badge that expired on %2$s.</string>
     <string name="relay_status_accepted">accepteret</string>
     <string name="v7_0_channels_contributors">Tilføj bidragsydere.</string>
     <string name="add_description">Tilføj beskrivelse</string>

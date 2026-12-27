@@ -228,7 +228,7 @@
     <string name="users_delete_profile_for">다음 채팅 프로필 삭제</string>
     <string name="theme_dark">다크</string>
     <string name="delete_after">다음 기간 이후 자동 삭제</string>
-    <string name="above_then_preposition_continuation">위, 다음 :</string>
+    <string name="above_then_preposition_continuation">, then:</string>
     <string name="delete_database">데이터베이스 삭제</string>
     <string name="set_password_to_export_desc">데이터베이스는 임의의 암호로 암호화되었습니다. 내보내기 기능 사용 전 암호를 변경해 주세요.</string>
     <string name="delete_files_and_media_question">파일 및 미디어를 삭제하겠습니까?</string>
@@ -331,7 +331,7 @@
     <string name="chat_preferences_on">켜짐</string>
     <string name="chat_preferences_no">아니요</string>
     <string name="ask_your_contact_to_enable_voice">대화 상대에게 음성 메시지 기능을 활성화 해달라고 부탁해보세요.</string>
-    <string name="chat_help_tap_button">탭 버튼</string>
+    <string name="chat_help_tap_button">Tap the new chat button</string>
     <string name="connection_you_accepted_will_be_cancelled">수락한 연결이 취소됩니다!</string>
     <string name="chat_lock">NOX 잠금</string>
     <string name="callstatus_rejected">거절된 전화</string>

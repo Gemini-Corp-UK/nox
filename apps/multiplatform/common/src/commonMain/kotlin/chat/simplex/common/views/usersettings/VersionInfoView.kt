@@ -14,6 +14,8 @@ import chat.simplex.common.BuildConfigCommon
 import chat.simplex.common.model.ChatModel
 import chat.simplex.common.model.CoreVersionInfo
 import chat.simplex.common.platform.ColumnWithScrollBar
+import chat.simplex.common.platform.NOX_PUBLIC_VERSION
+import chat.simplex.common.platform.NOX_UPSTREAM_APP_VERSION
 import chat.simplex.common.platform.appPlatform
 import chat.simplex.common.platform.chatModel
 import chat.simplex.common.ui.theme.DEFAULT_PADDING_HALF
@@ -33,12 +35,13 @@ fun VersionInfoView(
     AppBarTitle(stringResource(MR.strings.app_version_title))
     SectionView {
       Column(Modifier.padding(horizontal = itemHPadding, vertical = DEFAULT_PADDING_HALF)) {
+        Text(String.format(stringResource(MR.strings.app_version_name), NOX_PUBLIC_VERSION))
         if (appPlatform.isAndroid) {
-          Text(String.format(stringResource(MR.strings.app_version_name), BuildConfigCommon.ANDROID_VERSION_NAME))
           Text(String.format(stringResource(MR.strings.app_version_code), BuildConfigCommon.ANDROID_VERSION_CODE))
+          Text(String.format(stringResource(MR.strings.upstream_app_version), NOX_UPSTREAM_APP_VERSION))
         } else {
-          Text(String.format(stringResource(MR.strings.app_version_name), BuildConfigCommon.DESKTOP_VERSION_NAME))
           Text(String.format(stringResource(MR.strings.app_version_code), BuildConfigCommon.DESKTOP_VERSION_CODE))
+          Text(String.format(stringResource(MR.strings.upstream_app_version), NOX_UPSTREAM_APP_VERSION))
         }
         versionInfo.value?.let { info ->
           Text(String.format(stringResource(MR.strings.core_version), info.version))

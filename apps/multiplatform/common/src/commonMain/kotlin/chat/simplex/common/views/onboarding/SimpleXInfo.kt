@@ -141,6 +141,13 @@ private fun NoxWelcomeContent(
         contentScale = ContentScale.FillWidth,
         modifier = Modifier.widthIn(max = 220.dp).fillMaxWidth(0.62f)
       )
+      if (!onboarding) {
+        Text(
+          String.format(stringResource(MR.strings.about_nox_version), NOX_PUBLIC_VERSION),
+          color = MaterialTheme.colors.secondary,
+          modifier = Modifier.padding(bottom = DEFAULT_PADDING)
+        )
+      }
       Spacer(Modifier.weight(1f))
       if (showActions && onboardingStage != null) {
         Column(
