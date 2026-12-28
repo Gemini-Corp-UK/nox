@@ -390,6 +390,16 @@ private fun GlobalSettingsSection(
       },
       disabled = stopped
     )
+    UserPickerOptionRow(
+      painterResource(MR.images.ic_smartphone),
+      generalGetString(MR.strings.nox_web),
+      click = {
+        ModalManager.start.showCustomModal { close ->
+          NoxWebView(close)
+        }
+      },
+      disabled = stopped
+    )
   } else {
     UserPickerOptionRow(
       icon = painterResource(MR.images.ic_smartphone_300),
