@@ -17,7 +17,7 @@ import chat.simplex.common.ui.theme.DEFAULT_PADDING
 import chat.simplex.common.views.chat.CHAT_SHORTCUT_TEXT_LIMIT
 import chat.simplex.common.views.chat.shortcutText
 import chat.simplex.common.views.helpers.*
-import chat.simplex.res.MR
+import chat.simplex.res.*
 import dev.icerock.moko.resources.compose.stringResource
 
 @Composable
