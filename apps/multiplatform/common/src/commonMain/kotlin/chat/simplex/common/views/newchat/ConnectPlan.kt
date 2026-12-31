@@ -231,7 +231,7 @@ private suspend fun planAndConnectTask(
       showLocalChats?.invoke(connectionPlan.localChats)
     }
     val target = strConnectTarget(shortOrFullLink.trim())
-    val linkText = if (target is ConnectTarget.Link) "<br><br><u>${target.linkText}</u>" else ""
+    val linkText = if (target is ConnectTarget.Link && !qrOnlyConnections) "<br><br><u>${target.linkText}</u>" else ""
     // the name can also resolve to the other kind; its type picks the verb, its short form the label and target
     val connectOtherLink = otherSimplexName?.shortStr
     val connectOtherButton = otherSimplexName?.let {
@@ -270,8 +270,8 @@ private suspend fun planAndConnectTask(
             Log.d(TAG, "planAndConnect, .InvitationLink, .Ok, no short link data")
             askCurrentOrIncognitoProfileAlert(
               chatModel, rhId, connectionLink, connectionPlan, close,
-              title = generalGetString(MR.strings.connect_via_invitation_link),
-              text = generalGetString(MR.strings.profile_will_be_sent_to_contact_sending_link) + linkText,
+              title = generalGetString(connectString(MR.strings.nox_qr_connect_confirm, MR.strings.connect_via_invitation_link)),
+              text = generalGetString(connectString(MR.strings.nox_qr_profile_sent, MR.strings.profile_will_be_sent_to_contact_sending_link)) + linkText,
               connectDestructive = false,
               cleanup = cleanup,
               ownerVerification = connectionPlan.invitationLinkPlan.ownerVerification,
@@ -282,7 +282,7 @@ private suspend fun planAndConnectTask(
           askCurrentOrIncognitoProfileAlert(
             chatModel, rhId, connectionLink, connectionPlan, close,
             title = generalGetString(MR.strings.connect_plan_connect_to_yourself),
-            text = generalGetString(MR.strings.connect_plan_this_is_your_own_one_time_link) + linkText,
+            text = generalGetString(connectString(MR.strings.nox_qr_own, MR.strings.connect_plan_this_is_your_own_one_time_link)) + linkText,
             connectDestructive = true,
             cleanup = cleanup,
           )
@@ -300,7 +300,7 @@ private suspend fun planAndConnectTask(
           } else {
             AlertManager.privacySensitive.showAlertMsg(
               generalGetString(MR.strings.connect_plan_already_connecting),
-              generalGetString(MR.strings.connect_plan_you_are_already_connecting_via_this_one_time_link) + linkText,
+              generalGetString(connectString(MR.strings.nox_qr_already, MR.strings.connect_plan_you_are_already_connecting_via_this_one_time_link)) + linkText,
               hostDevice = hostDevice(rhId),
             )
             cleanup()
@@ -337,7 +337,7 @@ private suspend fun planAndConnectTask(
             askCurrentOrIncognitoProfileAlert(
               chatModel, rhId, connectionLink, connectionPlan, close,
               title = generalGetString(MR.strings.connect_via_contact_link),
-              text = generalGetString(MR.strings.profile_will_be_sent_to_contact_sending_link) + linkText,
+              text = generalGetString(connectString(MR.strings.nox_qr_profile_sent, MR.strings.profile_will_be_sent_to_contact_sending_link)) + linkText,
               connectDestructive = false,
               cleanup,
               ownerVerification = connectionPlan.contactAddressPlan.ownerVerification,
@@ -450,7 +450,7 @@ private suspend fun planAndConnectTask(
           askCurrentOrIncognitoProfileAlert(
             chatModel, rhId, connectionLink, connectionPlan, close,
             title = generalGetString(MR.strings.connect_plan_repeat_join_request),
-            text = generalGetString(MR.strings.connect_plan_you_are_already_joining_the_group_via_this_link) + linkText,
+            text = generalGetString(connectString(MR.strings.nox_qr_already_group, MR.strings.connect_plan_you_are_already_joining_the_group_via_this_link)) + linkText,
             connectDestructive = true,
             cleanup = cleanup,
             connectOtherButton = connectOtherButton,
@@ -475,7 +475,7 @@ private suspend fun planAndConnectTask(
           } else {
             AlertManager.privacySensitive.showAlertMsg(
               generalGetString(MR.strings.connect_plan_already_joining_the_group),
-              generalGetString(MR.strings.connect_plan_you_are_already_joining_the_group_via_this_link) + linkText,
+              generalGetString(connectString(MR.strings.nox_qr_already_group, MR.strings.connect_plan_you_are_already_joining_the_group_via_this_link)) + linkText,
               hostDevice = hostDevice(rhId),
             )
           }
@@ -563,7 +563,7 @@ private suspend fun planAndConnectTask(
         Log.d(TAG, "planAndConnect, error ${connectionPlan.chatError}")
         askCurrentOrIncognitoProfileAlert(
           chatModel, rhId, connectionLink, connectionPlan = null, close,
-          title = generalGetString(MR.strings.connect_plan_connect_via_link),
+          title = generalGetString(connectString(MR.strings.nox_qr_connect_confirm, MR.strings.connect_plan_connect_via_link)),
           connectDestructive = false,
           cleanup = cleanup,
         )
@@ -736,7 +736,7 @@ fun ownGroupLinkConfirmConnect(
   if (groupInfo.useRelays) {
     AlertManager.privacySensitive.showAlertDialogButtonsColumn(
       title = generalGetString(MR.strings.connect_plan_this_is_your_link_for_channel),
-      text = String.format(generalGetString(MR.strings.connect_plan_this_is_your_link_for_channel_vName), nameWithDomain(groupInfo.displayName, planSimplexName)),
+      text = String.format(generalGetString(connectString(MR.strings.nox_qr_own_channel, MR.strings.connect_plan_this_is_your_link_for_channel_vName)), nameWithDomain(groupInfo.displayName, planSimplexName)),
       buttons = {
         Column {
           SectionItemView({
@@ -768,7 +768,7 @@ fun ownGroupLinkConfirmConnect(
   } else {
     AlertManager.privacySensitive.showAlertDialogButtonsColumn(
       title = generalGetString(MR.strings.connect_plan_join_your_group),
-      text = String.format(generalGetString(MR.strings.connect_plan_this_is_your_link_for_group_vName), groupInfo.displayName) + linkText,
+      text = String.format(generalGetString(connectString(MR.strings.nox_qr_own_group, MR.strings.connect_plan_this_is_your_link_for_group_vName)), groupInfo.displayName) + linkText,
       buttons = {
         Column {
           // Open group
@@ -974,7 +974,7 @@ fun showPrepareGroupAlert(
 }
 
 fun ownerVerificationMessage(ov: OwnerVerification?): String? = when (ov) {
-  is OwnerVerification.Verified -> generalGetString(MR.strings.owner_verification_passed)
+  is OwnerVerification.Verified -> generalGetString(connectString(MR.strings.nox_qr_verified, MR.strings.owner_verification_passed))
   is OwnerVerification.Failed -> String.format(generalGetString(MR.strings.owner_verification_failed), ov.reason)
   null -> null
 }

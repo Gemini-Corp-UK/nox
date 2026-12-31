@@ -214,6 +214,11 @@ class AppPreferences {
   val showMuteProfileAlert = mkBoolPreference(SHARED_PREFS_SHOW_MUTE_PROFILE_ALERT, true)
   val showReportsInSupportChatAlert = mkBoolPreference(SHARED_PREFS_SHOW_REPORTS_IN_SUPPORT_CHAT_ALERT, true)
   val showAddressSigningNotice = mkBoolPreference(SHARED_PREFS_SHOW_ADDRESS_SIGNING_NOTICE, true)
+  val chatShortcutSos = mkBoolPreference(SHARED_PREFS_CHAT_SHORTCUT_SOS, false)
+  val chatShortcutLocation = mkBoolPreference(SHARED_PREFS_CHAT_SHORTCUT_LOCATION, false)
+  val chatShortcutText = mkBoolPreference(SHARED_PREFS_CHAT_SHORTCUT_TEXT, false)
+  val chatShortcutTextValue = mkStrPreference(SHARED_PREFS_CHAT_SHORTCUT_TEXT_VALUE, "I'm on my way")
+  val chatShortcutSosNoticeShown = mkBoolPreference(SHARED_PREFS_CHAT_SHORTCUT_SOS_NOTICE, false)
   val appLanguage = mkStrPreference(SHARED_PREFS_APP_LANGUAGE, null)
   val appUpdateChannel = mkEnumPreference(SHARED_PREFS_APP_UPDATE_CHANNEL, AppUpdatesChannel.DISABLED) { AppUpdatesChannel.entries.firstOrNull { it.name == this } }
   val appSkippedUpdate = mkStrPreference(SHARED_PREFS_APP_SKIPPED_UPDATE, "")
@@ -545,6 +550,11 @@ class AppPreferences {
     private const val SHARED_PREFS_SHOW_DELETE_CONVERSATION_NOTICE = "showDeleteConversationNotice"
     private const val SHARED_PREFS_SHOW_DELETE_CONTACT_NOTICE = "showDeleteContactNotice"
     private const val SHARED_PREFS_SHOW_SENT_VIA_RPOXY = "showSentViaProxy"
+    private const val SHARED_PREFS_CHAT_SHORTCUT_SOS = "ChatShortcutSos"
+    private const val SHARED_PREFS_CHAT_SHORTCUT_LOCATION = "ChatShortcutLocation"
+    private const val SHARED_PREFS_CHAT_SHORTCUT_TEXT = "ChatShortcutText"
+    private const val SHARED_PREFS_CHAT_SHORTCUT_TEXT_VALUE = "ChatShortcutTextValue"
+    private const val SHARED_PREFS_CHAT_SHORTCUT_SOS_NOTICE = "ChatShortcutSosNotice"
 
     private const val SHARED_PREFS_IOS_CALL_KIT_ENABLED = "iOSCallKitEnabled"
     private const val SHARED_PREFS_IOS_CALL_KIT_CALLS_IN_RECENTS = "iOSCallKitCallsInRecents"
@@ -1739,15 +1749,15 @@ object ChatController {
       r is API.Error && r.err is ChatError.ChatErrorChat
           && r.err.errorType is ChatErrorType.InvalidConnReq -> {
         AlertManager.shared.showAlertMsg(
-          generalGetString(MR.strings.invalid_connection_link),
-          generalGetString(MR.strings.please_check_correct_link_and_maybe_ask_for_a_new_one)
+          generalGetString(connectString(MR.strings.invalid_qr_code, MR.strings.invalid_connection_link)),
+          generalGetString(connectString(MR.strings.nox_qr_invalid_desc, MR.strings.please_check_correct_link_and_maybe_ask_for_a_new_one))
         )
       }
       r is API.Error && r.err is ChatError.ChatErrorChat
           && r.err.errorType is ChatErrorType.UnsupportedConnReq -> {
         AlertManager.shared.showAlertMsg(
-          generalGetString(MR.strings.unsupported_connection_link),
-          generalGetString(MR.strings.link_requires_newer_app_version_please_upgrade)
+          generalGetString(connectString(MR.strings.nox_qr_unsupported, MR.strings.unsupported_connection_link)),
+          generalGetString(connectString(MR.strings.nox_qr_unsupported_desc, MR.strings.link_requires_newer_app_version_please_upgrade))
         )
       }
       r is API.Error && r.err is ChatError.ChatErrorChat
@@ -1771,7 +1781,7 @@ object ChatController {
           && r.err.agentError is AgentErrorType.NO_NAME_SERVERS -> {
         AlertManager.shared.showAlertMsg(
           generalGetString(MR.strings.simplex_name_error),
-          generalGetString(MR.strings.simplex_name_no_servers_desc)
+          generalGetString(connectString(MR.strings.nox_qr_name_no_servers, MR.strings.simplex_name_no_servers_desc))
         )
       }
       r is API.Error && r.err is ChatError.ChatErrorAgent
@@ -1793,7 +1803,7 @@ object ChatController {
           )
           is NameErrorType.NO_RESOLVER -> AlertManager.shared.showAlertMsg(
             generalGetString(MR.strings.simplex_name_error),
-            generalGetString(MR.strings.simplex_name_server_no_resolver_desc).format(r.err.agentError.serverAddress)
+            generalGetString(connectString(MR.strings.nox_qr_name_no_resolver, MR.strings.simplex_name_server_no_resolver_desc)).format(r.err.agentError.serverAddress)
           )
           is NameErrorType.RESOLVER -> AlertManager.shared.showAlertMsg(
             generalGetString(MR.strings.simplex_name_error),
@@ -1805,8 +1815,8 @@ object ChatController {
           && r.err.agentError is AgentErrorType.SMP
           && r.err.agentError.smpErr is SMPErrorType.AUTH -> {
         AlertManager.shared.showAlertMsg(
-          generalGetString(MR.strings.connection_error_auth),
-          generalGetString(MR.strings.connection_error_auth_desc)
+          generalGetString(connectString(MR.strings.nox_qr_removed, MR.strings.connection_error_auth)),
+          generalGetString(connectString(MR.strings.nox_qr_removed_desc, MR.strings.connection_error_auth_desc))
         )
       }
       r is API.Error && r.err is ChatError.ChatErrorAgent
@@ -1814,7 +1824,7 @@ object ChatController {
           && r.err.agentError.connErr is ConnectionErrorType.DUPLICATE -> {
         AlertManager.shared.showAlertMsg(
           generalGetString(MR.strings.connection_error_duplicate),
-          generalGetString(MR.strings.connection_error_duplicate_desc).format("CONN DUPLICATE")
+          generalGetString(connectString(MR.strings.nox_qr_duplicate_desc, MR.strings.connection_error_duplicate_desc)).format("CONN DUPLICATE")
         )
       }
       r is API.Error && r.err is ChatError.ChatErrorAgent
@@ -2202,7 +2212,7 @@ object ChatController {
           && r.err.agentError is AgentErrorType.SMP
           && r.err.agentError.smpErr is SMPErrorType.AUTH -> {
         AlertManager.shared.showAlertMsg(
-          generalGetString(MR.strings.connection_error_auth),
+          generalGetString(connectString(MR.strings.nox_qr_removed, MR.strings.connection_error_auth)),
           generalGetString(MR.strings.sender_may_have_deleted_the_connection_request)
         )
         null
@@ -2657,7 +2667,7 @@ object ChatController {
     }
     if (r == null) return null
     if (!(networkErrorAlert(r))) {
-      apiErrorAlert("apiCreateGroupLink", generalGetString(MR.strings.error_creating_link_for_group), r)
+      apiErrorAlert("apiCreateGroupLink", generalGetString(connectString(MR.strings.nox_qr_group_err_create, MR.strings.error_creating_link_for_group)), r)
     }
     return null
   }
@@ -2666,7 +2676,7 @@ object ChatController {
     val r = sendCmd(rh, CC.APIGroupLinkMemberRole(groupId, memberRole))
     if (r is API.Result && r.res is CR.CRGroupLink) return r.res.groupLink
     if (!(networkErrorAlert(r))) {
-      apiErrorAlert("apiGroupLinkMemberRole", generalGetString(MR.strings.error_updating_link_for_group), r)
+      apiErrorAlert("apiGroupLinkMemberRole", generalGetString(connectString(MR.strings.nox_qr_group_err_update, MR.strings.error_updating_link_for_group)), r)
     }
     return null
   }
@@ -2676,7 +2686,7 @@ object ChatController {
     if (r is API.Result && r.res is CR.GroupLinkDeleted) return true
     if (r == null) return false
     if (!(networkErrorAlert(r))) {
-      apiErrorAlert("apiDeleteGroupLink", generalGetString(MR.strings.error_deleting_link_for_group), r)
+      apiErrorAlert("apiDeleteGroupLink", generalGetString(connectString(MR.strings.nox_qr_group_err_delete, MR.strings.error_deleting_link_for_group)), r)
     }
     return false
   }
@@ -2693,7 +2703,7 @@ object ChatController {
     if (r is API.Result && r.res is CR.CRGroupLink) return r.res.groupLink
     if (r == null) return null
     if (!(networkErrorAlert(r))) {
-      apiErrorAlert("apiAddGroupShortLink", generalGetString(MR.strings.error_creating_link_for_group), r)
+      apiErrorAlert("apiAddGroupShortLink", generalGetString(connectString(MR.strings.nox_qr_group_err_create, MR.strings.error_creating_link_for_group)), r)
     }
     return null
   }

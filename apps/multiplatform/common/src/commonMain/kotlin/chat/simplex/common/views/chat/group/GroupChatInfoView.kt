@@ -537,7 +537,7 @@ fun AddGroupMembersButton(
 ) {
   InfoViewActionButton(
     modifier = modifier,
-    icon =  if (groupInfo.incognito) painterResource(MR.images.ic_add_link) else painterResource(MR.images.ic_person_add_500),
+    icon =  if (groupInfo.incognito) painterResource(connectIcon(MR.images.ic_add_link)) else painterResource(MR.images.ic_person_add_500),
     title = stringResource(MR.strings.action_button_add_members),
     disabled = !groupInfo.ready,
     disabledLook = !groupInfo.ready,
@@ -560,8 +560,8 @@ fun ChannelLinkActionButton(
 ) {
   InfoViewActionButton(
     modifier = modifier,
-    icon = painterResource(MR.images.ic_link),
-    title = stringResource(MR.strings.action_button_channel_link),
+    icon = painterResource(connectIcon(MR.images.ic_link)),
+    title = stringResource(connectString(MR.strings.nox_qr_short, MR.strings.action_button_channel_link)),
     disabled = !groupInfo.ready || !groupLinkLoaded,
     disabledLook = !groupInfo.ready || !groupLinkLoaded,
     onClick = manageGroupLink
@@ -762,7 +762,7 @@ fun ModalData.GroupChatInfoLayout(
           }
         }
         if (!groupInfo.isOwner && channelLink != null) {
-          SectionTextFooter(stringResource(MR.strings.you_can_share_channel_link_anybody_will_be_able_to_connect))
+          SectionTextFooter(stringResource(connectString(MR.strings.nox_qr_channel_desc, MR.strings.you_can_share_channel_link_anybody_will_be_able_to_connect)))
         }
         if (groupInfo.isOwner && groupLink != null) {
           SectionDividerSpaced()
@@ -1338,8 +1338,8 @@ private fun DropDownMenuForMember(rhId: Long?, member: GroupMember, groupInfo: G
 @Composable
 private fun GroupLinkButton(onClick: () -> Unit) {
   SettingsActionItem(
-    painterResource(MR.images.ic_link),
-    stringResource(MR.strings.group_link),
+    painterResource(connectIcon(MR.images.ic_link)),
+    stringResource(connectString(MR.strings.nox_qr_group, MR.strings.group_link)),
     onClick,
     iconColor = MaterialTheme.colors.secondary
   )
@@ -1348,8 +1348,8 @@ private fun GroupLinkButton(onClick: () -> Unit) {
 @Composable
 private fun CreateGroupLinkButton(onClick: () -> Unit) {
   SettingsActionItem(
-    painterResource(MR.images.ic_add_link),
-    stringResource(MR.strings.create_group_link),
+    painterResource(connectIcon(MR.images.ic_add_link)),
+    stringResource(connectString(MR.strings.nox_qr_create_group, MR.strings.create_group_link)),
     onClick,
     iconColor = MaterialTheme.colors.secondary
   )
@@ -1358,8 +1358,8 @@ private fun CreateGroupLinkButton(onClick: () -> Unit) {
 @Composable
 private fun ChannelLinkButton(onClick: () -> Unit) {
   SettingsActionItem(
-    painterResource(MR.images.ic_link),
-    stringResource(MR.strings.channel_link),
+    painterResource(connectIcon(MR.images.ic_link)),
+    stringResource(connectString(MR.strings.nox_qr_channel, MR.strings.channel_link)),
     onClick,
     iconColor = MaterialTheme.colors.secondary
   )
@@ -1381,6 +1381,7 @@ private fun ChannelLinkQRCodeSection(groupLink: String) {
   Box(Modifier.padding(vertical = DEFAULT_PADDING_HALF)) {
     SimpleXLinkQRCode(connReq = groupLink)
   }
+  if (qrOnlyConnections) return
   SectionItemView({
     clipboard.shareText(simplexChatLink(groupLink))
   }) {
@@ -1392,6 +1393,7 @@ private fun ChannelLinkQRCodeSection(groupLink: String) {
 
 @Composable
 private fun ShareViaChatButton(onClick: () -> Unit) {
+  if (qrOnlyConnections) return
   SectionItemView(onClick) {
     Icon(painterResource(MR.images.ic_forward), null, tint = MaterialTheme.colors.primary)
     Spacer(Modifier.width(8.dp))

@@ -135,12 +135,14 @@ private fun ContactConnectionInfoLayout(
     if (connLink != null && connLink.connFullLink.isNotEmpty() && contactConnection.initiated) {
       Spacer(Modifier.height(DEFAULT_PADDING))
       SectionViewWithButton(
-        stringResource(MR.strings.one_time_link),
+        stringResource(connectString(MR.strings.nox_qr_one_time, MR.strings.one_time_link)),
         titleButton = if (connLink.connShortLink == null) null else {{ ToggleShortLinkButton(showShortLink) }}
       ) {
         SimpleXCreatedLinkQRCode(connLink, short = showShortLink.value)
         incognitoEnabled()
-        ShareLinkButton(connLink.simplexChatUri(short = showShortLink.value))
+        if (!qrOnlyConnections) {
+          ShareLinkButton(connLink.simplexChatUri(short = showShortLink.value))
+        }
         OneTimeLinkLearnMoreButton(learnMore)
       }
     } else {

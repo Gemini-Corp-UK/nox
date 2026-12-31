@@ -95,7 +95,7 @@ fun UserAddressView(
         if (hasRelevantContacts) {
           AlertManager.shared.showAlertDialog(
             title = generalGetString(MR.strings.share_address_with_contacts_question),
-            text = generalGetString(MR.strings.add_address_to_your_profile),
+            text = generalGetString(connectString(MR.strings.nox_qr_add_to_profile, MR.strings.add_address_to_your_profile)),
             confirmText = generalGetString(MR.strings.share_verb),
             onConfirm = {
               setProfileAddress(true)
@@ -305,12 +305,12 @@ private fun UserAddressLayout(
     ) {
       if (userAddress == null) {
         if (!onboarding) {
-          SectionView(generalGetString(MR.strings.for_social_media)) {
+          SectionView(generalGetString(connectString(MR.strings.nox_qr_reusable, MR.strings.for_social_media))) {
             CreateAddressButton(createAddress)
           }
 
           SectionDividerSpaced()
-          SectionView(generalGetString(MR.strings.or_to_share_privately)) {
+          SectionView(generalGetString(connectString(MR.strings.nox_qr_or_privately, MR.strings.or_to_share_privately))) {
             CreateOneTimeLinkButton()
           }
 
@@ -324,26 +324,28 @@ private fun UserAddressLayout(
 
         if (onboarding) {
           Text(
-            stringResource(MR.strings.onboarding_post_address),
+            stringResource(connectString(MR.strings.nox_qr_address_hint, MR.strings.onboarding_post_address)),
             Modifier.fillMaxWidth().padding(horizontal = DEFAULT_PADDING, vertical = DEFAULT_PADDING_HALF),
             style = MaterialTheme.typography.body1
           )
-          ContactAddressLinkActions(
-            link = userAddress.connLinkContact.simplexChatUri(short = showShortLink.value),
-            share = { share(userAddress.connLinkContact.simplexChatUri(short = showShortLink.value)) }
-          )
-          Text(
-            stringResource(MR.strings.onboarding_or_use_qr_code),
-            Modifier.fillMaxWidth().padding(horizontal = DEFAULT_PADDING, vertical = DEFAULT_PADDING_HALF),
-            style = MaterialTheme.typography.body1
-          )
+          if (!qrOnlyConnections) {
+            ContactAddressLinkActions(
+              link = userAddress.connLinkContact.simplexChatUri(short = showShortLink.value),
+              share = { share(userAddress.connLinkContact.simplexChatUri(short = showShortLink.value)) }
+            )
+            Text(
+              stringResource(MR.strings.onboarding_or_use_qr_code),
+              Modifier.fillMaxWidth().padding(horizontal = DEFAULT_PADDING, vertical = DEFAULT_PADDING_HALF),
+              style = MaterialTheme.typography.body1
+            )
+          }
           SimpleXCreatedLinkQRCode(userAddress.connLinkContact, short = showShortLink.value)
         } else {
           val addressSettingsState = remember { mutableStateOf(AddressSettingsState(settings = userAddress.addressSettings)) }
           val savedAddressSettingsState = remember { mutableStateOf(addressSettingsState.value) }
 
           SectionViewWithButton(
-            stringResource(MR.strings.for_social_media),
+            stringResource(connectString(MR.strings.nox_qr_reusable, MR.strings.for_social_media)),
             titleButton = if (userAddress.connLinkContact.connShortLink != null) {{ ToggleShortLinkButton(showShortLink) }} else null
           ) {
             SimpleXCreatedLinkQRCode(userAddress.connLinkContact, short = showShortLink.value)
@@ -410,7 +412,7 @@ private fun UserAddressLayout(
           }
 
           SectionDividerSpaced()
-          SectionView(generalGetString(MR.strings.or_to_share_privately)) {
+          SectionView(generalGetString(connectString(MR.strings.nox_qr_or_privately, MR.strings.or_to_share_privately))) {
             CreateOneTimeLinkButton()
           }
           SectionDividerSpaced()
@@ -432,6 +434,7 @@ private fun UserAddressLayout(
 
 @Composable
 private fun ContactAddressLinkActions(link: String, share: () -> Unit) {
+  if (qrOnlyConnections) return
   val clipboard = LocalClipboardManager.current
   val showLink = rememberSaveable { mutableStateOf(false) }
   SettingsActionItem(
@@ -492,6 +495,7 @@ private fun AddShortLinkButton(text: String, onClick: () -> Unit) {
 
 @Composable
 private fun ShareViaChatButton(onClick: () -> Unit) {
+  if (qrOnlyConnections) return
   SettingsActionItem(
     painterResource(MR.images.ic_forward),
     stringResource(MR.strings.share_via_chat),
@@ -505,8 +509,8 @@ private fun ShareViaChatButton(onClick: () -> Unit) {
 private fun CreateOneTimeLinkButton() {
   val closeAll = { ModalManager.start.closeModals() }
   SettingsActionItem(
-    painterResource(MR.images.ic_add_link),
-    stringResource(MR.strings.create_1_time_link),
+    painterResource(if (qrOnlyConnections) MR.images.ic_qr_code else MR.images.ic_add_link),
+    stringResource(connectString(MR.strings.nox_qr_create_one_time, MR.strings.create_1_time_link)),
     click = {
       ModalManager.start.showModalCloseable(endButtons = { AddContactLearnMoreButton() }) { _ ->
         NewChatView(chatModel.currentRemoteHost.value, NewChatOption.INVITE, close = closeAll)
@@ -521,7 +525,7 @@ private fun CreateOneTimeLinkButton() {
 private fun LearnMoreButton(onClick: () -> Unit) {
   SettingsActionItem(
     painterResource(MR.images.ic_info),
-    stringResource(MR.strings.simplex_address_or_1_time_link),
+    stringResource(connectString(MR.strings.nox_qr_compare_types, MR.strings.simplex_address_or_1_time_link)),
     onClick,
   )
 }

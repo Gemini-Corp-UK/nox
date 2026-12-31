@@ -597,7 +597,7 @@ fun GroupMemberInfoLayout(
           ConnectViaAddressButton(onClick = { connectViaAddress(member.contactLink) })
         }
       }
-      SectionTextFooter(stringResource(MR.strings.you_can_share_this_address_with_your_contacts).format(member.displayName))
+      SectionTextFooter(stringResource(connectString(MR.strings.nox_qr_other_address, MR.strings.you_can_share_this_address_with_your_contacts)).format(member.displayName))
       SectionDividerSpaced()
     }
 
@@ -1054,8 +1054,8 @@ fun connectViaMemberAddressAlert(rhId: Long?, connReqUri: String) {
     }
   } catch (e: RuntimeException) {
     AlertManager.shared.showAlertMsg(
-      title = generalGetString(MR.strings.invalid_connection_link),
-      text = generalGetString(MR.strings.this_string_is_not_a_connection_link)
+      title = generalGetString(connectString(MR.strings.connection_error, MR.strings.invalid_connection_link)),
+      text = if (qrOnlyConnections) null else generalGetString(MR.strings.this_string_is_not_a_connection_link)
     )
   }
 }
@@ -1243,9 +1243,9 @@ fun removeBannedMembers(rhId: Long?, gInfo: GroupInfo, members: List<GroupMember
   if (duration == BanDuration.Forever) {
     val member = members.singleOrNull()
     val desc = if (member != null) {
-      formatWithBoldName(generalGetString(if (gInfo.useRelays) MR.strings.remove_forever_subscriber_desc else MR.strings.remove_forever_desc), member.displayName)
+      formatWithBoldName(generalGetString(if (gInfo.useRelays) connectString(MR.strings.nox_qr_remove_forever_sub, MR.strings.remove_forever_subscriber_desc) else connectString(MR.strings.nox_qr_remove_forever, MR.strings.remove_forever_desc)), member.displayName)
     } else {
-      AnnotatedString(generalGetString(if (gInfo.useRelays) MR.strings.remove_forever_subscribers_desc else MR.strings.remove_forever_members_desc))
+      AnnotatedString(generalGetString(if (gInfo.useRelays) connectString(MR.strings.nox_qr_remove_forever_subs, MR.strings.remove_forever_subscribers_desc) else connectString(MR.strings.nox_qr_remove_forever_members, MR.strings.remove_forever_members_desc)))
     }
     showTypedConfirmationDialog(
       title = generalGetString(MR.strings.remove_forever_question),

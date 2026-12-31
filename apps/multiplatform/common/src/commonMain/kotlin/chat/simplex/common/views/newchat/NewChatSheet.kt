@@ -188,13 +188,13 @@ private fun ModalData.NewChatSheetLayout(
 
   val actionButtonsOriginal = listOf(
     Triple(
-      painterResource(MR.images.ic_add_link),
-      stringResource(MR.strings.create_1_time_link),
+      painterResource(if (qrOnlyConnections) MR.images.ic_qr_code else MR.images.ic_add_link),
+      stringResource(connectString(MR.strings.nox_qr_create_one_time, MR.strings.create_1_time_link)),
       addContact,
     ),
     Triple(
-      painterResource(MR.images.ic_qr_code),
-      if (appPlatform.isAndroid) stringResource(MR.strings.scan_paste_link) else stringResource(MR.strings.paste_link),
+      painterResource(if (qrOnlyConnections) MR.images.ic_qr_code_scanner else MR.images.ic_qr_code),
+      if (appPlatform.isAndroid) stringResource(connectString(MR.strings.scan_QR_code, MR.strings.scan_paste_link)) else stringResource(MR.strings.paste_link),
       scanPaste,
     ),
     Triple(
@@ -496,7 +496,7 @@ private fun ContactsSearchBar(
     )
     SearchTextField(
       Modifier.weight(1f).onFocusChanged { focused = it.hasFocus }.focusRequester(focusRequester),
-      placeholder = stringResource(MR.strings.search_or_paste_simplex_link),
+      placeholder = stringResource(connectString(MR.strings.search_verb, MR.strings.search_or_paste_simplex_link)),
       alwaysVisible = true,
       searchText = searchText,
       trailingContent = null,
@@ -541,7 +541,12 @@ private fun ContactsSearchBar(
         .distinctUntilChanged()
         .collect {
           val target = strConnectTarget(it.trim())
-          if (target is ConnectTarget.Link) {
+          if (target is ConnectTarget.Link && qrOnlyConnections) {
+            hideKeyboard(view)
+            searchText.value = TextFieldValue()
+            connectNameCandidate.value = null
+            showQROnlyConnectionAlert()
+          } else if (target is ConnectTarget.Link) {
             hideKeyboard(view)
             searchText.value = searchText.value.copy(target.linkText, selection = TextRange.Zero)
             searchShowingSimplexLink.value = true

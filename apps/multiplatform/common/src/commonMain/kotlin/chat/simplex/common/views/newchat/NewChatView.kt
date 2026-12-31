@@ -78,7 +78,7 @@ fun ModalData.NewChatView(rh: RemoteHostInfo?, selection: NewChatOption, showQRC
         if (chatModel.showingInvitation.value?.connChatUsed == false && conn != null) {
           AlertManager.shared.showAlertDialog(
             title = generalGetString(MR.strings.keep_unused_invitation_question),
-            text = generalGetString(MR.strings.you_can_view_invitation_link_again),
+            text = generalGetString(connectString(MR.strings.nox_qr_view_again, MR.strings.you_can_view_invitation_link_again)),
             confirmText = generalGetString(MR.strings.delete_verb),
             dismissText = generalGetString(MR.strings.keep_invitation_link),
             destructive = true,
@@ -101,9 +101,9 @@ fun ModalData.NewChatView(rh: RemoteHostInfo?, selection: NewChatOption, showQRC
   val tabTitles = NewChatOption.values().map {
     when(it) {
       NewChatOption.INVITE ->
-        stringResource(MR.strings.one_time_link_short)
+        stringResource(connectString(MR.strings.show_QR_code, MR.strings.one_time_link_short))
       NewChatOption.CONNECT ->
-        stringResource(MR.strings.connect_via_link)
+        stringResource(connectString(MR.strings.scan_QR_code, MR.strings.connect_via_link))
     }
   }
 
@@ -196,7 +196,7 @@ private fun PrepareAndInviteView(rhId: Long?, contactConnection: MutableState<Pe
 
 @Composable
 private fun CreatingLinkProgressView() {
-  DefaultProgressView(stringResource(MR.strings.creating_link))
+  DefaultProgressView(stringResource(connectString(MR.strings.nox_qr_creating, MR.strings.creating_link)))
 }
 
 private fun updateShownConnection(conn: PendingContactConnection) {
@@ -468,40 +468,49 @@ fun ActiveProfilePicker(
 private fun InviteView(rhId: Long?, connLinkInvitation: CreatedConnLink, contactConnection: MutableState<PendingContactConnection?>, onboarding: Boolean = false) {
   val showShortLink = remember { mutableStateOf(true) }
 
-  Box(Modifier.fillMaxWidth().padding(vertical = DEFAULT_PADDING), contentAlignment = Alignment.Center) {
-    Icon(
-      painterResource(MR.images.ic_share),
-      contentDescription = null,
-      modifier = Modifier.size(56.dp),
-      tint = MaterialTheme.colors.onBackground
-    )
+  if (!qrOnlyConnections) {
+    Box(Modifier.fillMaxWidth().padding(vertical = DEFAULT_PADDING), contentAlignment = Alignment.Center) {
+      Icon(
+        painterResource(MR.images.ic_share),
+        contentDescription = null,
+        modifier = Modifier.size(56.dp),
+        tint = MaterialTheme.colors.onBackground
+      )
+    }
   }
 
   if (onboarding) {
     Text(
-      stringResource(MR.strings.onboarding_send_1_time_link),
+      stringResource(connectString(MR.strings.nox_qr_show_hint, MR.strings.onboarding_send_1_time_link)),
       Modifier.fillMaxWidth().padding(horizontal = DEFAULT_PADDING, vertical = DEFAULT_PADDING_HALF),
       style = MaterialTheme.typography.body1
     )
-    LinkTextView(connLinkInvitation.simplexChatUri(short = showShortLink.value), true)
-    Text(
-      stringResource(MR.strings.onboarding_or_show_qr_code),
-      Modifier.fillMaxWidth().padding(horizontal = DEFAULT_PADDING, vertical = DEFAULT_PADDING_HALF),
-      style = MaterialTheme.typography.body1
-    )
+    if (!qrOnlyConnections) {
+      LinkTextView(connLinkInvitation.simplexChatUri(short = showShortLink.value), true)
+      Text(
+        stringResource(MR.strings.onboarding_or_show_qr_code),
+        Modifier.fillMaxWidth().padding(horizontal = DEFAULT_PADDING, vertical = DEFAULT_PADDING_HALF),
+        style = MaterialTheme.typography.body1
+      )
+    }
     SimpleXCreatedLinkQRCode(connLinkInvitation, short = showShortLink.value, onShare = { chatModel.markShowingInvitationUsed() })
   } else {
-    SectionView(stringResource(MR.strings.share_this_1_time_link), headerBottomPadding = 5.dp) {
-      LinkTextView(connLinkInvitation.simplexChatUri(short = showShortLink.value), true)
+    if (!qrOnlyConnections) {
+      SectionView(stringResource(MR.strings.share_this_1_time_link), headerBottomPadding = 5.dp) {
+        LinkTextView(connLinkInvitation.simplexChatUri(short = showShortLink.value), true)
+      }
+
+      Spacer(Modifier.height(DEFAULT_PADDING))
     }
 
-    Spacer(Modifier.height(DEFAULT_PADDING))
-
     SectionViewWithButton(
-      stringResource(MR.strings.or_show_this_qr_code).uppercase(),
+      stringResource(connectString(MR.strings.nox_qr_one_time, MR.strings.or_show_this_qr_code)).uppercase(),
       titleButton = if (connLinkInvitation.connShortLink != null) {{ ToggleShortLinkButton(showShortLink) }} else null
     ) {
       SimpleXCreatedLinkQRCode(connLinkInvitation, short = showShortLink.value, onShare = { chatModel.markShowingInvitationUsed() })
+    }
+    if (qrOnlyConnections) {
+      SectionTextFooter(stringResource(MR.strings.nox_qr_show_hint))
     }
   }
 
@@ -626,32 +635,44 @@ private fun ConnectView(rhId: Long?, showQRCodeScanner: MutableState<Boolean>, p
     }
   }
 
-  Box(Modifier.fillMaxWidth().padding(vertical = DEFAULT_PADDING), contentAlignment = Alignment.Center) {
-    Icon(
-      painterResource(if (appPlatform.isAndroid) MR.images.ic_qr_code_scanner else MR.images.ic_add_link),
-      contentDescription = null,
-      modifier = Modifier.size(56.dp),
-      tint = MaterialTheme.colors.onBackground
-    )
-  }
+  if (!qrOnlyConnections) {
+    Box(Modifier.fillMaxWidth().padding(vertical = DEFAULT_PADDING), contentAlignment = Alignment.Center) {
+      Icon(
+        painterResource(if (appPlatform.isAndroid) MR.images.ic_qr_code_scanner else MR.images.ic_add_link),
+        contentDescription = null,
+        modifier = Modifier.size(56.dp),
+        tint = MaterialTheme.colors.onBackground
+      )
+    }
 
-  SectionView(stringResource(MR.strings.paste_the_link_you_received), headerBottomPadding = 5.dp) {
-    PasteLinkView(rhId, pastedLink, showQRCodeScanner, close)
+    SectionView(stringResource(MR.strings.paste_the_link_you_received), headerBottomPadding = 5.dp) {
+      PasteLinkView(rhId, pastedLink, showQRCodeScanner, close)
+    }
   }
 
   if (appPlatform.isAndroid) {
-    Spacer(Modifier.height(10.dp))
+    if (!qrOnlyConnections) {
+      Spacer(Modifier.height(10.dp))
+    }
 
-    SectionView(stringResource(MR.strings.or_scan_qr_code), headerBottomPadding = 5.dp) {
+    SectionView(stringResource(connectString(MR.strings.scan_QR_code, MR.strings.or_scan_qr_code)), headerBottomPadding = 5.dp) {
       QRCodeScanner(showQRCodeScanner) { text ->
         val linkVerified = verifyOnly(text)
         if (!linkVerified) {
           AlertManager.shared.showAlertMsg(
             title = generalGetString(MR.strings.invalid_qr_code),
-            text = generalGetString(MR.strings.code_you_scanned_is_not_simplex_link_qr_code)
+            text = generalGetString(connectString(MR.strings.nox_qr_not_nox, MR.strings.code_you_scanned_is_not_simplex_link_qr_code))
           )
         }
         verifyAndConnect(rhId, text, close)
+      }
+    }
+    if (qrOnlyConnections) {
+      SectionTextFooter(stringResource(MR.strings.nox_qr_scan_hint))
+      if (connectProgressManager.showConnectProgress != null) {
+        Box(Modifier.fillMaxWidth().padding(DEFAULT_PADDING), contentAlignment = Alignment.Center) {
+          CIFileViewScope.progressIndicator(sizeMultiplier = 0.6f)
+        }
       }
     }
   }
@@ -675,7 +696,7 @@ private fun PasteLinkView(rhId: Long?, pastedLink: MutableState<String>, showQRC
           withBGApi { connect(rhId, target.text, close) { pastedLink.value = "" } }
         }
         null -> AlertManager.shared.showAlertMsg(
-          title = generalGetString(MR.strings.invalid_contact_link),
+          title = generalGetString(connectString(MR.strings.invalid_qr_code, MR.strings.invalid_contact_link)),
           text = generalGetString(MR.strings.the_text_you_pasted_is_not_a_link)
         )
       }

@@ -5,8 +5,11 @@ import androidx.compose.runtime.mutableStateOf
 import chat.simplex.common.BuildConfigCommon
 import chat.simplex.common.model.*
 import chat.simplex.common.ui.theme.DefaultTheme
+import chat.simplex.common.views.helpers.AlertManager
 import chat.simplex.common.views.helpers.generalGetString
 import chat.simplex.res.*
+import dev.icerock.moko.resources.ImageResource
+import dev.icerock.moko.resources.StringResource
 import java.util.*
 
 enum class AppPlatform {
@@ -29,6 +32,20 @@ expect fun appLinkSchemeRegistered(): Boolean
 
 const val NOX_PUBLIC_VERSION = "1.01"
 const val NOX_UPSTREAM_APP_VERSION = "7.1.10"
+
+// Desktop has no QR scanner, so link-based connections stay available there.
+val qrOnlyConnections: Boolean
+  get() = appPlatform.isAndroid
+
+fun connectString(qrOnly: StringResource, withLinks: StringResource): StringResource =
+  if (qrOnlyConnections) qrOnly else withLinks
+
+fun connectIcon(withLinks: ImageResource): ImageResource =
+  if (qrOnlyConnections) MR.images.ic_qr_code else withLinks
+
+fun showQROnlyConnectionAlert() {
+  AlertManager.shared.showAlertMsg(MR.strings.nox_qr_only_title, MR.strings.nox_qr_only_desc)
+}
 
 val appVersionInfo: Pair<String, Int?> = if (appPlatform == AppPlatform.ANDROID)
   NOX_PUBLIC_VERSION to BuildConfigCommon.ANDROID_VERSION_CODE

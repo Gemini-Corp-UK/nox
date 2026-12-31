@@ -9,6 +9,7 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import chat.simplex.common.model.*
+import chat.simplex.common.platform.qrOnlyConnections
 import chat.simplex.common.ui.theme.*
 import chat.simplex.common.views.helpers.ProfileImage
 import chat.simplex.common.views.helpers.centeredIn
@@ -72,10 +73,12 @@ fun CIChatLinkHeader(
         fontSize = 13.sp,
         lineHeight = 18.sp,
       )
-      Text(
-        stringResource(MR.strings.tap_to_open),
-        color = MaterialTheme.colors.primary,
-      )
+      if (!qrOnlyConnections) {
+        Text(
+          stringResource(MR.strings.tap_to_open),
+          color = MaterialTheme.colors.primary,
+        )
+      }
     }
   }
 }

@@ -17,13 +17,14 @@ import chat.simplex.common.ui.theme.*
 import chat.simplex.common.model.PendingContactConnection
 import chat.simplex.common.model.getTimestampText
 import chat.simplex.common.views.helpers.*
+import chat.simplex.common.platform.connectIcon
 import chat.simplex.res.*
 
 @Composable
 fun ContactConnectionView(contactConnection: PendingContactConnection) {
   Row {
     Box(Modifier.size(72.dp * fontSizeSqrtMultiplier), contentAlignment = Alignment.Center) {
-      ProfileImage(size = 54.dp * fontSizeSqrtMultiplier, null, if (contactConnection.initiated) MR.images.ic_add_link else MR.images.ic_link)
+      ProfileImage(size = 54.dp * fontSizeSqrtMultiplier, null, connectIcon(if (contactConnection.initiated) MR.images.ic_add_link else MR.images.ic_link))
     }
     Column(
       modifier = Modifier

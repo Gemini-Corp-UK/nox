@@ -1,5 +1,8 @@
 package chat.simplex.common.views.usersettings
 
+import chat.simplex.common.platform.connectIcon
+import chat.simplex.common.platform.connectString
+import chat.simplex.common.platform.qrOnlyConnections
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.material.*
@@ -26,23 +29,23 @@ import dev.icerock.moko.resources.compose.painterResource
 @Composable
 fun UserAddressLearnMore(showCreateAddressButton: Boolean = false) {
   ColumnWithScrollBar(Modifier .padding(horizontal = DEFAULT_PADDING)) {
-    AppBarTitle(stringResource(MR.strings.address_or_1_time_link), withPadding = false)
+    AppBarTitle(stringResource(connectString(MR.strings.nox_qr_compare_types, MR.strings.address_or_1_time_link)), withPadding = false)
 
     Row {
-      Icon(painterResource(MR.images.ic_mail), null, tint = MaterialTheme.colors.secondary)
+      Icon(painterResource(connectIcon(MR.images.ic_mail)), null, tint = MaterialTheme.colors.secondary)
       Spacer(Modifier.width(DEFAULT_PADDING_HALF))
-      ReadableText(MR.strings.share_address_publicly, style = MaterialTheme.typography.h3.copy(fontWeight = FontWeight.Bold))
+      ReadableText(connectString(MR.strings.nox_qr_address_title, MR.strings.share_address_publicly), style = MaterialTheme.typography.h3.copy(fontWeight = FontWeight.Bold))
     }
-    ReadableText(MR.strings.share_simplex_address_on_social_media)
+    ReadableText(connectString(MR.strings.nox_qr_address_desc, MR.strings.share_simplex_address_on_social_media))
     ReadableText(MR.strings.you_wont_lose_your_contacts_if_delete_address)
 
     Row(Modifier.padding(top = DEFAULT_PADDING_HALF)) {
-      Icon(painterResource(MR.images.ic_add_link), null, tint = MaterialTheme.colors.secondary)
+      Icon(painterResource(connectIcon(MR.images.ic_add_link)), null, tint = MaterialTheme.colors.secondary)
       Spacer(Modifier.width(DEFAULT_PADDING_HALF))
-      ReadableText(MR.strings.share_1_time_link_with_a_friend, style = MaterialTheme.typography.h3.copy(fontWeight = FontWeight.Bold))
+      ReadableText(connectString(MR.strings.nox_qr_friend_title, MR.strings.share_1_time_link_with_a_friend), style = MaterialTheme.typography.h3.copy(fontWeight = FontWeight.Bold))
     }
-    ReadableText(MR.strings.one_time_link_can_be_used_with_one_contact_only)
-    ReadableText(MR.strings.you_can_set_connection_name_to_remember)
+    ReadableText(connectString(MR.strings.nox_qr_friend_desc, MR.strings.one_time_link_can_be_used_with_one_contact_only))
+    ReadableText(connectString(MR.strings.nox_qr_remember, MR.strings.you_can_set_connection_name_to_remember))
 
     if (!showCreateAddressButton) {
       Row(Modifier.padding(top = DEFAULT_PADDING_HALF)) {
@@ -50,9 +53,9 @@ fun UserAddressLearnMore(showCreateAddressButton: Boolean = false) {
         Spacer(Modifier.width(DEFAULT_PADDING_HALF))
         ReadableText(MR.strings.connection_security, style = MaterialTheme.typography.h3.copy(fontWeight = FontWeight.Bold))
       }
-      ReadableText(MR.strings.simplex_address_and_1_time_links_are_safe_to_share)
-      ReadableText(MR.strings.to_protect_against_your_link_replaced_compare_codes)
-      ReadableTextWithLink(MR.strings.read_more_in_user_guide_with_link, "https://simplex.chat/docs/guide/making-connections.html#comparison-of-1-time-invitation-links-and-simplex-contact-addresses")
+      ReadableText(connectString(MR.strings.nox_qr_security, MR.strings.simplex_address_and_1_time_links_are_safe_to_share))
+      ReadableText(connectString(MR.strings.nox_qr_compare, MR.strings.to_protect_against_your_link_replaced_compare_codes))
+      if (!qrOnlyConnections) ReadableTextWithLink(MR.strings.read_more_in_user_guide_with_link, "https://simplex.chat/docs/guide/making-connections.html#comparison-of-1-time-invitation-links-and-simplex-contact-addresses")
     }
 
     if (showCreateAddressButton) {
@@ -86,7 +89,7 @@ fun UserAddressLearnMore(showCreateAddressButton: Boolean = false) {
           Modifier.padding(top = DEFAULT_PADDING, bottom = DEFAULT_PADDING * 2).clip(CircleShape)
         ) {
           Text(
-            stringResource(MR.strings.create_1_time_link),
+            stringResource(connectString(MR.strings.nox_qr_create_one_time, MR.strings.create_1_time_link)),
             Modifier.padding(start = DEFAULT_PADDING_HALF, end = DEFAULT_PADDING_HALF, bottom = 5.dp),
             color = MaterialTheme.colors.primary,
             fontWeight = FontWeight.Medium,

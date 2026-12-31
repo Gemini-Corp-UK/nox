@@ -401,9 +401,9 @@ private fun ConnectBannerCard() {
           }
         }
       ) {
-        BannerIconBox(MR.images.ic_add_link)
+        BannerIconBox(if (qrOnlyConnections) MR.images.ic_qr_code else MR.images.ic_add_link)
         Box(Modifier.fillMaxWidth().background(labelBg).padding(vertical = 8.dp), contentAlignment = Alignment.Center) {
-          Text(stringResource(MR.strings.new_1_time_link), style = MaterialTheme.typography.body2, color = MaterialTheme.colors.onBackground)
+          Text(stringResource(connectString(MR.strings.show_QR_code, MR.strings.new_1_time_link)), style = MaterialTheme.typography.body2, color = MaterialTheme.colors.onBackground)
         }
       }
       Spacer(Modifier.width(2.dp).fillMaxHeight().background(MaterialTheme.colors.background))
@@ -416,7 +416,7 @@ private fun ConnectBannerCard() {
       ) {
         BannerIconBox(MR.images.ic_qr_code_scanner)
         Box(Modifier.fillMaxWidth().background(labelBg).padding(vertical = 8.dp), contentAlignment = Alignment.Center) {
-          Text(stringResource(if (appPlatform.isAndroid) MR.strings.scan_paste_link else MR.strings.paste_link), style = MaterialTheme.typography.body2, color = MaterialTheme.colors.onBackground)
+          Text(stringResource(if (appPlatform.isAndroid) connectString(MR.strings.scan_QR_code, MR.strings.scan_paste_link) else MR.strings.paste_link), style = MaterialTheme.typography.body2, color = MaterialTheme.colors.onBackground)
         }
       }
     }
@@ -760,6 +760,8 @@ fun connectIfOpenedViaUri(rhId: Long?, uri: String, chatModel: ChatModel) {
     // branched on the scheme before the connection dispatch, which an app link must never reach
     // an app link must not tear down a redemption in flight
     if (!isBadgeLinkIssuing()) openAppLink(rhId, uri)
+  } else if (qrOnlyConnections && strConnectTarget(uri) !is ConnectTarget.Name && nameSearchCandidate(uri) == null) {
+    showQROnlyConnectionAlert()
   } else {
     withBGApi {
       chatModel.appOpenUrlConnecting.value = true
@@ -807,7 +809,7 @@ private fun ChatListSearchBar(listState: LazyListState, searchText: MutableState
       )
       SearchTextField(
         Modifier.weight(1f).onFocusChanged { focused = it.hasFocus }.focusRequester(focusRequester),
-        placeholder = stringResource(MR.strings.search_or_paste_simplex_link),
+        placeholder = stringResource(connectString(MR.strings.search_verb, MR.strings.search_or_paste_simplex_link)),
         alwaysVisible = true,
         searchText = searchText,
         enabled = !remember { searchShowingSimplexLink }.value,
@@ -844,7 +846,12 @@ private fun ChatListSearchBar(listState: LazyListState, searchText: MutableState
           .distinctUntilChanged()
           .collectLatest {
             val target = strConnectTarget(it.trim())
-            if (target is ConnectTarget.Link) {
+            if (target is ConnectTarget.Link && qrOnlyConnections) {
+              hideKeyboard(view)
+              searchText.value = TextFieldValue()
+              connectNameCandidate.value = null
+              showQROnlyConnectionAlert()
+            } else if (target is ConnectTarget.Link) {
               hideKeyboard(view)
               searchText.value = searchText.value.copy(target.linkText, selection = TextRange.Zero)
               searchShowingSimplexLink.value = true

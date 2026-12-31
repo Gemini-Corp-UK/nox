@@ -71,8 +71,8 @@ fun GroupLinkView(
   }
   fun showAddShortLinkAlert(shareAddress: (() -> Unit)? = null) {
     AlertManager.shared.showAlertDialogButtonsColumn(
-      title = generalGetString(MR.strings.share_group_profile_via_link),
-      text = generalGetString(MR.strings.share_group_profile_via_link_alert_text),
+      title = generalGetString(connectString(MR.strings.nox_qr_upgrade_group_q, MR.strings.share_group_profile_via_link)),
+      text = generalGetString(connectString(MR.strings.nox_qr_upgrade_group_desc, MR.strings.share_group_profile_via_link_alert_text)),
       buttons = {
         Column {
           SectionItemView({
@@ -145,7 +145,7 @@ fun GroupLinkView(
     },
     deleteLink = {
       AlertManager.shared.showAlertDialog(
-        title = generalGetString(MR.strings.delete_link_question),
+        title = generalGetString(connectString(MR.strings.nox_qr_delete_q, MR.strings.delete_link_question)),
         text = generalGetString(MR.strings.all_group_members_will_remain_connected),
         confirmText = generalGetString(MR.strings.delete_verb),
         onConfirm = {
@@ -193,9 +193,9 @@ fun GroupLinkLayout(
   }
 
   ColumnWithScrollBar {
-    AppBarTitle(stringResource(if (isChannel) MR.strings.channel_link else MR.strings.group_link))
+    AppBarTitle(stringResource(if (isChannel) connectString(MR.strings.nox_qr_channel, MR.strings.channel_link) else connectString(MR.strings.nox_qr_group, MR.strings.group_link)))
     Text(
-      stringResource(if (isChannel) MR.strings.you_can_share_channel_link_anybody_will_be_able_to_connect else MR.strings.you_can_share_group_link_anybody_will_be_able_to_connect),
+      stringResource(if (isChannel) connectString(MR.strings.nox_qr_channel_desc, MR.strings.you_can_share_channel_link_anybody_will_be_able_to_connect) else connectString(MR.strings.nox_qr_group_desc, MR.strings.you_can_share_group_link_anybody_will_be_able_to_connect)),
       Modifier.padding(start = DEFAULT_PADDING, end = DEFAULT_PADDING, bottom = 12.dp),
       lineHeight = 22.sp
     )
@@ -210,7 +210,7 @@ fun GroupLinkLayout(
           verticalAlignment = Alignment.CenterVertically,
           modifier = Modifier.padding(horizontal = DEFAULT_PADDING, vertical = 10.dp)
         ) {
-          SimpleButton(stringResource(MR.strings.button_create_group_link), icon = painterResource(MR.images.ic_add_link), disabled = creatingLink, click = createLink)
+          SimpleButton(stringResource(connectString(MR.strings.nox_qr_create, MR.strings.button_create_group_link)), icon = painterResource(if (qrOnlyConnections) MR.images.ic_qr_code else MR.images.ic_add_link), disabled = creatingLink, click = createLink)
           if (creatingGroup && close != null) {
             ContinueButton(close)
           }
@@ -241,29 +241,31 @@ fun GroupLinkLayout(
           if (!isChannel && groupLink.shouldBeUpgraded) {
             SettingsActionItem(
               painterResource(MR.images.ic_add),
-              stringResource(MR.strings.upgrade_group_link),
+              stringResource(connectString(MR.strings.nox_qr_upgrade_group, MR.strings.upgrade_group_link)),
               click = { showAddShortLinkAlert(null) },
               iconColor = MaterialTheme.colors.primary,
               textColor = MaterialTheme.colors.primary,
             )
           }
           val clipboard = LocalClipboardManager.current
-          SettingsActionItem(
-            painterResource(MR.images.ic_share),
-            stringResource(MR.strings.share_link),
-            click = {
-              if (!isChannel && groupLink.shouldBeUpgraded) {
-                showAddShortLinkAlert {
+          if (!qrOnlyConnections) {
+            SettingsActionItem(
+              painterResource(MR.images.ic_share),
+              stringResource(MR.strings.share_link),
+              click = {
+                if (!isChannel && groupLink.shouldBeUpgraded) {
+                  showAddShortLinkAlert {
+                    clipboard.shareText(groupLink.connLinkContact.simplexChatUri(short = showShortLink.value))
+                  }
+                } else {
                   clipboard.shareText(groupLink.connLinkContact.simplexChatUri(short = showShortLink.value))
                 }
-              } else {
-                clipboard.shareText(groupLink.connLinkContact.simplexChatUri(short = showShortLink.value))
-              }
-            },
-            iconColor = MaterialTheme.colors.primary,
-            textColor = MaterialTheme.colors.primary,
-          )
-          if (shareGroupInfo != null && isChannel) {
+              },
+              iconColor = MaterialTheme.colors.primary,
+              textColor = MaterialTheme.colors.primary,
+            )
+          }
+          if (shareGroupInfo != null && isChannel && !qrOnlyConnections) {
             SettingsActionItem(
               painterResource(MR.images.ic_forward),
               stringResource(MR.strings.share_via_chat),
@@ -279,7 +281,7 @@ fun GroupLinkLayout(
           if (!creatingGroup && !isChannel) {
             SettingsActionItem(
               painterResource(MR.images.ic_delete),
-              stringResource(MR.strings.delete_link),
+              stringResource(connectString(MR.strings.nox_qr_delete, MR.strings.delete_link)),
               click = deleteLink,
               iconColor = Color.Red,
               textColor = Color.Red,

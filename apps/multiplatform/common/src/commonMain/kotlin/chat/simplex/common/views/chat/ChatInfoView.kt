@@ -628,7 +628,7 @@ fun ChatInfoLayout(
         val clipboard = LocalClipboardManager.current
         ShareAddressButton { clipboard.shareText(simplexChatLink(contact.contactLink)) }
       }
-      SectionTextFooter(stringResource(MR.strings.you_can_share_this_address_with_your_contacts).format(contact.displayName))
+      SectionTextFooter(stringResource(connectString(MR.strings.nox_qr_other_address, MR.strings.you_can_share_this_address_with_your_contacts)).format(contact.displayName))
       SectionDividerSpaced()
     }
 
@@ -1278,6 +1278,7 @@ private fun DeleteContactButton(onClick: () -> Unit) {
 
 @Composable
 fun ShareAddressButton(onClick: () -> Unit) {
+  if (qrOnlyConnections) return
   SettingsActionItem(
     painterResource(MR.images.ic_share_filled),
     stringResource(MR.strings.share_address),

@@ -1052,6 +1052,29 @@ fun ComposeView(
 
   // toChat and composed are for the chat switch, which hands the compose state over to the chat it opened; passing
   // toChat without doing that leaves the sent message in the input
+  fun sendShortcutMessage(text: String) {
+    val body = text.trim()
+    if (body.isEmpty() || !sendMsgEnabled.value) return
+    withLongRunningApi(slow = 120_000) {
+      val cInfo = chat.chatInfo
+      val chatItems = if (cInfo.chatType == ChatType.Local) null else chatModel.controller.apiSendMessages(
+        rh = chat.remoteHostId,
+        type = cInfo.chatType,
+        id = cInfo.apiId,
+        scope = cInfo.groupChatScope(),
+        sendAsGroup = cInfo.sendAsGroup,
+        live = false,
+        ttl = cInfo.timedMessagesTTL,
+        composedMessages = listOf(ComposedMessage(null, null, MsgContent.MCText(body), emptyMap()))
+      )
+      chatItems?.forEach { aChatItem ->
+        withContext(Dispatchers.Main) {
+          chatModel.addSentChatItem(chatsCtx, chat.remoteHostId, aChatItem.chatInfo, aChatItem.chatItem)
+        }
+      }
+    }
+  }
+
   fun sendMessage(ttl: Int?, sign: Boolean = false, toChat: Chat = chat, composed: ComposeState? = null) {
     withLongRunningApi(slow = 120_000) {
       sendMessageAsync(null, false, ttl, sign, toChat, composed ?: composeState.value)
@@ -1870,13 +1893,18 @@ fun ComposeView(
           groupDirectInv = chat.chatInfo.contact.groupDirectInv
         )
       } else {
-        Row(Modifier.padding(end = 8.dp), verticalAlignment = Alignment.Bottom) {
-          ComposeActionButtons()
-          val broadcastPlaceholder = (chat.chatInfo as? ChatInfo.Group)?.groupInfo?.let { gi ->
-            if (gi.useRelays && gi.membership.memberRole >= GroupMemberRole.Owner && chat.chatInfo.groupChatScope() == null) generalGetString(MR.strings.compose_view_broadcast)
-            else null
+        Column {
+          ChatShortcutBar(chat.chatInfo, sendMsgEnabled.value && !disableSendButton) { text ->
+            sendShortcutMessage(text)
           }
-          SendMsgView_(disableSendButton = disableSendButton, placeholder = broadcastPlaceholder)
+          Row(Modifier.padding(end = 8.dp), verticalAlignment = Alignment.Bottom) {
+            ComposeActionButtons()
+            val broadcastPlaceholder = (chat.chatInfo as? ChatInfo.Group)?.groupInfo?.let { gi ->
+              if (gi.useRelays && gi.membership.memberRole >= GroupMemberRole.Owner && chat.chatInfo.groupChatScope() == null) generalGetString(MR.strings.compose_view_broadcast)
+              else null
+            }
+            SendMsgView_(disableSendButton = disableSendButton, placeholder = broadcastPlaceholder)
+          }
         }
       }
     }

@@ -326,7 +326,7 @@ fun ConnectOnboardingView() {
               OnboardingCardView(
                 imageName = MR.images.card_let_someone_connect_to_you_alpha,
                 imageNameLight = MR.images.card_let_someone_connect_to_you_alpha_light,
-                icon = MR.images.ic_add_link,
+                icon = connectIcon(MR.images.ic_add_link),
                 title = stringResource(MR.strings.let_someone_connect_to_you),
                 labelHeightRatio = 0.132f,
                 onClick = cardClickOverride ?: { goToPage(1) }
@@ -337,7 +337,7 @@ fun ConnectOnboardingView() {
                 imageName = MR.images.card_connect_via_link_alpha,
                 imageNameLight = MR.images.card_connect_via_link_alpha_light,
                 icon = MR.images.ic_qr_code_scanner,
-                title = stringResource(MR.strings.connect_via_link_or_qr_code),
+                title = stringResource(connectString(MR.strings.nox_qr_connect, MR.strings.connect_via_link_or_qr_code)),
                 labelHeightRatio = 0.132f,
                 onClick = cardClickOverride ?: {
                   ModalManager.start.showModalCloseable { close ->
@@ -349,7 +349,7 @@ fun ConnectOnboardingView() {
           )
         }
         1 -> OnboardingPageLayout(
-          title = stringResource(MR.strings.connect_with_someone),
+          title = stringResource(connectString(MR.strings.nox_qr_create_yours, MR.strings.connect_with_someone)),
           onBack = cardClickOverride ?: { goToPage(0) }
         ) { isLandscape ->
           CardPair(isLandscape, CARD_HEIGHT_RATIO,
@@ -357,9 +357,9 @@ fun ConnectOnboardingView() {
               OnboardingCardView(
                 imageName = MR.images.card_invite_someone_privately_alpha,
                 imageNameLight = MR.images.card_invite_someone_privately_alpha_light,
-                icon = MR.images.ic_add_link,
+                icon = connectIcon(MR.images.ic_add_link),
                 title = stringResource(MR.strings.invite_someone_privately),
-                subtitle = stringResource(MR.strings.a_link_for_one_person),
+                subtitle = stringResource(connectString(MR.strings.nox_qr_for_one_person, MR.strings.a_link_for_one_person)),
                 labelHeightRatio = 0.195f,
                 onClick = cardClickOverride ?: {
                   ModalManager.start.showModalCloseable { close ->
@@ -374,7 +374,7 @@ fun ConnectOnboardingView() {
                 imageNameLight = MR.images.card_create_your_public_address_alpha_light,
                 icon = MR.images.ic_qr_code,
                 title = stringResource(if (chatModel.userAddress.value != null) MR.strings.your_public_address else MR.strings.create_your_public_address),
-                subtitle = stringResource(MR.strings.for_anyone_to_reach_you),
+                subtitle = stringResource(connectString(MR.strings.nox_qr_for_anyone, MR.strings.for_anyone_to_reach_you)),
                 labelHeightRatio = 0.195f,
                 onClick = cardClickOverride ?: {
                   ModalManager.start.showModalCloseable { close ->

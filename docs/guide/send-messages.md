@@ -15,6 +15,12 @@ You can send, edit and reply to messages in a conversation.
 
 To send, simply type in the message in the entry box and tap "Send".
 
+Chat shortcuts can be turned on in Settings. SOS, shown in direct chats, is red
+and sends an emergency message with your coordinates when you hold it. Location
+sends your coordinates after you confirm them. Custom text sends the phrase you
+saved. Opening the map link in a location message contacts the map site. SOS
+does not contact emergency services.
+
 On desktop, press Enter to send the message, and Shift+Enter to start a new
 line. Typing `\` before Enter also starts a new line.
 

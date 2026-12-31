@@ -791,7 +791,7 @@ fun deleteContactConnectionAlert(rhId: Long?, connection: PendingContactConnecti
   AlertManager.shared.showAlertDialog(
     title = generalGetString(MR.strings.delete_pending_connection__question),
     text = "${connection.displayName}\n\n" + generalGetString(
-      if (connection.initiated) MR.strings.contact_you_shared_link_with_wont_be_able_to_connect
+      if (connection.initiated) connectString(MR.strings.nox_qr_delete_desc, MR.strings.contact_you_shared_link_with_wont_be_able_to_connect)
       else MR.strings.connection_you_accepted_will_be_cancelled
     ),
     parseHtml = false,
@@ -815,7 +815,7 @@ fun deleteContactConnectionAlert(rhId: Long?, connection: PendingContactConnecti
 fun pendingContactAlertDialog(rhId: Long?, chatInfo: ChatInfo, chatModel: ChatModel) {
   AlertManager.shared.showAlertDialog(
     title = generalGetString(MR.strings.alert_title_contact_connection_pending),
-    text = generalGetString(MR.strings.alert_text_connection_pending_they_need_to_be_online_can_delete_and_retry),
+    text = generalGetString(connectString(MR.strings.nox_qr_pending_desc, MR.strings.alert_text_connection_pending_they_need_to_be_online_can_delete_and_retry)),
     confirmText = generalGetString(MR.strings.button_delete_contact),
     onConfirm = {
       withBGApi {

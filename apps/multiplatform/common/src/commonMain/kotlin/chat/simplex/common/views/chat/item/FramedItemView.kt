@@ -384,7 +384,8 @@ fun FramedItemView(
                         val (chatType, apiId, itemId) = target
                         withBGApi { openChat(secondaryChatsCtx = null, chat.remoteHostId, chatType, apiId, itemId) }
                       } else if (link != null) {
-                        withBGApi { planAndConnect(chat.remoteHostId, link, close = null) }
+                        if (qrOnlyConnections) showQROnlyConnectionAlert()
+                        else withBGApi { planAndConnect(chat.remoteHostId, link, close = null) }
                       }
                     }),
                     verticalArrangement = Arrangement.spacedBy(6.dp)
@@ -463,7 +464,8 @@ fun FramedItemView(
                   Box(
                     Modifier.then(if (layout == ChatLayoutMode.Terminal) cardModifier.width(IntrinsicSize.Max) else Modifier).combinedClickable(
                       onClick = {
-                        withBGApi { planAndConnect(chat.remoteHostId, mc.chatLink.connLinkStr, linkOwnerSig = mc.ownerSig, close = null) }
+                        if (qrOnlyConnections) showQROnlyConnectionAlert()
+                        else withBGApi { planAndConnect(chat.remoteHostId, mc.chatLink.connLinkStr, linkOwnerSig = mc.ownerSig, close = null) }
                       },
                       onLongClick = { showMenu.value = true }
                     )

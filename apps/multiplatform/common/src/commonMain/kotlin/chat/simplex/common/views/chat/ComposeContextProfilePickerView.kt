@@ -114,7 +114,7 @@ fun ComposeContextProfilePickerView(
   fun showCantChangeProfileAlert() {
     AlertManager.shared.showAlertMsg(
       generalGetString(MR.strings.context_user_picker_cant_change_profile_alert_title),
-      generalGetString(MR.strings.context_user_picker_cant_change_profile_alert_message)
+      generalGetString(connectString(MR.strings.nox_qr_change_profile, MR.strings.context_user_picker_cant_change_profile_alert_message))
     )
   }
 

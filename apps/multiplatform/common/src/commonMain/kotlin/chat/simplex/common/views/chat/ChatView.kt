@@ -1332,8 +1332,8 @@ fun BoxScope.ChatInfoToolbar(
         } else {
           menuItems.add {
             ItemAction(
-              stringResource(if (chatInfo.groupInfo.useRelays) MR.strings.channel_link else MR.strings.group_link),
-              painterResource(if (chatInfo.groupInfo.useRelays) MR.images.ic_link else MR.images.ic_add_link),
+              stringResource(if (chatInfo.groupInfo.useRelays) connectString(MR.strings.nox_qr_channel, MR.strings.channel_link) else connectString(MR.strings.nox_qr_group, MR.strings.group_link)),
+              painterResource(connectIcon(if (chatInfo.groupInfo.useRelays) MR.images.ic_link else MR.images.ic_add_link)),
               onClick = {
                 showMenu.value = false
                 openGroupLink(chatInfo.groupInfo)

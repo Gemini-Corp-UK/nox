@@ -1,5 +1,7 @@
 package chat.simplex.common.views.newchat
 
+import chat.simplex.common.platform.connectString
+import chat.simplex.common.platform.qrOnlyConnections
 import androidx.compose.foundation.layout.padding
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
@@ -16,10 +18,10 @@ import chat.simplex.res.*
 @Composable
 fun AddContactLearnMore(close: () -> Unit) {
   ColumnWithScrollBar(Modifier.padding(horizontal = DEFAULT_PADDING)) {
-    AppBarTitle(stringResource(MR.strings.one_time_link), withPadding = false)
-    ReadableText(MR.strings.scan_qr_to_connect_to_contact)
-    ReadableText(MR.strings.if_you_cant_meet_in_person)
-    ReadableTextWithLink(MR.strings.read_more_in_user_guide_with_link, "https://simplex.chat/docs/guide/readme.html#connect-to-friends")
+    AppBarTitle(stringResource(connectString(MR.strings.nox_qr_one_time, MR.strings.one_time_link)), withPadding = false)
+    ReadableText(connectString(MR.strings.nox_qr_learn_scan, MR.strings.scan_qr_to_connect_to_contact))
+    ReadableText(connectString(MR.strings.nox_qr_learn_remote, MR.strings.if_you_cant_meet_in_person))
+    if (!qrOnlyConnections) ReadableTextWithLink(MR.strings.read_more_in_user_guide_with_link, "https://simplex.chat/docs/guide/readme.html#connect-to-friends")
   }
   KeyChangeEffect(chatModel.chatId.value) {
     close()

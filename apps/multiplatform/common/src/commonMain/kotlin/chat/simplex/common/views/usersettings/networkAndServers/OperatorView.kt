@@ -805,27 +805,41 @@ fun ConditionsTextView(
 
   if (conditions != null) {
     val (usageConditions, conditionsText, _) = conditions
-
-    if (conditionsText != null) {
-      val scrollState = rememberScrollState()
-      ConditionsBox(
-        Modifier
-          .fillMaxSize()
-          .border(border = BorderStroke(1.dp, CurrentColors.value.colors.secondary.copy(alpha = 0.6f)), shape = RoundedCornerShape(12.dp))
-          .clip(shape = RoundedCornerShape(12.dp)),
-        scrollState
-      ) {
-        val parentUriHandler = LocalUriHandler.current
-        CompositionLocalProvider(LocalUriHandler provides remember { internalUriHandler(parentUriHandler) }) {
-          ConditionsMarkdown(conditionsText)
+    val scrollState = rememberScrollState()
+    ConditionsBox(
+      Modifier
+        .fillMaxSize()
+        .border(border = BorderStroke(1.dp, CurrentColors.value.colors.secondary.copy(alpha = 0.6f)), shape = RoundedCornerShape(12.dp))
+        .clip(shape = RoundedCornerShape(12.dp)),
+      scrollState
+    ) {
+      val parentUriHandler = LocalUriHandler.current
+      CompositionLocalProvider(LocalUriHandler provides remember { internalUriHandler(parentUriHandler) }) {
+        Column {
+          ConditionsMarkdown(noxTermsAndConditions)
+          if (conditionsText != null) {
+            ConditionsMarkdown(conditionsText)
+          } else {
+            val conditionsLink = "https://github.com/simplex-chat/simplex-chat/blob/${usageConditions.conditionsCommit}/PRIVACY.md"
+            ConditionsLinkView(conditionsLink)
+          }
         }
       }
-    } else {
-      val conditionsLink = "https://github.com/simplex-chat/simplex-chat/blob/${usageConditions.conditionsCommit}/PRIVACY.md"
-      ConditionsLinkView(conditionsLink)
     }
   } else if (failedToLoad.value) {
-    ConditionsLinkView(defaultConditionsLink)
+    val scrollState = rememberScrollState()
+    ConditionsBox(
+      Modifier
+        .fillMaxSize()
+        .border(border = BorderStroke(1.dp, CurrentColors.value.colors.secondary.copy(alpha = 0.6f)), shape = RoundedCornerShape(12.dp))
+        .clip(shape = RoundedCornerShape(12.dp)),
+      scrollState
+    ) {
+      Column {
+        ConditionsMarkdown(noxTermsAndConditions)
+        ConditionsLinkView(defaultConditionsLink)
+      }
+    }
   } else {
     DefaultProgressView(null)
   }

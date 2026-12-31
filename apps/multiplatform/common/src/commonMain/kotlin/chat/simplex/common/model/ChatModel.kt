@@ -3604,14 +3604,14 @@ class PendingContactConnection(
     val initiated = pccConnStatus.initiated
     return if (initiated == null) "" else generalGetString(
       if (initiated && !viaContactUri)
-        if (incognito) MR.strings.description_you_shared_one_time_link_incognito else MR.strings.description_you_shared_one_time_link
+        if (incognito) connectString(MR.strings.nox_qr_desc_created_incognito, MR.strings.description_you_shared_one_time_link_incognito) else connectString(MR.strings.nox_qr_desc_created, MR.strings.description_you_shared_one_time_link)
       else if (viaContactUri)
         if (groupLinkId != null)
-          if (incognito) MR.strings.description_via_group_link_incognito else MR.strings.description_via_group_link
+          if (incognito) connectString(MR.strings.nox_qr_desc_group_incognito, MR.strings.description_via_group_link_incognito) else connectString(MR.strings.nox_qr_desc_group, MR.strings.description_via_group_link)
         else
-          if (incognito) MR.strings.description_via_contact_address_link_incognito else MR.strings.description_via_contact_address_link
+          if (incognito) connectString(MR.strings.nox_qr_desc_address_incognito, MR.strings.description_via_contact_address_link_incognito) else connectString(MR.strings.nox_qr_desc_address, MR.strings.description_via_contact_address_link)
       else
-        if (incognito) MR.strings.description_via_one_time_link_incognito else MR.strings.description_via_one_time_link
+        if (incognito) connectString(MR.strings.nox_qr_desc_one_time_incognito, MR.strings.description_via_one_time_link_incognito) else connectString(MR.strings.nox_qr_desc_one_time, MR.strings.description_via_one_time_link)
     )
   }
 
@@ -5991,7 +5991,7 @@ sealed class RcvGroupEvent() {
     is UserDeleted -> generalGetString(MR.strings.rcv_group_event_user_deleted)
     is GroupDeleted -> generalGetString(if (isChannel) MR.strings.rcv_channel_event_channel_deleted else MR.strings.rcv_group_event_group_deleted)
     is GroupUpdated -> generalGetString(if (isChannel) MR.strings.rcv_channel_event_updated_channel_profile else MR.strings.rcv_group_event_updated_group_profile)
-    is InvitedViaGroupLink -> generalGetString(MR.strings.rcv_group_event_invited_via_your_group_link)
+    is InvitedViaGroupLink -> generalGetString(connectString(MR.strings.nox_qr_group_event, MR.strings.rcv_group_event_invited_via_your_group_link))
     is MemberCreatedContact -> generalGetString(MR.strings.rcv_group_event_member_created_contact)
     is MemberProfileUpdated -> profileUpdatedText(fromProfile, toProfile)
     is NewMemberPendingReview -> generalGetString(MR.strings.rcv_group_event_new_member_pending_review)
