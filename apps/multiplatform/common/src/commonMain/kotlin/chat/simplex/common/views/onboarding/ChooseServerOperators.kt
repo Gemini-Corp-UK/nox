@@ -108,7 +108,7 @@ fun OnboardingConditionsView(chatModel: ChatModel) {
                       interactionSource = remember { MutableInteractionSource() },
                       indication = null
                     ) {
-                      ModalManager.fullscreen.showModal(endButtons = { ConditionsLinkButton() }) {
+                      ModalManager.fullscreen.showModal {
                         SimpleConditionsView(rhId = null) {
                           ModalManager.fullscreen.closeModal()
                           acceptConditions(selectedOperatorIds.value)
@@ -154,7 +154,7 @@ private fun OnboardingConditionsDesktop(selectedOperatorIds: MutableState<Set<Lo
                   interactionSource = remember { MutableInteractionSource() },
                   indication = null
                 ) {
-                  ModalManager.fullscreen.showModal(forceAnimated = true, endButtons = { ConditionsLinkButton() }) {
+                  ModalManager.fullscreen.showModal(forceAnimated = true) {
                     SimpleConditionsView(rhId = null) {
                       ModalManager.fullscreen.closeModal()
                       acceptConditions(selectedOperatorIds.value)

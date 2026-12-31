@@ -14,7 +14,7 @@ them from there. For large audiences, use [channels](./channels.md).
 <img src="./images/groups-create.png" alt="Create group screen with the group name field, the Create group button and the Incognito switch" width="330"> <img src="./images/groups-chat.png" alt="A group conversation with messages from several members" width="330">
 
 - Tap the pencil button of the chat list:
-  - Android and desktop: in the bottom toolbar, or in the lower right corner when "Reachable app toolbars" is off.
+  - Android and desktop: in the lower right corner.
   - iOS: in the bottom toolbar, or in the top toolbar when "Reachable chat toolbar" is off.
 - Tap on "Create group".
 - Enter group display name.

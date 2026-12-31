@@ -1,12 +1,12 @@
 #!/bin/bash
 
 # Installs the APK in the booted emulator (emulator.sh) and runs the scripted UI cases with the ui helper: onboarding to
-# the chat list, a local group, then the chat list with the reachable toolbar (the default) and with the top bar, then
+# the chat list, a local group, then the chat list with the top bar, then
 # tests/fixtures/test.jpg and logo-large-rgba.png picked in the system's image picker of API 34 and sent in the group.
 # Usage: scripts/ci/android/smoke-test.sh <apk> <output dir> [start|onboarding|layouts|backend]
 # With "start" it stops at the first screen, for an agent to go on from; with "onboarding", at the chat list. "backend"
 # also adds the test SMP server (NAMES_SERVER, from backend.sh, reached through emulator.sh reverse) under Your servers
-# and tests it, before both layouts.
+# and tests it, before the top bar layout.
 # Each step saves a numbered screenshot, the accessibility tree and the text on screen to the output dir, prints the
 # text to the log, and adds a line to steps.log there; logcat is in app.log. What the screens show is checked without
 # stopping: every check is listed in checks.txt and the job summary, and the test fails at the end if any failed.
@@ -353,8 +353,6 @@ if [ "$cases" != onboarding ]; then
     test_server
   fi
   create_local_chat
-  check_layout reachable
-  "$ui" layout top
   check_layout top
   if [ "$(adb shell getprop ro.build.version.sdk | tr -d '\r')" -ge 34 ]; then
     send_images

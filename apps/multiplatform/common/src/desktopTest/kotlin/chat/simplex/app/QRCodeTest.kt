@@ -1,6 +1,8 @@
 package chat.simplex.app
 
 import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
 import androidx.compose.ui.test.ComposeUiTest
 import androidx.compose.ui.test.ExperimentalTestApi
 import androidx.compose.ui.test.assertCountEquals
@@ -12,6 +14,7 @@ import androidx.compose.ui.test.runComposeUiTest
 import boofcv.alg.fiducial.qrcode.QrCode
 import chat.simplex.common.model.*
 import chat.simplex.common.views.chat.ChatInfoView
+import chat.simplex.common.views.chat.group.GroupLinkLayout
 import chat.simplex.common.views.helpers.LocalAppBarHandler
 import chat.simplex.common.views.helpers.rememberAppBarHandler
 import chat.simplex.common.views.newchat.LocalFixedQRCode
@@ -58,6 +61,35 @@ class QRCodeTest {
   fun testContactInfoWithoutQRCodeOfAddressAboveCapacity() = contactInfo("$link&data=${"a".repeat(3000)}") {
     onNodeWithText(ADDRESS_FOOTER).assertExists()
     onAllNodesWithContentDescription("QR Code").assertCountEquals(0)
+  }
+
+  @Test
+  fun testChannelQRCodeScreenOffersDownload() = runComposeUiTest {
+    val groupLink = GroupLink(
+      userContactLinkId = 1,
+      connLinkContact = CreatedConnLink(link, "https://smp6.simplex.im/g#channel"),
+      shortLinkDataSet = true,
+      shortLinkLargeDataSet = false,
+      groupLinkId = "channel",
+      acceptMemberRole = GroupMemberRole.Member
+    )
+    setContent {
+      CompositionLocalProvider(LocalAppBarHandler provides rememberAppBarHandler(), LocalFixedQRCode provides qrCodeBitmap(link, errorLevel = QrCode.ErrorLevel.L)) {
+        GroupLinkLayout(
+          groupLink = groupLink,
+          groupInfo = GroupInfo.sampleData.copy(useRelays = true),
+          groupLinkMemberRole = remember { mutableStateOf(GroupMemberRole.Member) },
+          creatingLink = false,
+          isChannel = true,
+          createLink = {},
+          showAddShortLinkAlert = {},
+          updateLink = {},
+          deleteLink = {},
+        )
+      }
+    }
+    onNodeWithText("Channel QR code").assertExists()
+    onNodeWithText("Download QR code").assertExists()
   }
 
   @Test

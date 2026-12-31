@@ -359,6 +359,16 @@ actual fun getDrawableFromUri(uri: URI, withAlertOnException: Boolean): Any? {
   }
 }
 
+actual fun writePngImage(image: ImageBitmap, to: URI) {
+  try {
+    to.outputStream().use { image.asAndroidBitmap().compress(Bitmap.CompressFormat.PNG, 100, it) }
+    showToast(generalGetString(MR.strings.file_saved))
+  } catch (e: Exception) {
+    showToast(generalGetString(MR.strings.error_saving_file))
+    Log.e(TAG, "Utils.android writePngImage error: ${e.message}")
+  }
+}
+
 actual suspend fun saveTempImageUncompressed(image: ImageBitmap, asPng: Boolean): File? {
   return try {
     val ext = if (asPng) "png" else "jpg"

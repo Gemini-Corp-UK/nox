@@ -1359,7 +1359,7 @@ private fun CreateGroupLinkButton(onClick: () -> Unit) {
 private fun ChannelLinkButton(onClick: () -> Unit) {
   SettingsActionItem(
     painterResource(MR.images.ic_link),
-    stringResource(MR.strings.channel_link),
+    stringResource(MR.strings.channel_qr_code),
     onClick,
     iconColor = MaterialTheme.colors.secondary
   )
@@ -1388,6 +1388,7 @@ private fun ChannelLinkQRCodeSection(groupLink: String) {
     Spacer(Modifier.width(8.dp))
     Text(stringResource(MR.strings.share_link), color = MaterialTheme.colors.primary)
   }
+  DownloadQRCodeButton(simplexChatLink(groupLink))
 }
 
 @Composable
