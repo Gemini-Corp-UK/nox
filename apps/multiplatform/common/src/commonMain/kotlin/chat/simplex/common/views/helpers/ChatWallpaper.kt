@@ -29,7 +29,218 @@ enum class PresetWallpaper(
   val background: Map<DefaultTheme, Color>,
   val tint: Map<DefaultTheme, Color>,
   val colors: Map<DefaultTheme, ThemeColors>,
+  val colored: Boolean = false,
 ) {
+  PCB(MR.images.wallpaper_pcb, "pcb", 1f,
+    wallpaperBackgrounds(light = "#ffE4E7E1"),
+    tint = mapOf(
+      DefaultTheme.LIGHT to "#ff8B9284".colorFromReadableHex(),
+      DefaultTheme.DARK to "#ff3E4838".colorFromReadableHex(),
+      DefaultTheme.SIMPLEX to "#ff445040".colorFromReadableHex(),
+      DefaultTheme.BLACK to "#ff343C30".colorFromReadableHex()
+    ),
+    mapOf(
+      DefaultTheme.LIGHT to ThemeColors(
+        sentMessage = "#fff4f6f1",
+        sentQuote = "#ffe4e8de",
+        receivedMessage = "#fff7f7f4",
+        receivedQuote = "#ffebece7",
+      ),
+      DefaultTheme.DARK to ThemeColors(
+        sentMessage = "#ff1a2218",
+        sentQuote = "#ff243024",
+        receivedMessage = "#ff161a16",
+        receivedQuote = "#ff222822",
+      ),
+      DefaultTheme.SIMPLEX to ThemeColors(
+        sentMessage = "#ff1c281c",
+        sentQuote = "#ff2a3a28",
+        receivedMessage = "#ff151a16",
+        receivedQuote = "#ff222822",
+      ),
+      DefaultTheme.BLACK to ThemeColors(
+        sentMessage = "#ff1c281c",
+        sentQuote = "#ff2a3a28",
+        receivedMessage = "#ff101410",
+        receivedQuote = "#ff1a1e1a",
+      ),
+    )
+  ),
+  GOLD(MR.images.wallpaper_gold, "gold", 1f,
+    wallpaperBackgrounds(light = "#ffE7EBE3"),
+    tint = mapOf(
+      DefaultTheme.LIGHT to "#ff7F8A74".colorFromReadableHex(),
+      DefaultTheme.DARK to "#ff3A4634".colorFromReadableHex(),
+      DefaultTheme.SIMPLEX to "#ff41503A".colorFromReadableHex(),
+      DefaultTheme.BLACK to "#ff323C2C".colorFromReadableHex()
+    ),
+    mapOf(
+      DefaultTheme.LIGHT to ThemeColors(
+        sentMessage = "#fff3f6ef",
+        sentQuote = "#ffe2e8d8",
+        receivedMessage = "#fff6f7f3",
+        receivedQuote = "#ffe8ebe4",
+      ),
+      DefaultTheme.DARK to ThemeColors(
+        sentMessage = "#ff182016",
+        sentQuote = "#ff22301E",
+        receivedMessage = "#ff151914",
+        receivedQuote = "#ff21261E",
+      ),
+      DefaultTheme.SIMPLEX to ThemeColors(
+        sentMessage = "#ff1A2618",
+        sentQuote = "#ff283820",
+        receivedMessage = "#ff141914",
+        receivedQuote = "#ff21261E",
+      ),
+      DefaultTheme.BLACK to ThemeColors(
+        sentMessage = "#ff1A2618",
+        sentQuote = "#ff283820",
+        receivedMessage = "#ff0E120E",
+        receivedQuote = "#ff181C16",
+      ),
+    )
+  ),
+  AZURE(MR.images.wallpaper_azure, "azure", 1f,
+    wallpaperBackgrounds(light = "#ffE3E7EA"),
+    tint = mapOf(
+      DefaultTheme.LIGHT to "#ff7E8A94".colorFromReadableHex(),
+      DefaultTheme.DARK to "#ff3A4650".colorFromReadableHex(),
+      DefaultTheme.SIMPLEX to "#ff3E4C58".colorFromReadableHex(),
+      DefaultTheme.BLACK to "#ff303A44".colorFromReadableHex()
+    ),
+    mapOf(
+      DefaultTheme.LIGHT to ThemeColors(
+        sentMessage = "#fff2f5f7",
+        sentQuote = "#ffdde4ea",
+        receivedMessage = "#fff5f6f7",
+        receivedQuote = "#ffe6eaed",
+      ),
+      DefaultTheme.DARK to ThemeColors(
+        sentMessage = "#ff172028",
+        sentQuote = "#ff1E2C38",
+        receivedMessage = "#ff15191C",
+        receivedQuote = "#ff22282C",
+      ),
+      DefaultTheme.SIMPLEX to ThemeColors(
+        sentMessage = "#ff182430",
+        sentQuote = "#ff243444",
+        receivedMessage = "#ff14181C",
+        receivedQuote = "#ff22282C",
+      ),
+      DefaultTheme.BLACK to ThemeColors(
+        sentMessage = "#ff182430",
+        sentQuote = "#ff243444",
+        receivedMessage = "#ff0E1214",
+        receivedQuote = "#ff181C20",
+      ),
+    )
+  ),
+  COPPER(MR.images.wallpaper_copper, "copper", 1f,
+    wallpaperBackgrounds(light = "#ffE8E4D8"),
+    tint = mapOf(
+      DefaultTheme.LIGHT to "#ff8C8060".colorFromReadableHex(),
+      DefaultTheme.DARK to "#ff4A4030".colorFromReadableHex(),
+      DefaultTheme.SIMPLEX to "#ff524834".colorFromReadableHex(),
+      DefaultTheme.BLACK to "#ff3C3428".colorFromReadableHex()
+    ),
+    mapOf(
+      DefaultTheme.LIGHT to ThemeColors(
+        sentMessage = "#fff7f4ea",
+        sentQuote = "#ffebe3cc",
+        receivedMessage = "#fff7f6f2",
+        receivedQuote = "#ffebe8e0",
+      ),
+      DefaultTheme.DARK to ThemeColors(
+        sentMessage = "#ff221E16",
+        sentQuote = "#ff322C1E",
+        receivedMessage = "#ff1A1814",
+        receivedQuote = "#ff28241C",
+      ),
+      DefaultTheme.SIMPLEX to ThemeColors(
+        sentMessage = "#ff262014",
+        sentQuote = "#ff3A3220",
+        receivedMessage = "#ff1A1814",
+        receivedQuote = "#ff28241C",
+      ),
+      DefaultTheme.BLACK to ThemeColors(
+        sentMessage = "#ff262014",
+        sentQuote = "#ff3A3220",
+        receivedMessage = "#ff12100C",
+        receivedQuote = "#ff1C1A14",
+      ),
+    )
+  ),
+  TRACE(MR.images.wallpaper_trace, "trace", 1f,
+    wallpaperBackgrounds(light = "#ffE2E8E4"),
+    tint = mapOf(
+      DefaultTheme.LIGHT to "#ff6F8A78".colorFromReadableHex(),
+      DefaultTheme.DARK to "#ff2E4A3A".colorFromReadableHex(),
+      DefaultTheme.SIMPLEX to "#ff345444".colorFromReadableHex(),
+      DefaultTheme.BLACK to "#ff283E32".colorFromReadableHex()
+    ),
+    mapOf(
+      DefaultTheme.LIGHT to ThemeColors(
+        sentMessage = "#fff1f6f3",
+        sentQuote = "#ffd9e8de",
+        receivedMessage = "#fff4f7f5",
+        receivedQuote = "#ffe4ebe6",
+      ),
+      DefaultTheme.DARK to ThemeColors(
+        sentMessage = "#ff14241C",
+        sentQuote = "#ff1C3428",
+        receivedMessage = "#ff141A16",
+        receivedQuote = "#ff202822",
+      ),
+      DefaultTheme.SIMPLEX to ThemeColors(
+        sentMessage = "#ff163024",
+        sentQuote = "#ff1E4432",
+        receivedMessage = "#ff141A16",
+        receivedQuote = "#ff202822",
+      ),
+      DefaultTheme.BLACK to ThemeColors(
+        sentMessage = "#ff163024",
+        sentQuote = "#ff1E4432",
+        receivedMessage = "#ff0E1410",
+        receivedQuote = "#ff18201A",
+      ),
+    )
+  ),
+  PANEL(MR.images.wallpaper_panel, "panel", 1f,
+    wallpaperBackgrounds(light = "#ffE6E4DC"),
+    tint = mapOf(
+      DefaultTheme.LIGHT to "#ff8A8474".colorFromReadableHex(),
+      DefaultTheme.DARK to "#ff464238".colorFromReadableHex(),
+      DefaultTheme.SIMPLEX to "#ff4E4A3E".colorFromReadableHex(),
+      DefaultTheme.BLACK to "#ff3A3830".colorFromReadableHex()
+    ),
+    mapOf(
+      DefaultTheme.LIGHT to ThemeColors(
+        sentMessage = "#fff6f5f0",
+        sentQuote = "#ffe8e4d8",
+        receivedMessage = "#fff7f6f3",
+        receivedQuote = "#ffeae8e2",
+      ),
+      DefaultTheme.DARK to ThemeColors(
+        sentMessage = "#ff201E18",
+        sentQuote = "#ff2C2A22",
+        receivedMessage = "#ff1A1916",
+        receivedQuote = "#ff26241E",
+      ),
+      DefaultTheme.SIMPLEX to ThemeColors(
+        sentMessage = "#ff242218",
+        sentQuote = "#ff343024",
+        receivedMessage = "#ff1A1916",
+        receivedQuote = "#ff26241E",
+      ),
+      DefaultTheme.BLACK to ThemeColors(
+        sentMessage = "#ff242218",
+        sentQuote = "#ff343024",
+        receivedMessage = "#ff12110E",
+        receivedQuote = "#ff1C1A16",
+      ),
+    )
+  ),
   CATS(MR.images.wallpaper_cats, "cats", 0.63f,
     wallpaperBackgrounds(light = "#ffF8F6EA"),
     tint = mapOf(
@@ -248,6 +459,8 @@ enum class PresetWallpaper(
     )
 
   companion object {
+    val listed: List<PresetWallpaper> = listOf(PCB, GOLD, AZURE, COPPER, TRACE, PANEL)
+
     fun from(filename: String): PresetWallpaper? =
       entries.firstOrNull { it.filename == filename }
   }
@@ -391,6 +604,7 @@ fun CacheDrawScope.chatViewBackground(
   graphicsLayerSize: MutableState<IntSize>? = null,
   backgroundGraphicsLayer: GraphicsLayer? = null
 ): DrawResult {
+  val photoPreset = imageType is WallpaperType.Preset && PresetWallpaper.listed.any { it.filename == imageType.filename }
   val imageScale = if (imageType is WallpaperType.Preset) {
     (imageType.scale ?: 1f) * imageType.predefinedImageScale
   } else if (imageType is WallpaperType.Image && imageType.scaleType == WallpaperScaleType.REPEAT) {
@@ -398,7 +612,8 @@ fun CacheDrawScope.chatViewBackground(
   } else {
     1f
   }
-  val image = if (imageType is WallpaperType.Preset || (imageType is WallpaperType.Image && imageType.scaleType == WallpaperScaleType.REPEAT)) {
+  val source = image
+  val image = if (!photoPreset && (imageType is WallpaperType.Preset || (imageType is WallpaperType.Image && imageType.scaleType == WallpaperScaleType.REPEAT))) {
     drawToBitmap(image, imageScale, tint, size, density, layoutDirection)
   } else {
     image
@@ -409,7 +624,20 @@ fun CacheDrawScope.chatViewBackground(
       val quality = if (appPlatform.isAndroid) FilterQuality.High else FilterQuality.Low
       drawRect(background)
       when (imageType) {
-        is WallpaperType.Preset -> drawImage(image)
+        is WallpaperType.Preset -> if (photoPreset) {
+          val zoom = (imageType.scale ?: 1f).coerceIn(0.5f, 2f)
+          val scale = max(size.width / source.width, size.height / source.height) * zoom
+          val scaledWidth = (source.width * scale).roundToInt()
+          val scaledHeight = (source.height * scale).roundToInt()
+          drawImage(
+            source,
+            dstOffset = IntOffset(x = ((size.width - scaledWidth) / 2).roundToInt(), y = ((size.height - scaledHeight) / 2).roundToInt()),
+            dstSize = IntSize(scaledWidth, scaledHeight),
+            filterQuality = quality
+          )
+        } else {
+          drawImage(image)
+        }
         is WallpaperType.Image -> when (val scaleType = imageType.scaleType ?: WallpaperScaleType.FILL) {
           WallpaperScaleType.REPEAT -> drawImage(image)
           WallpaperScaleType.FILL, WallpaperScaleType.FIT -> {

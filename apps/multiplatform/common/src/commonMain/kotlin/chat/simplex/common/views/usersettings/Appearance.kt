@@ -288,7 +288,7 @@ object AppearanceScope {
     val layout = LocalChatLayout.current
     Column(Modifier
       .drawWithCache {
-        if (wallpaperImage != null && wallpaperType != null && backgroundColor != null && tintColor != null && layout != ChatLayoutMode.Terminal) {
+        if (wallpaperImage != null && wallpaperType != null && backgroundColor != null && tintColor != null) {
           chatViewBackground(wallpaperImage, wallpaperType, backgroundColor, tintColor, null, null)
         } else {
           onDrawBehind {
@@ -364,7 +364,7 @@ object AppearanceScope {
       Icon(painterResource(MR.images.ic_add), null, Modifier.size(25.dp), tint = tint)
     }
 
-    val backgrounds = PresetWallpaper.entries.toList()
+    val backgrounds = PresetWallpaper.listed
     val layout = LocalChatLayout.current
 
     fun LazyGridScope.gridContent(width: Dp, height: Dp) {
@@ -459,7 +459,7 @@ object AppearanceScope {
       val gridPadding = 12.dp
       val cardPadding = if (LocalCardScreen.current) CARD_PADDING * 2 else 0.dp
       val itemSize = (DEFAULT_START_MODAL_WIDTH * fontSizeSqrtMultiplier - cardPadding - gridPadding * 5) / 4
-      val rows = ceil((PresetWallpaper.entries.size + if (layout == ChatLayoutMode.Terminal) 1 else 2) / 4f).roundToInt()
+      val rows = ceil((PresetWallpaper.listed.size + if (layout == ChatLayoutMode.Terminal) 1 else 2) / 4f).roundToInt()
       LazyVerticalGrid(
         columns = GridCells.Fixed(4),
         Modifier.height(itemSize * rows + gridPadding * (rows + 1)),
