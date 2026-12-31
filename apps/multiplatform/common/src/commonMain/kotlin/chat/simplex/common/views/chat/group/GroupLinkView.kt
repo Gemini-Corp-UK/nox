@@ -24,7 +24,9 @@ import chat.simplex.common.platform.*
 import chat.simplex.common.ui.theme.*
 import chat.simplex.common.views.helpers.*
 import chat.simplex.common.views.newchat.*
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 import chat.simplex.common.views.usersettings.SettingsActionItem
 import chat.simplex.res.*
 
@@ -315,8 +317,9 @@ fun DownloadQRCodeButton(connReq: String) {
     if (to != null) {
       withBGApi {
         val image = qrCodeBitmap(connReq, 1024, QrCode.ErrorLevel.L)
-        if (image != null) {
-          writePngImage(image, to)
+        val saved = image != null && writePngImage(image, to)
+        withContext(Dispatchers.Main) {
+          showToast(generalGetString(if (saved) MR.strings.file_saved else MR.strings.error_saving_file))
         }
       }
     }

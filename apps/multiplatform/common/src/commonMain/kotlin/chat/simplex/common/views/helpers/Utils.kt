@@ -271,7 +271,7 @@ fun saveAnimImage(uri: URI): CryptoFile? {
 
 expect suspend fun saveTempImageUncompressed(image: ImageBitmap, asPng: Boolean): File?
 
-expect fun writePngImage(image: ImageBitmap, to: URI)
+expect fun writePngImage(image: ImageBitmap, to: URI): Boolean
 
 fun saveFileFromUri(
   uri: URI,

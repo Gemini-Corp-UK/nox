@@ -365,7 +365,6 @@ object AppearanceScope {
     }
 
     val backgrounds = PresetWallpaper.listed
-    val layout = LocalChatLayout.current
 
     fun LazyGridScope.gridContent(width: Dp, height: Dp) {
       @Composable
@@ -438,10 +437,8 @@ object AppearanceScope {
       items(items = backgrounds) { background ->
         BackgroundItem(background)
       }
-      if (layout != ChatLayoutMode.Terminal) {
-        item {
-          OwnBackgroundItem(selectedWallpaper)
-        }
+      item {
+        OwnBackgroundItem(selectedWallpaper)
       }
     }
 
@@ -459,7 +456,7 @@ object AppearanceScope {
       val gridPadding = 12.dp
       val cardPadding = if (LocalCardScreen.current) CARD_PADDING * 2 else 0.dp
       val itemSize = (DEFAULT_START_MODAL_WIDTH * fontSizeSqrtMultiplier - cardPadding - gridPadding * 5) / 4
-      val rows = ceil((PresetWallpaper.listed.size + if (layout == ChatLayoutMode.Terminal) 1 else 2) / 4f).roundToInt()
+      val rows = ceil((PresetWallpaper.listed.size + 2) / 4f).roundToInt()
       LazyVerticalGrid(
         columns = GridCells.Fixed(4),
         Modifier.height(itemSize * rows + gridPadding * (rows + 1)),
@@ -1282,11 +1279,10 @@ fun WallpaperSetupView(
   firstSectionTitle: String? = null,
 ) {
   val hasWallpaperSettings = wallpaperType is WallpaperType.Preset || wallpaperType is WallpaperType.Image
-  val layout = LocalChatLayout.current
 
   if (hasWallpaperSettings) {
     SectionView(firstSectionTitle) {
-      if (wallpaperType is WallpaperType.Image && layout != ChatLayoutMode.Terminal) {
+      if (wallpaperType is WallpaperType.Image) {
         val state = remember(wallpaperType.scaleType, initialWallpaper?.type) { mutableStateOf(wallpaperType.scaleType ?: (initialWallpaper?.type as? WallpaperType.Image)?.scaleType ?: WallpaperScaleType.FILL) }
         val values = remember {
           WallpaperScaleType.entries.map { it to generalGetString(it.text) }
@@ -1301,7 +1297,7 @@ fun WallpaperSetupView(
         )
       }
 
-      if ((wallpaperType is WallpaperType.Preset || (wallpaperType is WallpaperType.Image && wallpaperType.scaleType == WallpaperScaleType.REPEAT)) && layout != ChatLayoutMode.Terminal) {
+      if (wallpaperType is WallpaperType.Preset || (wallpaperType is WallpaperType.Image && wallpaperType.scaleType == WallpaperScaleType.REPEAT)) {
         val state = remember(wallpaperType, initialWallpaper?.type?.scale) { mutableStateOf(wallpaperType.scale ?: initialWallpaper?.type?.scale ?: 1f) }
         Row(Modifier.padding(horizontal = DEFAULT_PADDING), verticalAlignment = Alignment.CenterVertically) {
           Text("${state.value}".substring(0, min("${state.value}".length, 4)), Modifier.width(50.dp))
@@ -1325,13 +1321,11 @@ fun WallpaperSetupView(
         Text(title)
         Icon(painterResource(MR.images.ic_circle_filled), title, tint = wallpaperBackgroundColor)
       }
-      if (layout != ChatLayoutMode.Terminal) {
-        val wallpaperTintColor = initialWallpaper?.tint ?: wallpaperType.defaultTintColor(theme)
-        SectionItemViewSpaceBetween({ editColor(ThemeColor.WALLPAPER_TINT) }) {
-          val title = generalGetString(MR.strings.color_wallpaper_tint)
-          Text(title)
-          Icon(painterResource(MR.images.ic_circle_filled), title, tint = wallpaperTintColor)
-        }
+      val wallpaperTintColor = initialWallpaper?.tint ?: wallpaperType.defaultTintColor(theme)
+      SectionItemViewSpaceBetween({ editColor(ThemeColor.WALLPAPER_TINT) }) {
+        val title = generalGetString(MR.strings.color_wallpaper_tint)
+        Text(title)
+        Icon(painterResource(MR.images.ic_circle_filled), title, tint = wallpaperTintColor)
       }
     }
     SectionDividerSpaced()
