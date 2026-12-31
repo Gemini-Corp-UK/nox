@@ -377,30 +377,7 @@ private fun GlobalSettingsSection(
 ) {
   val stopped = remember { chatModel.chatRunning }.value == false
 
-  if (appPlatform.isAndroid) {
-    val text = generalGetString(MR.strings.settings_section_title_use_from_desktop).lowercase().capitalize(Locale.current)
-
-    UserPickerOptionRow(
-      painterResource(MR.images.ic_desktop),
-      text,
-      click = {
-        ModalManager.start.showCustomModal { close ->
-          ConnectDesktopView(close)
-        }
-      },
-      disabled = stopped
-    )
-    UserPickerOptionRow(
-      painterResource(MR.images.ic_smartphone),
-      generalGetString(MR.strings.nox_web),
-      click = {
-        ModalManager.start.showCustomModal { close ->
-          NoxWebView(close)
-        }
-      },
-      disabled = stopped
-    )
-  } else {
+  if (!appPlatform.isAndroid) {
     UserPickerOptionRow(
       icon = painterResource(MR.images.ic_smartphone_300),
       text = stringResource(if (remember { chat.simplex.common.platform.chatModel.remoteHosts }.isEmpty()) MR.strings.link_a_mobile else MR.strings.linked_mobiles),

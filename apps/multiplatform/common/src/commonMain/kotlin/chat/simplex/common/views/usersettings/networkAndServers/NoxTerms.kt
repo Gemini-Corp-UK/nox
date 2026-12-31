@@ -61,9 +61,9 @@ NOX uses a distributed communications architecture that supports independently o
 
 Some infrastructure used by the application is operated by independent third parties.
 
-These operators may maintain their own privacy policies, conditions of use, technical limitations and operational requirements.
+These servers may maintain their own privacy policies, conditions of use, technical limitations and operational requirements.
 
-Where applicable, users must separately accept the relevant network operator conditions.
+Where applicable, users must separately accept the relevant NOX messenger conditions.
 
 NOX does not claim ownership or operational control of independently operated infrastructure.
 
@@ -134,7 +134,7 @@ NOX aims to provide reliable communications functionality but cannot guarantee u
 Availability may be affected by:
 
 - Internet connectivity.
-- Independent server operators.
+- Independent servers.
 - Device compatibility.
 - Software maintenance.
 - Network restrictions.

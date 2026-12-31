@@ -30,6 +30,7 @@ import chat.simplex.common.views.newchat.darkStops
 import chat.simplex.common.views.newchat.gradientPoints
 import chat.simplex.common.views.newchat.lightStops
 import chat.simplex.common.views.usersettings.changeNotificationsMode
+import chat.simplex.common.views.usersettings.networkAndServers.operatorDisplayName
 import chat.simplex.res.*
 import dev.icerock.moko.resources.compose.painterResource
 import dev.icerock.moko.resources.compose.stringResource
@@ -188,7 +189,7 @@ private fun ConfigureRoutersButton(serverOperators: State<List<ServerOperator>>,
         if (op.operatorTag == OperatorTag.Flux) {
           Image(
             painterResource(op.logo),
-            contentDescription = op.tradeName,
+            contentDescription = operatorDisplayName(op),
             modifier = Modifier.size(22.dp),
             colorFilter = if (selected) null else ColorFilter.colorMatrix(ColorMatrix().apply { setToSaturation(0f) })
           )

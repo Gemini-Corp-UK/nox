@@ -1,5 +1,7 @@
 package chat.simplex.common.views.usersettings.networkAndServers
 
+import chat.simplex.common.model.OperatorTag
+import chat.simplex.common.model.ServerOperator
 import chat.simplex.common.model.ServerProtocol
 import chat.simplex.common.model.UserChatRelay
 import chat.simplex.common.model.UserServer
@@ -7,6 +9,13 @@ import chat.simplex.common.views.helpers.generalGetString
 import chat.simplex.res.*
 
 private val inheritedRelayName = Regex("^SimpleX Chat Relay (\\d+)$")
+
+fun operatorDisplayName(operator: ServerOperator): String =
+  if (operator.operatorTag == OperatorTag.SimpleX || operator.tradeName == "SimpleX Chat") {
+    generalGetString(MR.strings.nox_messenger)
+  } else {
+    operator.tradeName
+  }
 
 fun relayDisplayName(relay: UserChatRelay): String {
   val raw = relay.displayName.ifEmpty { relay.domains.firstOrNull() ?: relay.address }

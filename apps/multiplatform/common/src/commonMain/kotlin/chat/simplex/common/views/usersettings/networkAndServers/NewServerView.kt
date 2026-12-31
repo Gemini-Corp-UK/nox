@@ -135,7 +135,7 @@ fun addServer(
       matchingOperator?.let { op ->
         AlertManager.shared.showAlertMsg(
           title = generalGetString(MR.strings.operator_server_alert_title),
-          text = String.format(generalGetString(MR.strings.server_added_to_operator__name), op.tradeName)
+          text = String.format(generalGetString(MR.strings.server_added_to_operator__name), operatorDisplayName(op))
         )
       }
     } else { // Shouldn't happen

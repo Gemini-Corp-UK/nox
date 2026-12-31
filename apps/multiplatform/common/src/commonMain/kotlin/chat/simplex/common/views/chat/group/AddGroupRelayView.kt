@@ -19,6 +19,7 @@ import chat.simplex.common.ui.theme.*
 import chat.simplex.common.views.helpers.*
 import chat.simplex.common.views.newchat.chatRelayDisplayName
 import chat.simplex.common.views.usersettings.SettingsActionItem
+import chat.simplex.common.views.usersettings.networkAndServers.operatorDisplayName
 import chat.simplex.res.*
 import dev.icerock.moko.resources.compose.painterResource
 import kotlinx.coroutines.launch
@@ -52,7 +53,7 @@ fun AddGroupRelayView(
         val relays = mutableListOf<AvailableRelay>()
         for (op in servers) {
           if (op.operator != null && op.operator.enabled != true) continue
-          val opName: String? = if (op.operator?.operatorTag != null) op.operator.tradeName else null
+          val opName: String? = op.operator?.takeIf { it.operatorTag != null }?.let(::operatorDisplayName)
           for (relay in op.chatRelays) {
             val relayId = relay.chatRelayId
             if (relay.enabled && !relay.deleted && relayId != null && relayId !in existingRelayIds) {

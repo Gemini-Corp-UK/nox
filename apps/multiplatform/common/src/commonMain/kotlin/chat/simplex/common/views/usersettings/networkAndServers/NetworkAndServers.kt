@@ -704,7 +704,7 @@ private fun ServerOperatorRow(
     } else {
       Image(
         painterResource(operator.logo),
-        operator.tradeName,
+        operatorDisplayName(operator),
         modifier = Modifier.size(24.dp),
         colorFilter = if (operator.enabled) null else ColorFilter.colorMatrix(ColorMatrix().apply {
           setToSaturation(0f)
@@ -713,7 +713,7 @@ private fun ServerOperatorRow(
     }
     TextIconSpaced()
     Text(
-      if (operator.operatorTag == OperatorTag.SimpleX) stringResource(MR.strings.default_servers) else operator.tradeName,
+      if (operator.operatorTag == OperatorTag.SimpleX) stringResource(MR.strings.default_servers) else operatorDisplayName(operator),
       color = if (operator.enabled) MaterialTheme.colors.onBackground else MaterialTheme.colors.secondary
     )
 

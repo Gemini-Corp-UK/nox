@@ -78,7 +78,7 @@ fun OperatorView(
       }
       AppBarTitle(
         if (operator.operatorTag == OperatorTag.SimpleX) stringResource(MR.strings.nox_default_servers_title)
-        else String.format(stringResource(MR.strings.operator_servers_title), operator.tradeName)
+        else String.format(stringResource(MR.strings.operator_servers_title), operatorDisplayName(operator))
       )
       OperatorViewLayout(
         currUserServers,
@@ -209,7 +209,7 @@ fun OperatorViewLayout(
         ) {
           Image(
             painterResource(operator.largeLogo),
-            operator.tradeName,
+            operatorDisplayName(operator),
             modifier = Modifier.height(48.dp),
             colorFilter = if (operator.enabled) null else ColorFilter.colorMatrix(ColorMatrix().apply {
               setToSaturation(0f)
@@ -217,7 +217,7 @@ fun OperatorViewLayout(
           )
           Spacer(Modifier.width(12.dp))
           Column(Modifier.weight(1f)) {
-            Text(operator.tradeName, color = if (operator.enabled) MaterialTheme.colors.onBackground else MaterialTheme.colors.secondary)
+            Text(operatorDisplayName(operator), color = if (operator.enabled) MaterialTheme.colors.onBackground else MaterialTheme.colors.secondary)
             operator.legalName?.let { legalName ->
               Text(legalName, color = MaterialTheme.colors.secondary, fontSize = 14.sp)
             }
@@ -535,7 +535,7 @@ fun OperatorInfoView(serverOperator: ServerOperator) {
       SectionItemView {
         Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
           Image(painterResource(serverOperator.largeLogo), null, Modifier.height(48.dp))
-          Text(serverOperator.tradeName)
+          Text(operatorDisplayName(serverOperator))
           if (serverOperator.legalName != null) {
             Text(serverOperator.legalName)
           }
@@ -702,7 +702,7 @@ private fun SingleOperatorUsageConditionsView(
   }
 
   ColumnWithScrollBar(modifier = Modifier.fillMaxSize().padding(horizontal = DEFAULT_PADDING)) {
-    AppBarTitle(String.format(stringResource(MR.strings.use_servers_of_operator_x), operator.tradeName), enableAlphaChanges = false, withPadding = false)
+    AppBarTitle(String.format(stringResource(MR.strings.use_servers_of_operator_x), operatorDisplayName(operator)), enableAlphaChanges = false, withPadding = false)
     NoxConditionsIntro()
     if (operator.conditionsAcceptance is ConditionsAcceptance.Accepted) {
       // In current UI implementation this branch doesn't get shown - as conditions can't be opened from inside operator once accepted
@@ -789,7 +789,7 @@ fun ConditionsTextView(
         if (conditions != null) {
           val parentLink = "https://github.com/simplex-chat/simplex-chat/blob/${conditions.first.conditionsCommit}"
           val conditionsText = conditions.second
-          val preparedText = if (conditionsText != null) prepareMarkdown(conditionsText.trimIndent(), parentLink) else null
+          val preparedText = if (conditionsText != null) prepareMarkdown(noxMessengerConditionsText(conditionsText.trimIndent()), parentLink) else null
           val modifiedConditions = Triple(conditions.first, preparedText, conditions.third)
           delay((canShowConditionsAt - System.currentTimeMillis()).coerceAtLeast(0))
           conditionsData.value = modifiedConditions
@@ -958,6 +958,9 @@ private fun internalUriHandler(parentUriHandler: UriHandler): UriHandler = objec
     parentUriHandler.openExternalLink(uri)
   }
 }
+
+private fun noxMessengerConditionsText(text: String): String =
+  text.replace("# SimpleX Chat Operators Privacy Policy and Conditions of Use", "# NOX messenger Privacy Policy and Conditions of Use")
 
 private fun prepareMarkdown(text: String, parentLink: String): String {
   val localLinkRegex = Regex("\\[([^\\)]*)\\]\\(#.*\\)", RegexOption.MULTILINE)

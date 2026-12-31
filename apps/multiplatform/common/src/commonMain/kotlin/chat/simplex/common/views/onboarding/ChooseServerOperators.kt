@@ -238,12 +238,12 @@ private fun OperatorCheckView(serverOperator: ServerOperator, selectedOperatorId
     Row(Modifier.padding(DEFAULT_PADDING_HALF), verticalAlignment = Alignment.CenterVertically) {
       Image(
         painterResource(serverOperator.largeLogo),
-        serverOperator.tradeName,
+        operatorDisplayName(serverOperator),
         Modifier.height(if (serverOperator.operatorTag == OperatorTag.Flux) 48.dp else 28.dp)
       )
       Spacer(Modifier.width(DEFAULT_PADDING_HALF))
       Text(
-        serverOperator.tradeName,
+        operatorDisplayName(serverOperator),
         style = MaterialTheme.typography.body1,
         fontWeight = FontWeight.Medium,
         color = MaterialTheme.colors.onBackground
@@ -398,10 +398,10 @@ private fun ServerOperatorRow(
   ) {
     Image(
       painterResource(operator.logo),
-      operator.tradeName,
+      operatorDisplayName(operator),
       modifier = Modifier.size(24.dp)
     )
     TextIconSpaced()
-    Text(operator.tradeName)
+    Text(operatorDisplayName(operator))
   }
 }

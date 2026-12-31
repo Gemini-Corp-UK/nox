@@ -1093,6 +1093,9 @@
 
   <!-- settings - SettingsView.kt -->
   <string name="your_settings">Your settings</string>
+  <string name="burn_account">Burn Account</string>
+  <string name="burn_account_confirm">Are you sure you want to permanently destroy this account data and chat history?</string>
+  <string name="burn_account_failed">The account could not be erased.</string>
   <string name="your_simplex_contact_address">Your NOX address</string>
   <string name="your_chat_profiles">Your chat profiles</string>
   <string name="create_chat_profile">Create chat profile</string>
@@ -1445,22 +1448,23 @@
   <string name="use_random_passphrase">Use random passphrase</string>
 
   <!-- ChooseServerOperators.kt -->
-  <string name="onboarding_conditions_private_chats_not_accessible">Operators commit to:\n- Be independent\n- Minimize metadata usage\n- Run verified open-source code</string>
+  <string name="onboarding_conditions_private_chats_not_accessible">NOX messenger commits to:\n- Be independent\n- Minimize metadata usage\n- Run verified open-source code</string>
   <string name="onboarding_conditions_by_using_you_agree">You commit to:\n- Only legal content in public groups\n- Respect other users — no spam</string>
   <string name="onboarding_conditions_privacy_policy_and_conditions_of_use">Conditions of use.</string>
   <string name="nox_conditions_application_title">NOX application</string>
   <string name="nox_conditions_application_body">The terms below govern use of the NOX application.</string>
-  <string name="nox_conditions_operator_title">Network operator conditions</string>
-  <string name="nox_conditions_operator_body">The conditions below are the original terms of the network operators. NOX does not operate these servers and does not replace those agreements. Accepting continues to record the existing operator conditions.</string>
+  <string name="nox_messenger">NOX messenger</string>
+  <string name="nox_conditions_operator_title">NOX messenger conditions</string>
+  <string name="nox_conditions_operator_body">The conditions below are the original terms used with NOX messenger. NOX does not operate these servers and does not replace those agreements. Accepting continues to record the existing conditions.</string>
   <string name="onboarding_conditions_accept">Accept</string>
-  <string name="onboarding_choose_server_operators">Server operators</string>
-  <string name="onboarding_network_operators">Network operators</string>
+  <string name="onboarding_choose_server_operators">NOX messenger</string>
+  <string name="onboarding_network_operators">NOX messenger</string>
   <string name="onboarding_network_operators_simplex_flux_agreement">SimpleX Chat and Flux made an agreement to include Flux-operated servers into the app.</string>
   <string name="onboarding_network_operators_nox_summary">NOX supports independently operated messaging servers, including servers operated by Flux.\n\nYou can configure servers via Settings.</string>
-  <string name="onboarding_network_operators_app_will_use_different_operators">The app protects your privacy by using different operators in each conversation.</string>
-  <string name="onboarding_network_operators_cant_see_who_talks_to_whom">When more than one operator is enabled, none of them has metadata to learn who communicates with whom.</string>
+  <string name="onboarding_network_operators_app_will_use_different_operators">The app protects your privacy by using different servers in each conversation.</string>
+  <string name="onboarding_network_operators_cant_see_who_talks_to_whom">When more than one server group is enabled, none of them has metadata to learn who communicates with whom.</string>
   <string name="onboarding_network_operators_app_will_use_for_routing">For example, if your contact receives messages via a default server, your app will deliver them via a Flux server.</string>
-  <string name="onboarding_network_about_operators">About operators</string>
+  <string name="onboarding_network_about_operators">About NOX messenger</string>
   <string name="how_it_helps_privacy">How it helps privacy</string>
   <string name="onboarding_network_operators_configure_via_settings">You can configure servers via Settings.</string>
   <string name="onboarding_network_operators_continue">Continue</string>
@@ -2273,9 +2277,9 @@
   <string name="operators_conditions_will_be_accepted_for"><![CDATA[Conditions will be accepted for the operator(s): <b>%s</b>.]]></string>
 
   <!-- OperatorView.kt -->
-  <string name="operator">Operator</string>
+  <string name="operator">NOX messenger</string>
   <string name="operator_servers_title">%s servers</string>
-  <string name="operator_info_title">Network operator</string>
+  <string name="operator_info_title">NOX messenger</string>
   <string name="operator_conditions_accepted_on">Conditions accepted on: %s.</string>
   <string name="operator_conditions_will_be_accepted_on">Conditions will be accepted on: %s.</string>
   <string name="operator_use_operator_toggle_description">Use servers</string>

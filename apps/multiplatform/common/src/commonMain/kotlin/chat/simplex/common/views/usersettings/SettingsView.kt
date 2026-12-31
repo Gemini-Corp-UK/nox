@@ -29,13 +29,21 @@ import chat.simplex.common.platform.*
 import chat.simplex.common.ui.theme.*
 import chat.simplex.common.views.badges.BadgesView
 import chat.simplex.common.views.badges.currentShownBadge
-import chat.simplex.common.views.database.DatabaseView
+import chat.simplex.common.views.database.*
 import chat.simplex.common.views.helpers.*
+import chat.simplex.common.views.helpers.DatabaseUtils.ksAppPassword
+import chat.simplex.common.views.helpers.DatabaseUtils.ksDatabasePassword
+import chat.simplex.common.views.helpers.DatabaseUtils.ksSelfDestructPassword
+import chat.simplex.common.views.localauth.reinitChatController
+import chat.simplex.common.views.onboarding.OnboardingStage
 import chat.simplex.common.views.migration.MigrateFromDeviceView
 import chat.simplex.common.views.onboarding.SimpleXInfo
 import chat.simplex.common.views.onboarding.WhatsNewView
 import chat.simplex.common.views.usersettings.networkAndServers.NetworkAndServersView
 import chat.simplex.res.*
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.withContext
 
 @Composable
 fun SettingsView(chatModel: ChatModel, setPerformLA: (Boolean) -> Unit, close: () -> Unit) {
@@ -118,8 +126,70 @@ fun SettingsLayout(
       AppShutdownItem()
       AppVersionItem(showVersion, versionInfo)
     }
+    SectionDividerSpaced()
+
+    SectionView {
+      SettingsActionItem(
+        painterResource(MR.images.ic_delete_forever),
+        stringResource(MR.strings.burn_account),
+        click = { burnAccountAlert() },
+        textColor = Color.Red,
+        iconColor = Color.Red,
+      )
+    }
 
     SectionBottomSpacer()
+  }
+}
+
+private fun burnAccountAlert() {
+  AlertManager.shared.showAlertDialog(
+    title = generalGetString(MR.strings.burn_account),
+    text = generalGetString(MR.strings.burn_account_confirm),
+    confirmText = generalGetString(MR.strings.confirm_verb),
+    destructive = true,
+    onConfirm = { burnAccount() },
+  )
+}
+
+private fun burnAccount() {
+  withLongRunningApi {
+    try {
+      while (chatModel.ctrlInitInProgress.value) {
+        delay(50)
+      }
+      if (chatModel.chatRunning.value == true) {
+        stopChatAsync(chatModel)
+      }
+      val ctrl = chatModel.controller.getChatCtrl()
+      if (ctrl != null && ctrl != -1L) {
+        try {
+          chatModel.controller.apiDeleteStorage()
+        } catch (e: Exception) {
+          Log.e(TAG, "burnAccount storage: ${e.stackTraceToString()}")
+        }
+        chatCloseStore(ctrl)
+      }
+      deleteChatDatabaseFilesAndState()
+      ksDatabasePassword.remove()
+      ksAppPassword.remove()
+      ksSelfDestructPassword.remove()
+      settings.clear()
+      settingsThemes.clear()
+      ntfManager.cancelAllNotifications()
+      withContext(Dispatchers.Main) {
+        ModalManager.closeAllModalsEverywhere()
+      }
+      if (appPlatform.isAndroid) {
+        restartChatOrApp()
+      } else {
+        reinitChatController()
+        chatModel.controller.appPrefs.onboardingStage.set(OnboardingStage.Step1_SimpleXInfo)
+      }
+    } catch (e: Exception) {
+      Log.e(TAG, "burnAccount: ${e.stackTraceToString()}")
+      AlertManager.shared.showAlertMsg(generalGetString(MR.strings.burn_account_failed), e.message)
+    }
   }
 }
 
