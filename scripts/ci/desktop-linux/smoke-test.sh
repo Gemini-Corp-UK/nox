@@ -1,12 +1,12 @@
 #!/bin/bash
 
 # Starts the desktop app on a virtual display and runs the scripted UI cases with the ui helper: onboarding to the
-# chat list, a local group, then the chat list with the toolbar at the bottom (the default) and at the top, then
+# chat list, a local group, then the chat list with the toolbar at the top, then
 # tests/fixtures/test.jpg and logo-large-rgba.png picked in the file dialog and sent in the group.
 # Usage: scripts/ci/desktop-linux/smoke-test.sh <app dir> <output dir> [start|onboarding|layouts|setup|backend]
 # With "start" it stops at the first screen, for an agent to go on from; with "onboarding", at the chat list.
 # "setup" creates the group, makes the test SMP server (backend.sh) the one that resolves SimpleX names, and stops;
-# "backend" does the same, connects to the name that backend.sh registered, and goes on to both layouts.
+# "backend" does the same, connects to the name that backend.sh registered, and goes on to the top bar layout.
 # Both need NAMES_SERVER, the test SMP server's address.
 # Each step saves a numbered screenshot and the text read from it to the output dir, prints the text to the log,
 # and adds a line to steps.log there. What the screens show is checked without stopping: every check is listed in
@@ -172,27 +172,10 @@ on_chat_list() {
   not_on_screen "Settings" && not_on_screen "Chat preferences" && not_on_screen "Network" && not_on_screen "New chat" && on_screen "Search or paste SimpleX link"
 }
 
-# Opens Settings from the user menu, behind the profile picture at the left of the bottom toolbar.
+# Opens Settings from the user menu, behind the profile picture at the left of the top toolbar.
 open_settings() {
-  "$ui" click 27 730
+  "$ui" click 27 28
   "$ui" click-text "Settings" 10
-}
-
-# Turns "Reachable app toolbars" off in Settings > Appearance, which moves the toolbar and the search field to the top.
-use_top_toolbar() {
-  local y
-  "$ui" key Escape
-  open_settings
-  "$ui" click-text "Appearance" 10
-  "$ui" wait "Reachable app toolbars" 10
-  "$ui" shot appearance
-  y=$(y_of "Reachable app toolbars")
-  "$ui" click "$switch_x" "$y"
-  "$ui" shot appearance-toolbar-switched
-  back_to_chat_list || true
-  "$ui" shot top-chat-list
-  y=$(y_of "Search or paste SimpleX link") || fail "no search field after closing Settings"
-  [ "$y" -lt 200 ] || fail "the search field is still at the bottom (y $y) after switching Reachable app toolbars"
 }
 
 # The search field and "Add list" next to it: at the bottom of the chat list, "Add list" above the field; at the top, below it.
@@ -453,12 +436,10 @@ if [ "$cases" = setup ] || [ "$cases" = backend ]; then
   connect_by_name
 fi
 
-check_layout bottom
-use_top_toolbar
 check_layout top
 send_images
 
 if grep -q '^FAIL' "$checks"; then
   fail "the smoke test failed checks: $(grep -c '^FAIL' "$checks") of $(grep -cE '^(PASS|FAIL)' "$checks")"
 fi
-echo "smoke test passed: onboarding reached the chat list, which shows \"$local_chat\" with the toolbar at the bottom and at the top"
+echo "smoke test passed: onboarding reached the chat list, which shows \"$local_chat\" with the toolbar at the top"

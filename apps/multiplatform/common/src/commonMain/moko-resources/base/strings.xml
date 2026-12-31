@@ -1451,11 +1451,7 @@
   <string name="onboarding_conditions_private_chats_not_accessible">NOX messenger commits to:\n- Be independent\n- Minimize metadata usage\n- Run verified open-source code</string>
   <string name="onboarding_conditions_by_using_you_agree">You commit to:\n- Only legal content in public groups\n- Respect other users — no spam</string>
   <string name="onboarding_conditions_privacy_policy_and_conditions_of_use">Conditions of use.</string>
-  <string name="nox_conditions_application_title">NOX application</string>
-  <string name="nox_conditions_application_body">The terms below govern use of the NOX application.</string>
   <string name="nox_messenger">NOX messenger</string>
-  <string name="nox_conditions_operator_title">NOX messenger conditions</string>
-  <string name="nox_conditions_operator_body">The conditions below are the original terms used with NOX messenger. NOX does not operate these servers and does not replace those agreements. Accepting continues to record the existing conditions.</string>
   <string name="onboarding_conditions_accept">Accept</string>
   <string name="onboarding_choose_server_operators">NOX messenger</string>
   <string name="onboarding_network_operators">NOX messenger</string>
@@ -2037,6 +2033,8 @@
   <string name="button_welcome_message">Welcome message</string>
   <string name="group_link">Group link</string>
   <string name="channel_link">Channel link</string>
+  <string name="channel_qr_code">Channel QR code</string>
+  <string name="download_qr_code">Download QR code</string>
   <string name="channel_webpage">Channel webpage</string>
   <string name="group_webpage">Group webpage</string>
   <string name="advanced_options">Advanced options</string>

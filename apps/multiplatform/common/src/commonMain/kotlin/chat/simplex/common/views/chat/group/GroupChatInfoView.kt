@@ -1389,6 +1389,7 @@ private fun ChannelLinkQRCodeSection(groupLink: String) {
     Spacer(Modifier.width(8.dp))
     Text(stringResource(MR.strings.share_link), color = MaterialTheme.colors.primary)
   }
+  DownloadQRCodeButton(simplexChatLink(groupLink))
 }
 
 @Composable

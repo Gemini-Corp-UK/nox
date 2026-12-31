@@ -165,10 +165,11 @@ fun showFullMessage(chatsCtx: ChatModel.ChatsContext, chat: Chat, ci: ChatItem) 
 @Composable
 private fun FullMessageScreen(chat: Chat, item: ChatItem, layout: ChatLayoutMode, content: @Composable () -> Unit) {
   val chatInfo = chat.chatInfo
-  val perChatTheme = remember(chatInfo, CurrentColors.value.base) { if (chatInfo is ChatInfo.Direct) chatInfo.contact.uiThemes?.preferredMode(!CurrentColors.value.colors.isLight) else if (chatInfo is ChatInfo.Group) chatInfo.groupInfo.uiThemes?.preferredMode(!CurrentColors.value.colors.isLight) else null }
+  val currentColors by CurrentColors.collectAsState()
+  val perChatTheme = remember(chatInfo, currentColors.base) { if (chatInfo is ChatInfo.Direct) chatInfo.contact.uiThemes?.preferredMode(!currentColors.colors.isLight) else if (chatInfo is ChatInfo.Group) chatInfo.groupInfo.uiThemes?.preferredMode(!currentColors.colors.isLight) else null }
   val overrides = if (perChatTheme != null) ThemeManager.currentColors(null, perChatTheme, chatModel.currentUser.value?.uiThemes, appPrefs.themeOverrides.get()) else null
   CompositionLocalProvider(LocalChatLayout provides layout, LocalBubbleLayout provides (layout != ChatLayoutMode.Terminal)) {
-    SimpleXThemeOverride(overrides ?: CurrentColors.collectAsState().value) {
+    SimpleXThemeOverride(overrides ?: currentColors) {
       ColumnWithScrollBar {
         AppBarTitle(generalGetString(if (item.localNote) MR.strings.saved_message_title else if (item.chatDir.sent) MR.strings.sent_message else MR.strings.received_message))
         content()
