@@ -1,5 +1,6 @@
 package chat.simplex.common.views.usersettings
 
+import LocalCardScreen
 import SectionBottomSpacer
 import itemHPadding
 import SectionItemView
@@ -486,6 +487,7 @@ private fun runAuth(title: String, desc: String, onFinish: (success: Boolean) ->
 @Composable
 fun PreviewSettingsLayout() {
   SimpleXTheme {
+    CompositionLocalProvider(LocalCardScreen provides true) {
     SettingsLayout(
       stopped = false,
       encrypted = false,
@@ -499,5 +501,6 @@ fun PreviewSettingsLayout() {
       withAuth = { _, _, _ -> },
       versionInfo = "7.1" to 172,
     )
+    }
   }
 }

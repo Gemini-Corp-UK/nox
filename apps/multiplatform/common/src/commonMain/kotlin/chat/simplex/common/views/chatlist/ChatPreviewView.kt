@@ -93,7 +93,8 @@ fun ChatPreviewView(
       overflow = TextOverflow.Ellipsis,
       style = MaterialTheme.typography.h3,
       fontWeight = FontWeight.Bold,
-      color = color
+      fontSize = 20.sp,
+      color = if (color == Color.Unspecified) MaterialTheme.colors.onBackground else color
     )
   }
 
@@ -163,7 +164,8 @@ fun ChatPreviewView(
             overflow = TextOverflow.Ellipsis,
             style = MaterialTheme.typography.h3,
             fontWeight = FontWeight.Bold,
-            color = color
+            fontSize = 20.sp,
+            color = if (color == Color.Unspecified) MaterialTheme.colors.onBackground else color
           )
         }
       }
@@ -620,7 +622,7 @@ private fun ChatPreviewBadge(color: Color, outline: Boolean = false, content: @C
   Box(
     Modifier
       .then(if (outline) Modifier.drawBehind { drawOutline(CircleShape.createOutline(size, layoutDirection, this), color, style = Stroke(1.dp.toPx())) } else Modifier.background(color, CircleShape))
-      .sizeIn(minWidth = 20.sp.toDp(), minHeight = 20.sp.toDp())
+      .sizeIn(minWidth = 24.sp.toDp(), minHeight = 24.sp.toDp())
       .padding(horizontal = 4.sp.toDp()),
     contentAlignment = Alignment.Center
   ) {

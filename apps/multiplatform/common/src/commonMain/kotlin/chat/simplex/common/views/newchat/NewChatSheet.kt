@@ -9,6 +9,7 @@ import androidx.compose.foundation.*
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.*
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.ui.draw.clip
 import androidx.compose.material.*
 import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveable
@@ -186,15 +187,10 @@ private fun ModalData.NewChatSheetLayout(
     derivedStateOf { filterContactTypes(chatModel.chats.value, deletedContactTypes) }
   }
 
-  val actionButtonsOriginal = listOf(
+  val secondaryActions = listOf(
     Triple(
       painterResource(MR.images.ic_add_link),
-      stringResource(MR.strings.create_1_time_link),
-      addContact,
-    ),
-    Triple(
-      painterResource(MR.images.ic_qr_code),
-      if (appPlatform.isAndroid) stringResource(MR.strings.scan_paste_link) else stringResource(MR.strings.paste_link),
+      stringResource(MR.strings.paste_link),
       scanPaste,
     ),
     Triple(
@@ -210,12 +206,16 @@ private fun ModalData.NewChatSheetLayout(
   )
 
   @Composable
-  fun DeletedChatsItem(actionButtons: List<Triple<Painter, String, () -> Unit>>) {
+  fun DeletedChatsItem(actionButtons: List<Triple<Painter, String, () -> Unit>>, showLead: Boolean = true) {
     if (searchText.value.text.isEmpty()) {
       Spacer(Modifier.padding(bottom = 27.dp))
     }
 
     if (searchText.value.text.isEmpty()) {
+      if (showLead) {
+        CircleAddToCircleLead(scanPaste = scanPaste, addContact = addContact)
+        Spacer(Modifier.height(DEFAULT_PADDING_HALF))
+      }
       Row {
         SectionView {
           actionButtons.map {
@@ -329,7 +329,7 @@ private fun ModalData.NewChatSheetLayout(
         }
       }
       item {
-        DeletedChatsItem(actionButtonsOriginal.asReversed())
+        DeletedChatsItem(secondaryActions, showLead = false)
       }
       item {
         if (filteredContactChats.isNotEmpty() && searchText.value.text.isEmpty()) {
@@ -349,6 +349,14 @@ private fun ModalData.NewChatSheetLayout(
         }
         ContactListNavLinkView(chat, nextChatSelected, showDeletedChatIcon = true)
       }
+      item {
+        if (searchText.value.text.isEmpty()) {
+          Spacer(Modifier.height(DEFAULT_PADDING))
+          CircleHeaderLockup()
+          Spacer(Modifier.height(DEFAULT_PADDING_HALF))
+          CircleAddToCircleLead(scanPaste = scanPaste, addContact = addContact)
+        }
+      }
       if (appPlatform.isAndroid) {
         item {
           Spacer(Modifier.windowInsetsTopHeight(WindowInsets.statusBars))
@@ -366,12 +374,17 @@ private fun ModalData.NewChatSheetLayout(
       reverseLayout = false
     ) {
       item {
-        Box(Modifier.padding(top = blankSpaceSize)) {
+        Column(Modifier.padding(top = blankSpaceSize).fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally) {
+          CircleHeaderLockup(Modifier.padding(horizontal = DEFAULT_PADDING, vertical = 4.dp))
           AppBarTitle(
             stringResource(MR.strings.new_chat),
             hostDevice(rh?.remoteHostId),
-            bottomPadding = DEFAULT_PADDING
+            bottomPadding = DEFAULT_PADDING_HALF
           )
+          if (searchText.value.text.isEmpty()) {
+            CircleAddToCircleLead(scanPaste = scanPaste, addContact = addContact)
+            Spacer(Modifier.height(DEFAULT_PADDING))
+          }
         }
       }
       stickyHeader {
@@ -419,7 +432,7 @@ private fun ModalData.NewChatSheetLayout(
         }
       }
       item {
-        DeletedChatsItem(actionButtonsOriginal)
+        DeletedChatsItem(secondaryActions, showLead = false)
       }
       item {
         if (filteredContactChats.isNotEmpty() && searchText.value.text.isEmpty()) {
@@ -454,6 +467,75 @@ private fun ModalData.NewChatSheetLayout(
       NonOneHandLazyColumn()
       NavigationBarBackground(oneHandUI.value, true)
     }
+  }
+}
+
+@Composable
+private fun CircleAddToCircleLead(
+  scanPaste: () -> Unit,
+  addContact: () -> Unit,
+) {
+  Column(
+    Modifier
+      .fillMaxWidth()
+      .padding(horizontal = 16.dp),
+    horizontalAlignment = Alignment.CenterHorizontally
+  ) {
+    CircleMark(size = 108.dp)
+    Spacer(Modifier.height(12.dp))
+    Text(
+      stringResource(MR.strings.circle_connect_someone),
+      color = MaterialTheme.colors.onBackground,
+      fontWeight = FontWeight.SemiBold,
+      fontSize = 20.sp,
+      textAlign = TextAlign.Center,
+      modifier = Modifier.padding(horizontal = 24.dp)
+    )
+    Spacer(Modifier.height(20.dp))
+    CircleAddActionCard(
+      icon = painterResource(MR.images.ic_qr_code_scanner),
+      text = stringResource(MR.strings.scan_QR_code),
+      click = scanPaste,
+    )
+    Spacer(Modifier.height(12.dp))
+    CircleAddActionCard(
+      icon = painterResource(MR.images.ic_qr_code),
+      text = stringResource(MR.strings.circle_show_my_code),
+      click = addContact,
+    )
+  }
+}
+
+@Composable
+private fun CircleAddActionCard(
+  icon: Painter,
+  text: String,
+  click: () -> Unit,
+) {
+  Row(
+    Modifier
+      .fillMaxWidth()
+      .clip(RoundedCornerShape(20.dp))
+      .background(sectionCardColor())
+      .clickable(onClick = click)
+      .padding(horizontal = 18.dp, vertical = 18.dp),
+    verticalAlignment = Alignment.CenterVertically
+  ) {
+    Icon(icon, text, Modifier.size(28.dp), tint = MaterialTheme.colors.onBackground)
+    Spacer(Modifier.width(14.dp))
+    Text(
+      text,
+      Modifier.weight(1f),
+      color = MaterialTheme.colors.onBackground,
+      fontWeight = FontWeight.SemiBold,
+      fontSize = 18.sp,
+    )
+    Icon(
+      painterResource(MR.images.ic_chevron_right),
+      null,
+      Modifier.size(20.dp),
+      tint = MaterialTheme.colors.secondary
+    )
   }
 }
 
@@ -877,6 +959,8 @@ fun ActionButton(
 @Composable
 internal fun PreviewNewChatSheet() {
   SimpleXTheme {
-    ModalData().NewChatSheet(rh = null, close = {})
+    ModalView({}, showClose = true, showAppBar = true) {
+      ModalData().NewChatSheet(rh = null, close = {})
+    }
   }
 }

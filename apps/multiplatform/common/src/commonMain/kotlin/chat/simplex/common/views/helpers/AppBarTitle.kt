@@ -55,7 +55,7 @@ fun AppBarTitle(
         },
       overflow = TextOverflow.Ellipsis,
       style = MaterialTheme.typography.h1.copy(brush = brush, lineHeight = lineHeight),
-      color = MaterialTheme.colors.primaryVariant,
+      color = titleColor,
       textAlign = textAlign
     )
     if (hostDevice != null) {

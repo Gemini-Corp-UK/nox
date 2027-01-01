@@ -63,11 +63,12 @@ fun CircleLockup(
   showTagline: Boolean = true,
   wordmarkColor: Color = if (isInDarkTheme()) CircleCream else CircleNavy,
   taglineColor: Color = CircleBlue,
+  wordmarkSize: androidx.compose.ui.unit.TextUnit = 42.sp,
 ) {
   Column(modifier, horizontalAlignment = Alignment.CenterHorizontally) {
     CircleMark(size = markSize)
     Spacer(Modifier.height(12.dp))
-    CircleWordmark(color = wordmarkColor)
+    CircleWordmark(color = wordmarkColor, fontSize = wordmarkSize)
     if (showTagline) {
       Spacer(Modifier.height(6.dp))
       Text(

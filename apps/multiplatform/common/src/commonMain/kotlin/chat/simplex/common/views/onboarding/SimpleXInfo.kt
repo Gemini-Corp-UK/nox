@@ -136,10 +136,11 @@ private fun NoxWelcomeContent(
     ) {
       Spacer(Modifier.weight(1f))
       CircleLockup(
-        markSize = 148.dp,
+        markSize = 176.dp,
         showTagline = true,
         wordmarkColor = MaterialTheme.colors.onBackground,
         taglineColor = CircleBlue,
+        wordmarkSize = 48.sp,
       )
       if (!onboarding) {
         Text(
@@ -152,6 +153,7 @@ private fun NoxWelcomeContent(
       if (showActions && onboardingStage != null) {
         Column(
           Modifier
+            .fillMaxWidth()
             .widthIn(max = if (appPlatform.isAndroid) 450.dp else 1000.dp)
             .padding(bottom = DEFAULT_PADDING * 2),
           horizontalAlignment = Alignment.CenterHorizontally
@@ -199,7 +201,7 @@ fun OnboardingActionButton(
       }
     },
     modifier = modifier,
-    shape = RoundedCornerShape(22.dp),
+    shape = RoundedCornerShape(28.dp),
     enabled = enabled,
     contentPadding = PaddingValues(horizontal = if (icon == null) DEFAULT_PADDING * 2 else DEFAULT_PADDING * 1.5f, vertical = 22.dp),
     colors = ButtonDefaults.buttonColors(
@@ -304,5 +306,44 @@ fun PreviewSimpleXInfo() {
       user = null,
       onboardingStage = null
     )
+  }
+}
+
+@Preview
+@Composable
+fun PreviewCircleWelcome() {
+  SimpleXTheme {
+    SimpleXThemeOverride(ThemeManager.ActiveTheme("Circle", DefaultTheme.LIGHT, LightColorPalette, LightColorPaletteApp)) {
+      Box(
+        Modifier
+          .fillMaxSize()
+          .background(CircleCream)
+      ) {
+        Column(
+          Modifier
+            .fillMaxSize()
+            .padding(horizontal = DEFAULT_ONBOARDING_HORIZONTAL_PADDING),
+          horizontalAlignment = Alignment.CenterHorizontally
+        ) {
+          Spacer(Modifier.weight(1f))
+          CircleLockup(
+            markSize = 176.dp,
+            showTagline = true,
+            wordmarkColor = CircleNavy,
+            taglineColor = CircleBlue,
+            wordmarkSize = 48.sp,
+          )
+          Spacer(Modifier.weight(1f))
+          OnboardingActionButton(
+            Modifier
+              .fillMaxWidth()
+              .padding(bottom = DEFAULT_PADDING * 2),
+            labelId = MR.strings.get_started,
+            onboarding = null,
+            onclick = {},
+          )
+        }
+      }
+    }
   }
 }

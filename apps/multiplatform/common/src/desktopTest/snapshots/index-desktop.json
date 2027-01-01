@@ -1,0 +1,3538 @@
+[
+    {
+        "scene": "TerminalView.PreviewTerminalLayout",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "TerminalView.PreviewTerminalLayout-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "IncomingCallAlertView.PreviewIncomingCallAlertLayout",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "IncomingCallAlertView.PreviewIncomingCallAlertLayout-light-font-100.png",
+        "width": 402,
+        "height": 134
+    },
+    {
+        "scene": "ChatInfoView.PreviewChatInfoLayout",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "ChatInfoView.PreviewChatInfoLayout-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChatInfoView.PreviewDeleteContactDialogNotify",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "ChatInfoView.PreviewDeleteContactDialogNotify-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChatInfoView.PreviewDeleteContactDialogAsk",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "ChatInfoView.PreviewDeleteContactDialogAsk-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChatInfoView.PreviewDeleteContactKeepConversationDialog",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "ChatInfoView.PreviewDeleteContactKeepConversationDialog-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChatInfoView.PreviewContactArchivedAlert",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "ChatInfoView.PreviewContactArchivedAlert-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChatInfoView.PreviewDeletedContactArchivedAlert",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "ChatInfoView.PreviewDeletedContactArchivedAlert-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChatInfoView.PreviewContactDeletedFromArchiveAlert",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "ChatInfoView.PreviewContactDeletedFromArchiveAlert-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChatInfoView.PreviewChatInfoLayoutDeleteAndBan",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "ChatInfoView.PreviewChatInfoLayoutDeleteAndBan-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChatInfoView.PreviewDeleteAndBanContactDialog",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "ChatInfoView.PreviewDeleteAndBanContactDialog-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChatInfoView.PreviewDeleteAndBanKeepConversationDialog",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "ChatInfoView.PreviewDeleteAndBanKeepConversationDialog-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChatInfoView.PreviewDeleteAndBanContactForeverDialog",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "ChatInfoView.PreviewDeleteAndBanContactForeverDialog-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChatItemInfoView.PreviewChatItemInfoViewHighPriority",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "ChatItemInfoView.PreviewChatItemInfoViewHighPriority-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChatView.PreviewChatLayout",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "ChatView.PreviewChatLayout-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChatView.PreviewCircleChat",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "ChatView.PreviewCircleChat-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChatView.PreviewGroupChatLayout",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "ChatView.PreviewGroupChatLayout-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChatView.PreviewGroupChatLayoutTerminal",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "ChatView.PreviewGroupChatLayoutTerminal-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChatView.PreviewGroupChatLayoutTerminal",
+        "theme": "light",
+        "fontScale": 1.4,
+        "file": "ChatView.PreviewGroupChatLayoutTerminal-light-font-140.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChatView.PreviewGroupChatLayoutTerminal",
+        "theme": "light",
+        "fontScale": 1.5,
+        "file": "ChatView.PreviewGroupChatLayoutTerminal-light-font-150.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChatView.PreviewGroupChatLayoutTerminalMedia",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "ChatView.PreviewGroupChatLayoutTerminalMedia-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChatView.PreviewGroupChatLayoutTerminalMedia",
+        "theme": "light",
+        "fontScale": 1.4,
+        "file": "ChatView.PreviewGroupChatLayoutTerminalMedia-light-font-140.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChatView.PreviewGroupChatLayoutTerminalMedia",
+        "theme": "light",
+        "fontScale": 1.5,
+        "file": "ChatView.PreviewGroupChatLayoutTerminalMedia-light-font-150.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChatView.PreviewGroupChatLayoutHiddenItems",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "ChatView.PreviewGroupChatLayoutHiddenItems-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChatView.PreviewGroupChatLayoutTerminalHiddenItems",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "ChatView.PreviewGroupChatLayoutTerminalHiddenItems-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChatView.PreviewGroupChatLayoutTerminalDefects",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "ChatView.PreviewGroupChatLayoutTerminalDefects-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChatView.PreviewGroupChatLayoutTerminalDefects",
+        "theme": "light",
+        "fontScale": 1.4,
+        "file": "ChatView.PreviewGroupChatLayoutTerminalDefects-light-font-140.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChatView.PreviewGroupChatLayoutTerminalDefects",
+        "theme": "light",
+        "fontScale": 1.5,
+        "file": "ChatView.PreviewGroupChatLayoutTerminalDefects-light-font-150.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChatView.PreviewGroupChatLayoutBanner",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "ChatView.PreviewGroupChatLayoutBanner-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChatView.PreviewGroupChatLayoutTerminalSession",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "ChatView.PreviewGroupChatLayoutTerminalSession-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChatView.PreviewUnreadScrollButtons",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "ChatView.PreviewUnreadScrollButtons-light-font-100.png",
+        "width": 402,
+        "height": 88
+    },
+    {
+        "scene": "ComposeFileView.PreviewComposeFileView",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "ComposeFileView.PreviewComposeFileView-light-font-100.png",
+        "width": 402,
+        "height": 60
+    },
+    {
+        "scene": "ComposeVoiceView.PreviewComposeAudioView",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "ComposeVoiceView.PreviewComposeAudioView-light-font-100.png",
+        "width": 402,
+        "height": 60
+    },
+    {
+        "scene": "ContextItemView.PreviewContextItemView",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "ContextItemView.PreviewContextItemView-light-font-100.png",
+        "width": 402,
+        "height": 48
+    },
+    {
+        "scene": "SendMsgView.PreviewSendMsgView",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "SendMsgView.PreviewSendMsgView-light-font-100.png",
+        "width": 402,
+        "height": 61
+    },
+    {
+        "scene": "SendMsgView.PreviewSendMsgViewEditing",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "SendMsgView.PreviewSendMsgViewEditing-light-font-100.png",
+        "width": 402,
+        "height": 85
+    },
+    {
+        "scene": "SendMsgView.PreviewSendMsgViewInProgress",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "SendMsgView.PreviewSendMsgViewInProgress-light-font-100.png",
+        "width": 402,
+        "height": 61
+    },
+    {
+        "scene": "AddGroupMembersView.PreviewAddGroupMembersLayout",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "AddGroupMembersView.PreviewAddGroupMembersLayout-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "GroupChatInfoView.PreviewGroupChatInfoLayout",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "GroupChatInfoView.PreviewGroupChatInfoLayout-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "GroupChatInfoView.PreviewDeleteGroupDialog",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "GroupChatInfoView.PreviewDeleteGroupDialog-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "GroupChatInfoView.PreviewDeleteGroupKeepConversationDialog",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "GroupChatInfoView.PreviewDeleteGroupKeepConversationDialog-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "GroupChatInfoView.PreviewDeleteChannelDialog",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "GroupChatInfoView.PreviewDeleteChannelDialog-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "GroupChatInfoView.PreviewDeleteChannelKeepConversationDialog",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "GroupChatInfoView.PreviewDeleteChannelKeepConversationDialog-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "GroupChatInfoView.PreviewDeleteBusinessChatDialog",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "GroupChatInfoView.PreviewDeleteBusinessChatDialog-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "GroupChatInfoView.PreviewDeleteBusinessChatKeepConversationDialog",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "GroupChatInfoView.PreviewDeleteBusinessChatKeepConversationDialog-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "GroupChatInfoView.PreviewBusinessChatInfoLayout",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "GroupChatInfoView.PreviewBusinessChatInfoLayout-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "GroupChatInfoView.PreviewDeleteAndBanCustomerDialog",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "GroupChatInfoView.PreviewDeleteAndBanCustomerDialog-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "GroupChatInfoView.PreviewCantBanCustomerAlert",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "GroupChatInfoView.PreviewCantBanCustomerAlert-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "GroupChatInfoView.PreviewRemoveMembersPreviousVersion",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "GroupChatInfoView.PreviewRemoveMembersPreviousVersion-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "GroupChatInfoView.PreviewMemberMenuOwner",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "GroupChatInfoView.PreviewMemberMenuOwner-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "GroupChatInfoView.PreviewBannedMemberMenuOwner",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "GroupChatInfoView.PreviewBannedMemberMenuOwner-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "GroupChatInfoView.PreviewMemberMenuMember",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "GroupChatInfoView.PreviewMemberMenuMember-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "GroupMemberInfoView.PreviewGroupMemberInfoLayout",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "GroupMemberInfoView.PreviewGroupMemberInfoLayout-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "GroupMemberInfoView.PreviewBanMemberDialog",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "GroupMemberInfoView.PreviewBanMemberDialog-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "GroupMemberInfoView.PreviewBanMemberDialogModerator",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "GroupMemberInfoView.PreviewBanMemberDialogModerator-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "GroupMemberInfoView.PreviewBanMembersDialog",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "GroupMemberInfoView.PreviewBanMembersDialog-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "GroupMemberInfoView.PreviewBanMembersDialogPreviousVersion",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "GroupMemberInfoView.PreviewBanMembersDialogPreviousVersion-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "GroupMemberInfoView.PreviewRemoveBannedMemberDialog",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "GroupMemberInfoView.PreviewRemoveBannedMemberDialog-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "GroupMemberInfoView.PreviewRemoveBannedMembersDialog",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "GroupMemberInfoView.PreviewRemoveBannedMembersDialog-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "GroupMemberInfoView.PreviewRemoveForeverDialog",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "GroupMemberInfoView.PreviewRemoveForeverDialog-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "GroupMemberInfoView.PreviewLiftBanAlert",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "GroupMemberInfoView.PreviewLiftBanAlert-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "GroupMemberInfoView.PreviewLiftBanMembersAlert",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "GroupMemberInfoView.PreviewLiftBanMembersAlert-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "GroupMemberInfoView.PreviewHideMessagesAlert",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "GroupMemberInfoView.PreviewHideMessagesAlert-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "GroupMemberInfoView.PreviewShowMessagesAlert",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "GroupMemberInfoView.PreviewShowMessagesAlert-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "GroupMemberInfoView.PreviewBanSubscriberDialog",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "GroupMemberInfoView.PreviewBanSubscriberDialog-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "GroupMemberInfoView.PreviewBanSubscriberDialogModerator",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "GroupMemberInfoView.PreviewBanSubscriberDialogModerator-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "GroupMemberInfoView.PreviewRemoveBannedSubscriberDialog",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "GroupMemberInfoView.PreviewRemoveBannedSubscriberDialog-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "GroupMemberInfoView.PreviewRemoveSubscriberForeverDialog",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "GroupMemberInfoView.PreviewRemoveSubscriberForeverDialog-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "GroupMemberInfoView.PreviewLiftBanSubscriberAlert",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "GroupMemberInfoView.PreviewLiftBanSubscriberAlert-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "GroupMemberInfoView.PreviewPeerTypePlaceholders",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "GroupMemberInfoView.PreviewPeerTypePlaceholders-light-font-100.png",
+        "width": 402,
+        "height": 148
+    },
+    {
+        "scene": "CIEventView.CIEventViewPreview",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "CIEventView.CIEventViewPreview-light-font-100.png",
+        "width": 402,
+        "height": 33
+    },
+    {
+        "scene": "CIEventView.CIEventViewPreview",
+        "theme": "light",
+        "fontScale": 1.4,
+        "file": "CIEventView.CIEventViewPreview-light-font-140.png",
+        "width": 402,
+        "height": 41
+    },
+    {
+        "scene": "CIEventView.CIEventViewPreview",
+        "theme": "light",
+        "fontScale": 1.5,
+        "file": "CIEventView.CIEventViewPreview-light-font-150.png",
+        "width": 402,
+        "height": 43
+    },
+    {
+        "scene": "CIGroupInvitationView.PendingCIGroupInvitationViewPreview",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "CIGroupInvitationView.PendingCIGroupInvitationViewPreview-light-font-100.png",
+        "width": 402,
+        "height": 130
+    },
+    {
+        "scene": "CIGroupInvitationView.PendingCIGroupInvitationViewPreview",
+        "theme": "light",
+        "fontScale": 1.4,
+        "file": "CIGroupInvitationView.PendingCIGroupInvitationViewPreview-light-font-140.png",
+        "width": 402,
+        "height": 150
+    },
+    {
+        "scene": "CIGroupInvitationView.PendingCIGroupInvitationViewPreview",
+        "theme": "light",
+        "fontScale": 1.5,
+        "file": "CIGroupInvitationView.PendingCIGroupInvitationViewPreview-light-font-150.png",
+        "width": 402,
+        "height": 186
+    },
+    {
+        "scene": "CIGroupInvitationView.CIGroupInvitationViewAcceptedPreview",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "CIGroupInvitationView.CIGroupInvitationViewAcceptedPreview-light-font-100.png",
+        "width": 402,
+        "height": 109
+    },
+    {
+        "scene": "CIGroupInvitationView.CIGroupInvitationViewAcceptedPreview",
+        "theme": "light",
+        "fontScale": 1.4,
+        "file": "CIGroupInvitationView.CIGroupInvitationViewAcceptedPreview-light-font-140.png",
+        "width": 402,
+        "height": 146
+    },
+    {
+        "scene": "CIGroupInvitationView.CIGroupInvitationViewAcceptedPreview",
+        "theme": "light",
+        "fontScale": 1.5,
+        "file": "CIGroupInvitationView.CIGroupInvitationViewAcceptedPreview-light-font-150.png",
+        "width": 402,
+        "height": 155
+    },
+    {
+        "scene": "CIGroupInvitationView.CIGroupInvitationViewLongNamePreview",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "CIGroupInvitationView.CIGroupInvitationViewLongNamePreview-light-font-100.png",
+        "width": 402,
+        "height": 141
+    },
+    {
+        "scene": "CIGroupInvitationView.CIGroupInvitationViewLongNamePreview",
+        "theme": "light",
+        "fontScale": 1.4,
+        "file": "CIGroupInvitationView.CIGroupInvitationViewLongNamePreview-light-font-140.png",
+        "width": 402,
+        "height": 180
+    },
+    {
+        "scene": "CIGroupInvitationView.CIGroupInvitationViewLongNamePreview",
+        "theme": "light",
+        "fontScale": 1.5,
+        "file": "CIGroupInvitationView.CIGroupInvitationViewLongNamePreview-light-font-150.png",
+        "width": 402,
+        "height": 192
+    },
+    {
+        "scene": "CIMetaView.PreviewCIMetaView",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "CIMetaView.PreviewCIMetaView-light-font-100.png",
+        "width": 402,
+        "height": 16
+    },
+    {
+        "scene": "CIMetaView.PreviewCIMetaView",
+        "theme": "light",
+        "fontScale": 1.4,
+        "file": "CIMetaView.PreviewCIMetaView-light-font-140.png",
+        "width": 402,
+        "height": 22
+    },
+    {
+        "scene": "CIMetaView.PreviewCIMetaView",
+        "theme": "light",
+        "fontScale": 1.5,
+        "file": "CIMetaView.PreviewCIMetaView-light-font-150.png",
+        "width": 402,
+        "height": 23
+    },
+    {
+        "scene": "CIMetaView.PreviewCIMetaViewUnread",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "CIMetaView.PreviewCIMetaViewUnread-light-font-100.png",
+        "width": 402,
+        "height": 16
+    },
+    {
+        "scene": "CIMetaView.PreviewCIMetaViewUnread",
+        "theme": "light",
+        "fontScale": 1.4,
+        "file": "CIMetaView.PreviewCIMetaViewUnread-light-font-140.png",
+        "width": 402,
+        "height": 22
+    },
+    {
+        "scene": "CIMetaView.PreviewCIMetaViewUnread",
+        "theme": "light",
+        "fontScale": 1.5,
+        "file": "CIMetaView.PreviewCIMetaViewUnread-light-font-150.png",
+        "width": 402,
+        "height": 23
+    },
+    {
+        "scene": "CIMetaView.PreviewCIMetaViewSendFailed",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "CIMetaView.PreviewCIMetaViewSendFailed-light-font-100.png",
+        "width": 402,
+        "height": 16
+    },
+    {
+        "scene": "CIMetaView.PreviewCIMetaViewSendFailed",
+        "theme": "light",
+        "fontScale": 1.4,
+        "file": "CIMetaView.PreviewCIMetaViewSendFailed-light-font-140.png",
+        "width": 402,
+        "height": 22
+    },
+    {
+        "scene": "CIMetaView.PreviewCIMetaViewSendFailed",
+        "theme": "light",
+        "fontScale": 1.5,
+        "file": "CIMetaView.PreviewCIMetaViewSendFailed-light-font-150.png",
+        "width": 402,
+        "height": 23
+    },
+    {
+        "scene": "CIMetaView.PreviewCIMetaViewSendNoAuth",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "CIMetaView.PreviewCIMetaViewSendNoAuth-light-font-100.png",
+        "width": 402,
+        "height": 16
+    },
+    {
+        "scene": "CIMetaView.PreviewCIMetaViewSendNoAuth",
+        "theme": "light",
+        "fontScale": 1.4,
+        "file": "CIMetaView.PreviewCIMetaViewSendNoAuth-light-font-140.png",
+        "width": 402,
+        "height": 22
+    },
+    {
+        "scene": "CIMetaView.PreviewCIMetaViewSendNoAuth",
+        "theme": "light",
+        "fontScale": 1.5,
+        "file": "CIMetaView.PreviewCIMetaViewSendNoAuth-light-font-150.png",
+        "width": 402,
+        "height": 23
+    },
+    {
+        "scene": "CIMetaView.PreviewCIMetaViewSendSent",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "CIMetaView.PreviewCIMetaViewSendSent-light-font-100.png",
+        "width": 402,
+        "height": 17
+    },
+    {
+        "scene": "CIMetaView.PreviewCIMetaViewSendSent",
+        "theme": "light",
+        "fontScale": 1.4,
+        "file": "CIMetaView.PreviewCIMetaViewSendSent-light-font-140.png",
+        "width": 402,
+        "height": 22
+    },
+    {
+        "scene": "CIMetaView.PreviewCIMetaViewSendSent",
+        "theme": "light",
+        "fontScale": 1.5,
+        "file": "CIMetaView.PreviewCIMetaViewSendSent-light-font-150.png",
+        "width": 402,
+        "height": 23
+    },
+    {
+        "scene": "CIMetaView.PreviewCIMetaViewEdited",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "CIMetaView.PreviewCIMetaViewEdited-light-font-100.png",
+        "width": 402,
+        "height": 16
+    },
+    {
+        "scene": "CIMetaView.PreviewCIMetaViewEdited",
+        "theme": "light",
+        "fontScale": 1.4,
+        "file": "CIMetaView.PreviewCIMetaViewEdited-light-font-140.png",
+        "width": 402,
+        "height": 22
+    },
+    {
+        "scene": "CIMetaView.PreviewCIMetaViewEdited",
+        "theme": "light",
+        "fontScale": 1.5,
+        "file": "CIMetaView.PreviewCIMetaViewEdited-light-font-150.png",
+        "width": 402,
+        "height": 23
+    },
+    {
+        "scene": "CIMetaView.PreviewCIMetaViewEditedUnread",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "CIMetaView.PreviewCIMetaViewEditedUnread-light-font-100.png",
+        "width": 402,
+        "height": 16
+    },
+    {
+        "scene": "CIMetaView.PreviewCIMetaViewEditedUnread",
+        "theme": "light",
+        "fontScale": 1.4,
+        "file": "CIMetaView.PreviewCIMetaViewEditedUnread-light-font-140.png",
+        "width": 402,
+        "height": 22
+    },
+    {
+        "scene": "CIMetaView.PreviewCIMetaViewEditedUnread",
+        "theme": "light",
+        "fontScale": 1.5,
+        "file": "CIMetaView.PreviewCIMetaViewEditedUnread-light-font-150.png",
+        "width": 402,
+        "height": 23
+    },
+    {
+        "scene": "CIMetaView.PreviewCIMetaViewEditedSent",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "CIMetaView.PreviewCIMetaViewEditedSent-light-font-100.png",
+        "width": 402,
+        "height": 17
+    },
+    {
+        "scene": "CIMetaView.PreviewCIMetaViewEditedSent",
+        "theme": "light",
+        "fontScale": 1.4,
+        "file": "CIMetaView.PreviewCIMetaViewEditedSent-light-font-140.png",
+        "width": 402,
+        "height": 22
+    },
+    {
+        "scene": "CIMetaView.PreviewCIMetaViewEditedSent",
+        "theme": "light",
+        "fontScale": 1.5,
+        "file": "CIMetaView.PreviewCIMetaViewEditedSent-light-font-150.png",
+        "width": 402,
+        "height": 23
+    },
+    {
+        "scene": "CIMetaView.PreviewCIMetaViewDeletedContent",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "CIMetaView.PreviewCIMetaViewDeletedContent-light-font-100.png",
+        "width": 402,
+        "height": 16
+    },
+    {
+        "scene": "CIMetaView.PreviewCIMetaViewDeletedContent",
+        "theme": "light",
+        "fontScale": 1.4,
+        "file": "CIMetaView.PreviewCIMetaViewDeletedContent-light-font-140.png",
+        "width": 402,
+        "height": 22
+    },
+    {
+        "scene": "CIMetaView.PreviewCIMetaViewDeletedContent",
+        "theme": "light",
+        "fontScale": 1.5,
+        "file": "CIMetaView.PreviewCIMetaViewDeletedContent-light-font-150.png",
+        "width": 402,
+        "height": 23
+    },
+    {
+        "scene": "CIVoiceView.PreviewVoiceMessages",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "CIVoiceView.PreviewVoiceMessages-light-font-100.png",
+        "width": 402,
+        "height": 570
+    },
+    {
+        "scene": "CIVoiceView.PreviewVoiceMessages",
+        "theme": "light",
+        "fontScale": 1.4,
+        "file": "CIVoiceView.PreviewVoiceMessages-light-font-140.png",
+        "width": 402,
+        "height": 772
+    },
+    {
+        "scene": "CIVoiceView.PreviewVoiceMessages",
+        "theme": "light",
+        "fontScale": 1.5,
+        "file": "CIVoiceView.PreviewVoiceMessages-light-font-150.png",
+        "width": 402,
+        "height": 826
+    },
+    {
+        "scene": "CIVoiceView.PreviewVoiceMessagesFramedAndSmall",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "CIVoiceView.PreviewVoiceMessagesFramedAndSmall-light-font-100.png",
+        "width": 402,
+        "height": 140
+    },
+    {
+        "scene": "CIVoiceView.PreviewVoiceMessagesFramedAndSmall",
+        "theme": "light",
+        "fontScale": 1.4,
+        "file": "CIVoiceView.PreviewVoiceMessagesFramedAndSmall-light-font-140.png",
+        "width": 402,
+        "height": 193
+    },
+    {
+        "scene": "CIVoiceView.PreviewVoiceMessagesFramedAndSmall",
+        "theme": "light",
+        "fontScale": 1.5,
+        "file": "CIVoiceView.PreviewVoiceMessagesFramedAndSmall-light-font-150.png",
+        "width": 402,
+        "height": 206
+    },
+    {
+        "scene": "CIVoiceView.PreviewFramedVoiceSpeed",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "CIVoiceView.PreviewFramedVoiceSpeed-light-font-100.png",
+        "width": 402,
+        "height": 556
+    },
+    {
+        "scene": "CIVoiceView.PreviewFramedVoiceSpeed",
+        "theme": "light",
+        "fontScale": 1.4,
+        "file": "CIVoiceView.PreviewFramedVoiceSpeed-light-font-140.png",
+        "width": 402,
+        "height": 722
+    },
+    {
+        "scene": "CIVoiceView.PreviewFramedVoiceSpeed",
+        "theme": "light",
+        "fontScale": 1.5,
+        "file": "CIVoiceView.PreviewFramedVoiceSpeed-light-font-150.png",
+        "width": 402,
+        "height": 764
+    },
+    {
+        "scene": "CIVoiceView.PreviewVoiceMessagesTerminal",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "CIVoiceView.PreviewVoiceMessagesTerminal-light-font-100.png",
+        "width": 402,
+        "height": 550
+    },
+    {
+        "scene": "CIVoiceView.PreviewVoiceMessagesTerminal",
+        "theme": "light",
+        "fontScale": 1.4,
+        "file": "CIVoiceView.PreviewVoiceMessagesTerminal-light-font-140.png",
+        "width": 402,
+        "height": 744
+    },
+    {
+        "scene": "CIVoiceView.PreviewVoiceMessagesTerminal",
+        "theme": "light",
+        "fontScale": 1.5,
+        "file": "CIVoiceView.PreviewVoiceMessagesTerminal-light-font-150.png",
+        "width": 402,
+        "height": 797
+    },
+    {
+        "scene": "CIVoiceView.PreviewVoiceMessagesTerminalShortTime",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "CIVoiceView.PreviewVoiceMessagesTerminalShortTime-light-font-100.png",
+        "width": 402,
+        "height": 248
+    },
+    {
+        "scene": "CIVoiceView.PreviewVoiceMessagesTerminalShortTime",
+        "theme": "light",
+        "fontScale": 1.4,
+        "file": "CIVoiceView.PreviewVoiceMessagesTerminalShortTime-light-font-140.png",
+        "width": 402,
+        "height": 336
+    },
+    {
+        "scene": "CIVoiceView.PreviewVoiceMessagesTerminalShortTime",
+        "theme": "light",
+        "fontScale": 1.5,
+        "file": "CIVoiceView.PreviewVoiceMessagesTerminalShortTime-light-font-150.png",
+        "width": 402,
+        "height": 360
+    },
+    {
+        "scene": "ChatItemView.PreviewChatItemView",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "ChatItemView.PreviewChatItemView-light-font-100.png",
+        "width": 402,
+        "height": 35
+    },
+    {
+        "scene": "ChatItemView.PreviewChatItemView",
+        "theme": "light",
+        "fontScale": 1.4,
+        "file": "ChatItemView.PreviewChatItemView-light-font-140.png",
+        "width": 402,
+        "height": 41
+    },
+    {
+        "scene": "ChatItemView.PreviewChatItemView",
+        "theme": "light",
+        "fontScale": 1.5,
+        "file": "ChatItemView.PreviewChatItemView-light-font-150.png",
+        "width": 402,
+        "height": 41
+    },
+    {
+        "scene": "ChatItemView.PreviewChatItemViewEmptyLines",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "ChatItemView.PreviewChatItemViewEmptyLines-light-font-100.png",
+        "width": 402,
+        "height": 320
+    },
+    {
+        "scene": "ChatItemView.PreviewChatItemViewEmptyLines",
+        "theme": "light",
+        "fontScale": 1.4,
+        "file": "ChatItemView.PreviewChatItemViewEmptyLines-light-font-140.png",
+        "width": 402,
+        "height": 450
+    },
+    {
+        "scene": "ChatItemView.PreviewChatItemViewEmptyLines",
+        "theme": "light",
+        "fontScale": 1.5,
+        "file": "ChatItemView.PreviewChatItemViewEmptyLines-light-font-150.png",
+        "width": 402,
+        "height": 476
+    },
+    {
+        "scene": "ChatItemView.PreviewChatItemViewEmptyLinesTerminal",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "ChatItemView.PreviewChatItemViewEmptyLinesTerminal-light-font-100.png",
+        "width": 402,
+        "height": 184
+    },
+    {
+        "scene": "ChatItemView.PreviewChatItemViewEmptyLinesTerminal",
+        "theme": "light",
+        "fontScale": 1.4,
+        "file": "ChatItemView.PreviewChatItemViewEmptyLinesTerminal-light-font-140.png",
+        "width": 402,
+        "height": 263
+    },
+    {
+        "scene": "ChatItemView.PreviewChatItemViewEmptyLinesTerminal",
+        "theme": "light",
+        "fontScale": 1.5,
+        "file": "ChatItemView.PreviewChatItemViewEmptyLinesTerminal-light-font-150.png",
+        "width": 402,
+        "height": 280
+    },
+    {
+        "scene": "ChatItemView.PreviewChatItemViewHighPriority",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "ChatItemView.PreviewChatItemViewHighPriority-light-font-100.png",
+        "width": 402,
+        "height": 396
+    },
+    {
+        "scene": "ChatItemView.PreviewChatItemViewHighPriority",
+        "theme": "light",
+        "fontScale": 1.4,
+        "file": "ChatItemView.PreviewChatItemViewHighPriority-light-font-140.png",
+        "width": 402,
+        "height": 504
+    },
+    {
+        "scene": "ChatItemView.PreviewChatItemViewHighPriority",
+        "theme": "light",
+        "fontScale": 1.5,
+        "file": "ChatItemView.PreviewChatItemViewHighPriority-light-font-150.png",
+        "width": 402,
+        "height": 520
+    },
+    {
+        "scene": "ChatItemView.PreviewChatItemViewLive",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "ChatItemView.PreviewChatItemViewLive-light-font-100.png",
+        "width": 402,
+        "height": 344
+    },
+    {
+        "scene": "ChatItemView.PreviewChatItemViewLive",
+        "theme": "light",
+        "fontScale": 1.4,
+        "file": "ChatItemView.PreviewChatItemViewLive-light-font-140.png",
+        "width": 402,
+        "height": 459
+    },
+    {
+        "scene": "ChatItemView.PreviewChatItemViewLive",
+        "theme": "light",
+        "fontScale": 1.5,
+        "file": "ChatItemView.PreviewChatItemViewLive-light-font-150.png",
+        "width": 402,
+        "height": 512
+    },
+    {
+        "scene": "ChatItemView.PreviewChatItemViewDeletedContent",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "ChatItemView.PreviewChatItemViewDeletedContent-light-font-100.png",
+        "width": 402,
+        "height": 34
+    },
+    {
+        "scene": "ChatItemView.PreviewChatItemViewDeletedContent",
+        "theme": "light",
+        "fontScale": 1.4,
+        "file": "ChatItemView.PreviewChatItemViewDeletedContent-light-font-140.png",
+        "width": 402,
+        "height": 38
+    },
+    {
+        "scene": "ChatItemView.PreviewChatItemViewDeletedContent",
+        "theme": "light",
+        "fontScale": 1.5,
+        "file": "ChatItemView.PreviewChatItemViewDeletedContent-light-font-150.png",
+        "width": 402,
+        "height": 39
+    },
+    {
+        "scene": "DeletedItemView.PreviewDeletedItemView",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "DeletedItemView.PreviewDeletedItemView-light-font-100.png",
+        "width": 402,
+        "height": 34
+    },
+    {
+        "scene": "DeletedItemView.PreviewDeletedItemView",
+        "theme": "light",
+        "fontScale": 1.4,
+        "file": "DeletedItemView.PreviewDeletedItemView-light-font-140.png",
+        "width": 402,
+        "height": 38
+    },
+    {
+        "scene": "DeletedItemView.PreviewDeletedItemView",
+        "theme": "light",
+        "fontScale": 1.5,
+        "file": "DeletedItemView.PreviewDeletedItemView-light-font-150.png",
+        "width": 402,
+        "height": 39
+    },
+    {
+        "scene": "IntegrityErrorItemView.IntegrityErrorItemViewPreview",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "IntegrityErrorItemView.IntegrityErrorItemViewPreview-light-font-100.png",
+        "width": 402,
+        "height": 34
+    },
+    {
+        "scene": "IntegrityErrorItemView.IntegrityErrorItemViewPreview",
+        "theme": "light",
+        "fontScale": 1.4,
+        "file": "IntegrityErrorItemView.IntegrityErrorItemViewPreview-light-font-140.png",
+        "width": 402,
+        "height": 38
+    },
+    {
+        "scene": "IntegrityErrorItemView.IntegrityErrorItemViewPreview",
+        "theme": "light",
+        "fontScale": 1.5,
+        "file": "IntegrityErrorItemView.IntegrityErrorItemViewPreview-light-font-150.png",
+        "width": 402,
+        "height": 39
+    },
+    {
+        "scene": "MarkedDeletedItemView.PreviewMarkedDeletedItemView",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "MarkedDeletedItemView.PreviewMarkedDeletedItemView-light-font-100.png",
+        "width": 402,
+        "height": 55
+    },
+    {
+        "scene": "MarkedDeletedItemView.PreviewMarkedDeletedItemView",
+        "theme": "light",
+        "fontScale": 1.4,
+        "file": "MarkedDeletedItemView.PreviewMarkedDeletedItemView-light-font-140.png",
+        "width": 402,
+        "height": 67
+    },
+    {
+        "scene": "MarkedDeletedItemView.PreviewMarkedDeletedItemView",
+        "theme": "light",
+        "fontScale": 1.5,
+        "file": "MarkedDeletedItemView.PreviewMarkedDeletedItemView-light-font-150.png",
+        "width": 402,
+        "height": 70
+    },
+    {
+        "scene": "MarkdownFileView.PreviewMarkdownFileView",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "MarkdownFileView.PreviewMarkdownFileView-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChatHelpView.PreviewChatHelpLayout",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "ChatHelpView.PreviewChatHelpLayout-light-font-100.png",
+        "width": 402,
+        "height": 764
+    },
+    {
+        "scene": "ChatListNavLinkView.PreviewChatListNavLinkDirect",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "ChatListNavLinkView.PreviewChatListNavLinkDirect-light-font-100.png",
+        "width": 402,
+        "height": 102
+    },
+    {
+        "scene": "ChatListNavLinkView.PreviewChatListNavLinkGroup",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "ChatListNavLinkView.PreviewChatListNavLinkGroup-light-font-100.png",
+        "width": 402,
+        "height": 102
+    },
+    {
+        "scene": "ChatListNavLinkView.PreviewChatListNavLinkContactRequest",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "ChatListNavLinkView.PreviewChatListNavLinkContactRequest-light-font-100.png",
+        "width": 402,
+        "height": 102
+    },
+    {
+        "scene": "ChatListNavLinkView.PreviewContactMenu",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "ChatListNavLinkView.PreviewContactMenu-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChatListNavLinkView.PreviewGroupMenu",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "ChatListNavLinkView.PreviewGroupMenu-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChatListNavLinkView.PreviewBusinessChatMenu",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "ChatListNavLinkView.PreviewBusinessChatMenu-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChatListNavLinkView.PreviewCircleMyCircle",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "ChatListNavLinkView.PreviewCircleMyCircle-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ContactListNavView.PreviewArchivedContactMenu",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "ContactListNavView.PreviewArchivedContactMenu-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChatListView.PreviewTagsView",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "ChatListView.PreviewTagsView-light-font-100.png",
+        "width": 402,
+        "height": 35
+    },
+    {
+        "scene": "ChatPreviewView.PreviewChatPreviewView",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "ChatPreviewView.PreviewChatPreviewView-light-font-100.png",
+        "width": 402,
+        "height": 72
+    },
+    {
+        "scene": "ChatPreviewView.PreviewChatPreviewViewPriority",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "ChatPreviewView.PreviewChatPreviewViewPriority-light-font-100.png",
+        "width": 402,
+        "height": 714
+    },
+    {
+        "scene": "TagListView.PreviewTagListView",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "TagListView.PreviewTagListView-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "DatabaseEncryptionView.PreviewDatabaseEncryptionLayout",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "DatabaseEncryptionView.PreviewDatabaseEncryptionLayout-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "DatabaseErrorView.PreviewChatInfoLayout",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "DatabaseErrorView.PreviewChatInfoLayout-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "DatabaseView.PreviewDatabaseLayout",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "DatabaseView.PreviewDatabaseLayout-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "DatabaseView.PreviewDatabaseManagementView",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "DatabaseView.PreviewDatabaseManagementView-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChatInfoImage.PreviewChatInfoImage",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "ChatInfoImage.PreviewChatInfoImage-light-font-100.png",
+        "width": 402,
+        "height": 55
+    },
+    {
+        "scene": "LinkPreviews.PreviewChatItemLinkView",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "LinkPreviews.PreviewChatItemLinkView-light-font-100.png",
+        "width": 402,
+        "height": 317
+    },
+    {
+        "scene": "LinkPreviews.PreviewComposeLinkView",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "LinkPreviews.PreviewComposeLinkView-light-font-100.png",
+        "width": 402,
+        "height": 68
+    },
+    {
+        "scene": "LinkPreviews.PreviewComposeLinkViewLoading",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "LinkPreviews.PreviewComposeLinkViewLoading-light-font-100.png",
+        "width": 402,
+        "height": 68
+    },
+    {
+        "scene": "SimpleButton.PreviewShareButton",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "SimpleButton.PreviewShareButton-light-font-100.png",
+        "width": 402,
+        "height": 52
+    },
+    {
+        "scene": "ConnectPlan.PreviewLinkNoticeAlertGroup",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "ConnectPlan.PreviewLinkNoticeAlertGroup-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ConnectPlan.PreviewLinkNoticeAlertContact",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "ConnectPlan.PreviewLinkNoticeAlertContact-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ContactConnectionInfoView.PreviewContactConnectionInfoView",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "ContactConnectionInfoView.PreviewContactConnectionInfoView-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "NewChatSheet.PreviewNewChatSheet",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "NewChatSheet.PreviewNewChatSheet-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "QRCode.PreviewQRCode",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "QRCode.PreviewQRCode-light-font-100.png",
+        "width": 402,
+        "height": 223
+    },
+    {
+        "scene": "HowItWorks.PreviewHowItWorks",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "HowItWorks.PreviewHowItWorks-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "SimpleXInfo.PreviewSimpleXInfo",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "SimpleXInfo.PreviewSimpleXInfo-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "SimpleXInfo.PreviewCircleWelcome",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "SimpleXInfo.PreviewCircleWelcome-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "WhatsNewView.PreviewWhatsNewView",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "WhatsNewView.PreviewWhatsNewView-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "WhatsNewView.PreviewWhatsNewViewNamesOpen",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "WhatsNewView.PreviewWhatsNewViewNamesOpen-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "SetNotificationsMode.PreviewSetNotificationsMode",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "SetNotificationsMode.PreviewSetNotificationsMode-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "BadgesHowLongView.PreviewPeriodCards",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "BadgesHowLongView.PreviewPeriodCards-light-font-100.png",
+        "width": 402,
+        "height": 185
+    },
+    {
+        "scene": "HelpView.PreviewHelpView",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "HelpView.PreviewHelpView-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "MarkdownHelpView.PreviewMarkdownHelpView",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "MarkdownHelpView.PreviewMarkdownHelpView-light-font-100.png",
+        "width": 402,
+        "height": 239
+    },
+    {
+        "scene": "SettingsView.PreviewSettingsLayout",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "SettingsView.PreviewSettingsLayout-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "PrivacySettings.PreviewPrivacySettingsView",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "PrivacySettings.PreviewPrivacySettingsView-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "UserAddressView.PreviewUserAddressLayoutNoAddress",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "UserAddressView.PreviewUserAddressLayoutNoAddress-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "UserAddressView.PreviewUserAddressLayoutAddressCreated",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "UserAddressView.PreviewUserAddressLayoutAddressCreated-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "SetSimplexNameView.PreviewSetSimplexDomainView",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "SetSimplexNameView.PreviewSetSimplexDomainView-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "SetSimplexNameView.PreviewSetSimplexDomainViewNoName",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "SetSimplexNameView.PreviewSetSimplexDomainViewNoName-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "AdvancedNetworkSettings.PreviewAdvancedNetworkSettingsLayout",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "AdvancedNetworkSettings.PreviewAdvancedNetworkSettingsLayout-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "NetworkAndServers.PreviewNetworkAndServersLayout",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "NetworkAndServers.PreviewNetworkAndServersLayout-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "Avatars.ChatListPeople",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "Avatars.ChatListPeople-light-font-100.png",
+        "width": 402,
+        "height": 616
+    },
+    {
+        "scene": "Avatars.ChatListPeople",
+        "theme": "light",
+        "fontScale": 1.4,
+        "file": "Avatars.ChatListPeople-light-font-140.png",
+        "width": 402,
+        "height": 792
+    },
+    {
+        "scene": "Avatars.ChatListPeople",
+        "theme": "light",
+        "fontScale": 1.5,
+        "file": "Avatars.ChatListPeople-light-font-150.png",
+        "width": 402,
+        "height": 843
+    },
+    {
+        "scene": "Avatars.ChatListGroups",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "Avatars.ChatListGroups-light-font-100.png",
+        "width": 402,
+        "height": 352
+    },
+    {
+        "scene": "Avatars.ChatListGroups",
+        "theme": "light",
+        "fontScale": 1.4,
+        "file": "Avatars.ChatListGroups-light-font-140.png",
+        "width": 402,
+        "height": 456
+    },
+    {
+        "scene": "Avatars.ChatListGroups",
+        "theme": "light",
+        "fontScale": 1.5,
+        "file": "Avatars.ChatListGroups-light-font-150.png",
+        "width": 402,
+        "height": 484
+    },
+    {
+        "scene": "Avatars.Toolbars",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "Avatars.Toolbars-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "Avatars.Toolbars",
+        "theme": "light",
+        "fontScale": 1.4,
+        "file": "Avatars.Toolbars-light-font-140.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "Avatars.Toolbars",
+        "theme": "light",
+        "fontScale": 1.5,
+        "file": "Avatars.Toolbars-light-font-150.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "Avatars.Rows",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "Avatars.Rows-light-font-100.png",
+        "width": 402,
+        "height": 442
+    },
+    {
+        "scene": "Avatars.LinksAndBadge",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "Avatars.LinksAndBadge-light-font-100.png",
+        "width": 402,
+        "height": 535
+    },
+    {
+        "scene": "Avatars.Lists",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "Avatars.Lists-light-font-100.png",
+        "width": 402,
+        "height": 627
+    },
+    {
+        "scene": "Avatars.ChannelMembers",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "Avatars.ChannelMembers-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "Roundness.TerminalDefects",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "Roundness.TerminalDefects-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChainAddresses.Messages",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "ChainAddresses.Messages-light-font-100.png",
+        "width": 402,
+        "height": 778
+    },
+    {
+        "scene": "ChainAddresses.Messages",
+        "theme": "light",
+        "fontScale": 1.4,
+        "file": "ChainAddresses.Messages-light-font-140.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChainAddresses.Messages",
+        "theme": "light",
+        "fontScale": 1.5,
+        "file": "ChainAddresses.Messages-light-font-150.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChainAddresses.MessagesTerminal",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "ChainAddresses.MessagesTerminal-light-font-100.png",
+        "width": 402,
+        "height": 552
+    },
+    {
+        "scene": "ChainAddresses.MessagesTerminal",
+        "theme": "light",
+        "fontScale": 1.4,
+        "file": "ChainAddresses.MessagesTerminal-light-font-140.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChainAddresses.MessagesTerminal",
+        "theme": "light",
+        "fontScale": 1.5,
+        "file": "ChainAddresses.MessagesTerminal-light-font-150.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChainAddresses.OpenInWalletAlert",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "ChainAddresses.OpenInWalletAlert-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChainAddresses.NoWalletAlert",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "ChainAddresses.NoWalletAlert-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChainAddresses.AddressSigningNotice",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "ChainAddresses.AddressSigningNotice-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "OpenLink.WebLinkAlert",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "OpenLink.WebLinkAlert-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "OpenLink.CleanWebLinkAlert",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "OpenLink.CleanWebLinkAlert-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "TerminalView.PreviewTerminalLayout",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "TerminalView.PreviewTerminalLayout-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "IncomingCallAlertView.PreviewIncomingCallAlertLayout",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "IncomingCallAlertView.PreviewIncomingCallAlertLayout-dark-font-100.png",
+        "width": 402,
+        "height": 134
+    },
+    {
+        "scene": "ChatInfoView.PreviewChatInfoLayout",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "ChatInfoView.PreviewChatInfoLayout-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChatInfoView.PreviewDeleteContactDialogNotify",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "ChatInfoView.PreviewDeleteContactDialogNotify-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChatInfoView.PreviewDeleteContactDialogAsk",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "ChatInfoView.PreviewDeleteContactDialogAsk-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChatInfoView.PreviewDeleteContactKeepConversationDialog",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "ChatInfoView.PreviewDeleteContactKeepConversationDialog-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChatInfoView.PreviewContactArchivedAlert",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "ChatInfoView.PreviewContactArchivedAlert-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChatInfoView.PreviewDeletedContactArchivedAlert",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "ChatInfoView.PreviewDeletedContactArchivedAlert-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChatInfoView.PreviewContactDeletedFromArchiveAlert",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "ChatInfoView.PreviewContactDeletedFromArchiveAlert-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChatInfoView.PreviewChatInfoLayoutDeleteAndBan",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "ChatInfoView.PreviewChatInfoLayoutDeleteAndBan-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChatInfoView.PreviewDeleteAndBanContactDialog",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "ChatInfoView.PreviewDeleteAndBanContactDialog-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChatInfoView.PreviewDeleteAndBanKeepConversationDialog",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "ChatInfoView.PreviewDeleteAndBanKeepConversationDialog-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChatInfoView.PreviewDeleteAndBanContactForeverDialog",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "ChatInfoView.PreviewDeleteAndBanContactForeverDialog-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChatItemInfoView.PreviewChatItemInfoViewHighPriority",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "ChatItemInfoView.PreviewChatItemInfoViewHighPriority-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChatView.PreviewChatLayout",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "ChatView.PreviewChatLayout-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChatView.PreviewCircleChat",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "ChatView.PreviewCircleChat-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChatView.PreviewGroupChatLayout",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "ChatView.PreviewGroupChatLayout-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChatView.PreviewGroupChatLayoutTerminal",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "ChatView.PreviewGroupChatLayoutTerminal-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChatView.PreviewGroupChatLayoutTerminal",
+        "theme": "dark",
+        "fontScale": 1.4,
+        "file": "ChatView.PreviewGroupChatLayoutTerminal-dark-font-140.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChatView.PreviewGroupChatLayoutTerminal",
+        "theme": "dark",
+        "fontScale": 1.5,
+        "file": "ChatView.PreviewGroupChatLayoutTerminal-dark-font-150.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChatView.PreviewGroupChatLayoutTerminalMedia",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "ChatView.PreviewGroupChatLayoutTerminalMedia-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChatView.PreviewGroupChatLayoutTerminalMedia",
+        "theme": "dark",
+        "fontScale": 1.4,
+        "file": "ChatView.PreviewGroupChatLayoutTerminalMedia-dark-font-140.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChatView.PreviewGroupChatLayoutTerminalMedia",
+        "theme": "dark",
+        "fontScale": 1.5,
+        "file": "ChatView.PreviewGroupChatLayoutTerminalMedia-dark-font-150.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChatView.PreviewGroupChatLayoutHiddenItems",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "ChatView.PreviewGroupChatLayoutHiddenItems-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChatView.PreviewGroupChatLayoutTerminalHiddenItems",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "ChatView.PreviewGroupChatLayoutTerminalHiddenItems-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChatView.PreviewGroupChatLayoutTerminalDefects",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "ChatView.PreviewGroupChatLayoutTerminalDefects-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChatView.PreviewGroupChatLayoutTerminalDefects",
+        "theme": "dark",
+        "fontScale": 1.4,
+        "file": "ChatView.PreviewGroupChatLayoutTerminalDefects-dark-font-140.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChatView.PreviewGroupChatLayoutTerminalDefects",
+        "theme": "dark",
+        "fontScale": 1.5,
+        "file": "ChatView.PreviewGroupChatLayoutTerminalDefects-dark-font-150.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChatView.PreviewGroupChatLayoutBanner",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "ChatView.PreviewGroupChatLayoutBanner-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChatView.PreviewGroupChatLayoutTerminalSession",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "ChatView.PreviewGroupChatLayoutTerminalSession-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChatView.PreviewUnreadScrollButtons",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "ChatView.PreviewUnreadScrollButtons-dark-font-100.png",
+        "width": 402,
+        "height": 88
+    },
+    {
+        "scene": "ComposeFileView.PreviewComposeFileView",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "ComposeFileView.PreviewComposeFileView-dark-font-100.png",
+        "width": 402,
+        "height": 60
+    },
+    {
+        "scene": "ComposeVoiceView.PreviewComposeAudioView",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "ComposeVoiceView.PreviewComposeAudioView-dark-font-100.png",
+        "width": 402,
+        "height": 60
+    },
+    {
+        "scene": "ContextItemView.PreviewContextItemView",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "ContextItemView.PreviewContextItemView-dark-font-100.png",
+        "width": 402,
+        "height": 48
+    },
+    {
+        "scene": "SendMsgView.PreviewSendMsgView",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "SendMsgView.PreviewSendMsgView-dark-font-100.png",
+        "width": 402,
+        "height": 61
+    },
+    {
+        "scene": "SendMsgView.PreviewSendMsgViewEditing",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "SendMsgView.PreviewSendMsgViewEditing-dark-font-100.png",
+        "width": 402,
+        "height": 85
+    },
+    {
+        "scene": "SendMsgView.PreviewSendMsgViewInProgress",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "SendMsgView.PreviewSendMsgViewInProgress-dark-font-100.png",
+        "width": 402,
+        "height": 61
+    },
+    {
+        "scene": "AddGroupMembersView.PreviewAddGroupMembersLayout",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "AddGroupMembersView.PreviewAddGroupMembersLayout-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "GroupChatInfoView.PreviewGroupChatInfoLayout",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "GroupChatInfoView.PreviewGroupChatInfoLayout-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "GroupChatInfoView.PreviewDeleteGroupDialog",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "GroupChatInfoView.PreviewDeleteGroupDialog-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "GroupChatInfoView.PreviewDeleteGroupKeepConversationDialog",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "GroupChatInfoView.PreviewDeleteGroupKeepConversationDialog-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "GroupChatInfoView.PreviewDeleteChannelDialog",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "GroupChatInfoView.PreviewDeleteChannelDialog-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "GroupChatInfoView.PreviewDeleteChannelKeepConversationDialog",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "GroupChatInfoView.PreviewDeleteChannelKeepConversationDialog-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "GroupChatInfoView.PreviewDeleteBusinessChatDialog",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "GroupChatInfoView.PreviewDeleteBusinessChatDialog-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "GroupChatInfoView.PreviewDeleteBusinessChatKeepConversationDialog",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "GroupChatInfoView.PreviewDeleteBusinessChatKeepConversationDialog-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "GroupChatInfoView.PreviewBusinessChatInfoLayout",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "GroupChatInfoView.PreviewBusinessChatInfoLayout-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "GroupChatInfoView.PreviewDeleteAndBanCustomerDialog",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "GroupChatInfoView.PreviewDeleteAndBanCustomerDialog-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "GroupChatInfoView.PreviewCantBanCustomerAlert",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "GroupChatInfoView.PreviewCantBanCustomerAlert-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "GroupChatInfoView.PreviewRemoveMembersPreviousVersion",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "GroupChatInfoView.PreviewRemoveMembersPreviousVersion-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "GroupChatInfoView.PreviewMemberMenuOwner",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "GroupChatInfoView.PreviewMemberMenuOwner-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "GroupChatInfoView.PreviewBannedMemberMenuOwner",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "GroupChatInfoView.PreviewBannedMemberMenuOwner-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "GroupChatInfoView.PreviewMemberMenuMember",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "GroupChatInfoView.PreviewMemberMenuMember-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "GroupMemberInfoView.PreviewGroupMemberInfoLayout",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "GroupMemberInfoView.PreviewGroupMemberInfoLayout-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "GroupMemberInfoView.PreviewBanMemberDialog",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "GroupMemberInfoView.PreviewBanMemberDialog-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "GroupMemberInfoView.PreviewBanMemberDialogModerator",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "GroupMemberInfoView.PreviewBanMemberDialogModerator-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "GroupMemberInfoView.PreviewBanMembersDialog",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "GroupMemberInfoView.PreviewBanMembersDialog-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "GroupMemberInfoView.PreviewBanMembersDialogPreviousVersion",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "GroupMemberInfoView.PreviewBanMembersDialogPreviousVersion-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "GroupMemberInfoView.PreviewRemoveBannedMemberDialog",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "GroupMemberInfoView.PreviewRemoveBannedMemberDialog-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "GroupMemberInfoView.PreviewRemoveBannedMembersDialog",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "GroupMemberInfoView.PreviewRemoveBannedMembersDialog-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "GroupMemberInfoView.PreviewRemoveForeverDialog",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "GroupMemberInfoView.PreviewRemoveForeverDialog-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "GroupMemberInfoView.PreviewLiftBanAlert",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "GroupMemberInfoView.PreviewLiftBanAlert-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "GroupMemberInfoView.PreviewLiftBanMembersAlert",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "GroupMemberInfoView.PreviewLiftBanMembersAlert-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "GroupMemberInfoView.PreviewHideMessagesAlert",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "GroupMemberInfoView.PreviewHideMessagesAlert-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "GroupMemberInfoView.PreviewShowMessagesAlert",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "GroupMemberInfoView.PreviewShowMessagesAlert-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "GroupMemberInfoView.PreviewBanSubscriberDialog",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "GroupMemberInfoView.PreviewBanSubscriberDialog-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "GroupMemberInfoView.PreviewBanSubscriberDialogModerator",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "GroupMemberInfoView.PreviewBanSubscriberDialogModerator-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "GroupMemberInfoView.PreviewRemoveBannedSubscriberDialog",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "GroupMemberInfoView.PreviewRemoveBannedSubscriberDialog-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "GroupMemberInfoView.PreviewRemoveSubscriberForeverDialog",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "GroupMemberInfoView.PreviewRemoveSubscriberForeverDialog-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "GroupMemberInfoView.PreviewLiftBanSubscriberAlert",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "GroupMemberInfoView.PreviewLiftBanSubscriberAlert-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "GroupMemberInfoView.PreviewPeerTypePlaceholders",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "GroupMemberInfoView.PreviewPeerTypePlaceholders-dark-font-100.png",
+        "width": 402,
+        "height": 148
+    },
+    {
+        "scene": "CIEventView.CIEventViewPreview",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "CIEventView.CIEventViewPreview-dark-font-100.png",
+        "width": 402,
+        "height": 33
+    },
+    {
+        "scene": "CIEventView.CIEventViewPreview",
+        "theme": "dark",
+        "fontScale": 1.4,
+        "file": "CIEventView.CIEventViewPreview-dark-font-140.png",
+        "width": 402,
+        "height": 41
+    },
+    {
+        "scene": "CIEventView.CIEventViewPreview",
+        "theme": "dark",
+        "fontScale": 1.5,
+        "file": "CIEventView.CIEventViewPreview-dark-font-150.png",
+        "width": 402,
+        "height": 43
+    },
+    {
+        "scene": "CIGroupInvitationView.PendingCIGroupInvitationViewPreview",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "CIGroupInvitationView.PendingCIGroupInvitationViewPreview-dark-font-100.png",
+        "width": 402,
+        "height": 130
+    },
+    {
+        "scene": "CIGroupInvitationView.PendingCIGroupInvitationViewPreview",
+        "theme": "dark",
+        "fontScale": 1.4,
+        "file": "CIGroupInvitationView.PendingCIGroupInvitationViewPreview-dark-font-140.png",
+        "width": 402,
+        "height": 150
+    },
+    {
+        "scene": "CIGroupInvitationView.PendingCIGroupInvitationViewPreview",
+        "theme": "dark",
+        "fontScale": 1.5,
+        "file": "CIGroupInvitationView.PendingCIGroupInvitationViewPreview-dark-font-150.png",
+        "width": 402,
+        "height": 186
+    },
+    {
+        "scene": "CIGroupInvitationView.CIGroupInvitationViewAcceptedPreview",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "CIGroupInvitationView.CIGroupInvitationViewAcceptedPreview-dark-font-100.png",
+        "width": 402,
+        "height": 109
+    },
+    {
+        "scene": "CIGroupInvitationView.CIGroupInvitationViewAcceptedPreview",
+        "theme": "dark",
+        "fontScale": 1.4,
+        "file": "CIGroupInvitationView.CIGroupInvitationViewAcceptedPreview-dark-font-140.png",
+        "width": 402,
+        "height": 146
+    },
+    {
+        "scene": "CIGroupInvitationView.CIGroupInvitationViewAcceptedPreview",
+        "theme": "dark",
+        "fontScale": 1.5,
+        "file": "CIGroupInvitationView.CIGroupInvitationViewAcceptedPreview-dark-font-150.png",
+        "width": 402,
+        "height": 155
+    },
+    {
+        "scene": "CIGroupInvitationView.CIGroupInvitationViewLongNamePreview",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "CIGroupInvitationView.CIGroupInvitationViewLongNamePreview-dark-font-100.png",
+        "width": 402,
+        "height": 141
+    },
+    {
+        "scene": "CIGroupInvitationView.CIGroupInvitationViewLongNamePreview",
+        "theme": "dark",
+        "fontScale": 1.4,
+        "file": "CIGroupInvitationView.CIGroupInvitationViewLongNamePreview-dark-font-140.png",
+        "width": 402,
+        "height": 180
+    },
+    {
+        "scene": "CIGroupInvitationView.CIGroupInvitationViewLongNamePreview",
+        "theme": "dark",
+        "fontScale": 1.5,
+        "file": "CIGroupInvitationView.CIGroupInvitationViewLongNamePreview-dark-font-150.png",
+        "width": 402,
+        "height": 192
+    },
+    {
+        "scene": "CIMetaView.PreviewCIMetaView",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "CIMetaView.PreviewCIMetaView-dark-font-100.png",
+        "width": 402,
+        "height": 16
+    },
+    {
+        "scene": "CIMetaView.PreviewCIMetaView",
+        "theme": "dark",
+        "fontScale": 1.4,
+        "file": "CIMetaView.PreviewCIMetaView-dark-font-140.png",
+        "width": 402,
+        "height": 22
+    },
+    {
+        "scene": "CIMetaView.PreviewCIMetaView",
+        "theme": "dark",
+        "fontScale": 1.5,
+        "file": "CIMetaView.PreviewCIMetaView-dark-font-150.png",
+        "width": 402,
+        "height": 24
+    },
+    {
+        "scene": "CIMetaView.PreviewCIMetaViewUnread",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "CIMetaView.PreviewCIMetaViewUnread-dark-font-100.png",
+        "width": 402,
+        "height": 16
+    },
+    {
+        "scene": "CIMetaView.PreviewCIMetaViewUnread",
+        "theme": "dark",
+        "fontScale": 1.4,
+        "file": "CIMetaView.PreviewCIMetaViewUnread-dark-font-140.png",
+        "width": 402,
+        "height": 22
+    },
+    {
+        "scene": "CIMetaView.PreviewCIMetaViewUnread",
+        "theme": "dark",
+        "fontScale": 1.5,
+        "file": "CIMetaView.PreviewCIMetaViewUnread-dark-font-150.png",
+        "width": 402,
+        "height": 24
+    },
+    {
+        "scene": "CIMetaView.PreviewCIMetaViewSendFailed",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "CIMetaView.PreviewCIMetaViewSendFailed-dark-font-100.png",
+        "width": 402,
+        "height": 16
+    },
+    {
+        "scene": "CIMetaView.PreviewCIMetaViewSendFailed",
+        "theme": "dark",
+        "fontScale": 1.4,
+        "file": "CIMetaView.PreviewCIMetaViewSendFailed-dark-font-140.png",
+        "width": 402,
+        "height": 22
+    },
+    {
+        "scene": "CIMetaView.PreviewCIMetaViewSendFailed",
+        "theme": "dark",
+        "fontScale": 1.5,
+        "file": "CIMetaView.PreviewCIMetaViewSendFailed-dark-font-150.png",
+        "width": 402,
+        "height": 24
+    },
+    {
+        "scene": "CIMetaView.PreviewCIMetaViewSendNoAuth",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "CIMetaView.PreviewCIMetaViewSendNoAuth-dark-font-100.png",
+        "width": 402,
+        "height": 16
+    },
+    {
+        "scene": "CIMetaView.PreviewCIMetaViewSendNoAuth",
+        "theme": "dark",
+        "fontScale": 1.4,
+        "file": "CIMetaView.PreviewCIMetaViewSendNoAuth-dark-font-140.png",
+        "width": 402,
+        "height": 22
+    },
+    {
+        "scene": "CIMetaView.PreviewCIMetaViewSendNoAuth",
+        "theme": "dark",
+        "fontScale": 1.5,
+        "file": "CIMetaView.PreviewCIMetaViewSendNoAuth-dark-font-150.png",
+        "width": 402,
+        "height": 24
+    },
+    {
+        "scene": "CIMetaView.PreviewCIMetaViewSendSent",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "CIMetaView.PreviewCIMetaViewSendSent-dark-font-100.png",
+        "width": 402,
+        "height": 17
+    },
+    {
+        "scene": "CIMetaView.PreviewCIMetaViewSendSent",
+        "theme": "dark",
+        "fontScale": 1.4,
+        "file": "CIMetaView.PreviewCIMetaViewSendSent-dark-font-140.png",
+        "width": 402,
+        "height": 22
+    },
+    {
+        "scene": "CIMetaView.PreviewCIMetaViewSendSent",
+        "theme": "dark",
+        "fontScale": 1.5,
+        "file": "CIMetaView.PreviewCIMetaViewSendSent-dark-font-150.png",
+        "width": 402,
+        "height": 24
+    },
+    {
+        "scene": "CIMetaView.PreviewCIMetaViewEdited",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "CIMetaView.PreviewCIMetaViewEdited-dark-font-100.png",
+        "width": 402,
+        "height": 16
+    },
+    {
+        "scene": "CIMetaView.PreviewCIMetaViewEdited",
+        "theme": "dark",
+        "fontScale": 1.4,
+        "file": "CIMetaView.PreviewCIMetaViewEdited-dark-font-140.png",
+        "width": 402,
+        "height": 22
+    },
+    {
+        "scene": "CIMetaView.PreviewCIMetaViewEdited",
+        "theme": "dark",
+        "fontScale": 1.5,
+        "file": "CIMetaView.PreviewCIMetaViewEdited-dark-font-150.png",
+        "width": 402,
+        "height": 24
+    },
+    {
+        "scene": "CIMetaView.PreviewCIMetaViewEditedUnread",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "CIMetaView.PreviewCIMetaViewEditedUnread-dark-font-100.png",
+        "width": 402,
+        "height": 16
+    },
+    {
+        "scene": "CIMetaView.PreviewCIMetaViewEditedUnread",
+        "theme": "dark",
+        "fontScale": 1.4,
+        "file": "CIMetaView.PreviewCIMetaViewEditedUnread-dark-font-140.png",
+        "width": 402,
+        "height": 22
+    },
+    {
+        "scene": "CIMetaView.PreviewCIMetaViewEditedUnread",
+        "theme": "dark",
+        "fontScale": 1.5,
+        "file": "CIMetaView.PreviewCIMetaViewEditedUnread-dark-font-150.png",
+        "width": 402,
+        "height": 24
+    },
+    {
+        "scene": "CIMetaView.PreviewCIMetaViewEditedSent",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "CIMetaView.PreviewCIMetaViewEditedSent-dark-font-100.png",
+        "width": 402,
+        "height": 17
+    },
+    {
+        "scene": "CIMetaView.PreviewCIMetaViewEditedSent",
+        "theme": "dark",
+        "fontScale": 1.4,
+        "file": "CIMetaView.PreviewCIMetaViewEditedSent-dark-font-140.png",
+        "width": 402,
+        "height": 22
+    },
+    {
+        "scene": "CIMetaView.PreviewCIMetaViewEditedSent",
+        "theme": "dark",
+        "fontScale": 1.5,
+        "file": "CIMetaView.PreviewCIMetaViewEditedSent-dark-font-150.png",
+        "width": 402,
+        "height": 24
+    },
+    {
+        "scene": "CIMetaView.PreviewCIMetaViewDeletedContent",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "CIMetaView.PreviewCIMetaViewDeletedContent-dark-font-100.png",
+        "width": 402,
+        "height": 16
+    },
+    {
+        "scene": "CIMetaView.PreviewCIMetaViewDeletedContent",
+        "theme": "dark",
+        "fontScale": 1.4,
+        "file": "CIMetaView.PreviewCIMetaViewDeletedContent-dark-font-140.png",
+        "width": 402,
+        "height": 22
+    },
+    {
+        "scene": "CIMetaView.PreviewCIMetaViewDeletedContent",
+        "theme": "dark",
+        "fontScale": 1.5,
+        "file": "CIMetaView.PreviewCIMetaViewDeletedContent-dark-font-150.png",
+        "width": 402,
+        "height": 24
+    },
+    {
+        "scene": "CIVoiceView.PreviewVoiceMessages",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "CIVoiceView.PreviewVoiceMessages-dark-font-100.png",
+        "width": 402,
+        "height": 570
+    },
+    {
+        "scene": "CIVoiceView.PreviewVoiceMessages",
+        "theme": "dark",
+        "fontScale": 1.4,
+        "file": "CIVoiceView.PreviewVoiceMessages-dark-font-140.png",
+        "width": 402,
+        "height": 772
+    },
+    {
+        "scene": "CIVoiceView.PreviewVoiceMessages",
+        "theme": "dark",
+        "fontScale": 1.5,
+        "file": "CIVoiceView.PreviewVoiceMessages-dark-font-150.png",
+        "width": 402,
+        "height": 832
+    },
+    {
+        "scene": "CIVoiceView.PreviewVoiceMessagesFramedAndSmall",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "CIVoiceView.PreviewVoiceMessagesFramedAndSmall-dark-font-100.png",
+        "width": 402,
+        "height": 140
+    },
+    {
+        "scene": "CIVoiceView.PreviewVoiceMessagesFramedAndSmall",
+        "theme": "dark",
+        "fontScale": 1.4,
+        "file": "CIVoiceView.PreviewVoiceMessagesFramedAndSmall-dark-font-140.png",
+        "width": 402,
+        "height": 193
+    },
+    {
+        "scene": "CIVoiceView.PreviewVoiceMessagesFramedAndSmall",
+        "theme": "dark",
+        "fontScale": 1.5,
+        "file": "CIVoiceView.PreviewVoiceMessagesFramedAndSmall-dark-font-150.png",
+        "width": 402,
+        "height": 206
+    },
+    {
+        "scene": "CIVoiceView.PreviewFramedVoiceSpeed",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "CIVoiceView.PreviewFramedVoiceSpeed-dark-font-100.png",
+        "width": 402,
+        "height": 556
+    },
+    {
+        "scene": "CIVoiceView.PreviewFramedVoiceSpeed",
+        "theme": "dark",
+        "fontScale": 1.4,
+        "file": "CIVoiceView.PreviewFramedVoiceSpeed-dark-font-140.png",
+        "width": 402,
+        "height": 722
+    },
+    {
+        "scene": "CIVoiceView.PreviewFramedVoiceSpeed",
+        "theme": "dark",
+        "fontScale": 1.5,
+        "file": "CIVoiceView.PreviewFramedVoiceSpeed-dark-font-150.png",
+        "width": 402,
+        "height": 764
+    },
+    {
+        "scene": "CIVoiceView.PreviewVoiceMessagesTerminal",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "CIVoiceView.PreviewVoiceMessagesTerminal-dark-font-100.png",
+        "width": 402,
+        "height": 550
+    },
+    {
+        "scene": "CIVoiceView.PreviewVoiceMessagesTerminal",
+        "theme": "dark",
+        "fontScale": 1.4,
+        "file": "CIVoiceView.PreviewVoiceMessagesTerminal-dark-font-140.png",
+        "width": 402,
+        "height": 744
+    },
+    {
+        "scene": "CIVoiceView.PreviewVoiceMessagesTerminal",
+        "theme": "dark",
+        "fontScale": 1.5,
+        "file": "CIVoiceView.PreviewVoiceMessagesTerminal-dark-font-150.png",
+        "width": 402,
+        "height": 797
+    },
+    {
+        "scene": "CIVoiceView.PreviewVoiceMessagesTerminalShortTime",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "CIVoiceView.PreviewVoiceMessagesTerminalShortTime-dark-font-100.png",
+        "width": 402,
+        "height": 248
+    },
+    {
+        "scene": "CIVoiceView.PreviewVoiceMessagesTerminalShortTime",
+        "theme": "dark",
+        "fontScale": 1.4,
+        "file": "CIVoiceView.PreviewVoiceMessagesTerminalShortTime-dark-font-140.png",
+        "width": 402,
+        "height": 336
+    },
+    {
+        "scene": "CIVoiceView.PreviewVoiceMessagesTerminalShortTime",
+        "theme": "dark",
+        "fontScale": 1.5,
+        "file": "CIVoiceView.PreviewVoiceMessagesTerminalShortTime-dark-font-150.png",
+        "width": 402,
+        "height": 360
+    },
+    {
+        "scene": "ChatItemView.PreviewChatItemView",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "ChatItemView.PreviewChatItemView-dark-font-100.png",
+        "width": 402,
+        "height": 35
+    },
+    {
+        "scene": "ChatItemView.PreviewChatItemView",
+        "theme": "dark",
+        "fontScale": 1.4,
+        "file": "ChatItemView.PreviewChatItemView-dark-font-140.png",
+        "width": 402,
+        "height": 41
+    },
+    {
+        "scene": "ChatItemView.PreviewChatItemView",
+        "theme": "dark",
+        "fontScale": 1.5,
+        "file": "ChatItemView.PreviewChatItemView-dark-font-150.png",
+        "width": 402,
+        "height": 41
+    },
+    {
+        "scene": "ChatItemView.PreviewChatItemViewEmptyLines",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "ChatItemView.PreviewChatItemViewEmptyLines-dark-font-100.png",
+        "width": 402,
+        "height": 320
+    },
+    {
+        "scene": "ChatItemView.PreviewChatItemViewEmptyLines",
+        "theme": "dark",
+        "fontScale": 1.4,
+        "file": "ChatItemView.PreviewChatItemViewEmptyLines-dark-font-140.png",
+        "width": 402,
+        "height": 450
+    },
+    {
+        "scene": "ChatItemView.PreviewChatItemViewEmptyLines",
+        "theme": "dark",
+        "fontScale": 1.5,
+        "file": "ChatItemView.PreviewChatItemViewEmptyLines-dark-font-150.png",
+        "width": 402,
+        "height": 476
+    },
+    {
+        "scene": "ChatItemView.PreviewChatItemViewEmptyLinesTerminal",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "ChatItemView.PreviewChatItemViewEmptyLinesTerminal-dark-font-100.png",
+        "width": 402,
+        "height": 184
+    },
+    {
+        "scene": "ChatItemView.PreviewChatItemViewEmptyLinesTerminal",
+        "theme": "dark",
+        "fontScale": 1.4,
+        "file": "ChatItemView.PreviewChatItemViewEmptyLinesTerminal-dark-font-140.png",
+        "width": 402,
+        "height": 263
+    },
+    {
+        "scene": "ChatItemView.PreviewChatItemViewEmptyLinesTerminal",
+        "theme": "dark",
+        "fontScale": 1.5,
+        "file": "ChatItemView.PreviewChatItemViewEmptyLinesTerminal-dark-font-150.png",
+        "width": 402,
+        "height": 280
+    },
+    {
+        "scene": "ChatItemView.PreviewChatItemViewHighPriority",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "ChatItemView.PreviewChatItemViewHighPriority-dark-font-100.png",
+        "width": 402,
+        "height": 396
+    },
+    {
+        "scene": "ChatItemView.PreviewChatItemViewHighPriority",
+        "theme": "dark",
+        "fontScale": 1.4,
+        "file": "ChatItemView.PreviewChatItemViewHighPriority-dark-font-140.png",
+        "width": 402,
+        "height": 504
+    },
+    {
+        "scene": "ChatItemView.PreviewChatItemViewHighPriority",
+        "theme": "dark",
+        "fontScale": 1.5,
+        "file": "ChatItemView.PreviewChatItemViewHighPriority-dark-font-150.png",
+        "width": 402,
+        "height": 520
+    },
+    {
+        "scene": "ChatItemView.PreviewChatItemViewLive",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "ChatItemView.PreviewChatItemViewLive-dark-font-100.png",
+        "width": 402,
+        "height": 344
+    },
+    {
+        "scene": "ChatItemView.PreviewChatItemViewLive",
+        "theme": "dark",
+        "fontScale": 1.4,
+        "file": "ChatItemView.PreviewChatItemViewLive-dark-font-140.png",
+        "width": 402,
+        "height": 459
+    },
+    {
+        "scene": "ChatItemView.PreviewChatItemViewLive",
+        "theme": "dark",
+        "fontScale": 1.5,
+        "file": "ChatItemView.PreviewChatItemViewLive-dark-font-150.png",
+        "width": 402,
+        "height": 512
+    },
+    {
+        "scene": "ChatItemView.PreviewChatItemViewDeletedContent",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "ChatItemView.PreviewChatItemViewDeletedContent-dark-font-100.png",
+        "width": 402,
+        "height": 34
+    },
+    {
+        "scene": "ChatItemView.PreviewChatItemViewDeletedContent",
+        "theme": "dark",
+        "fontScale": 1.4,
+        "file": "ChatItemView.PreviewChatItemViewDeletedContent-dark-font-140.png",
+        "width": 402,
+        "height": 38
+    },
+    {
+        "scene": "ChatItemView.PreviewChatItemViewDeletedContent",
+        "theme": "dark",
+        "fontScale": 1.5,
+        "file": "ChatItemView.PreviewChatItemViewDeletedContent-dark-font-150.png",
+        "width": 402,
+        "height": 39
+    },
+    {
+        "scene": "DeletedItemView.PreviewDeletedItemView",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "DeletedItemView.PreviewDeletedItemView-dark-font-100.png",
+        "width": 402,
+        "height": 34
+    },
+    {
+        "scene": "DeletedItemView.PreviewDeletedItemView",
+        "theme": "dark",
+        "fontScale": 1.4,
+        "file": "DeletedItemView.PreviewDeletedItemView-dark-font-140.png",
+        "width": 402,
+        "height": 38
+    },
+    {
+        "scene": "DeletedItemView.PreviewDeletedItemView",
+        "theme": "dark",
+        "fontScale": 1.5,
+        "file": "DeletedItemView.PreviewDeletedItemView-dark-font-150.png",
+        "width": 402,
+        "height": 39
+    },
+    {
+        "scene": "IntegrityErrorItemView.IntegrityErrorItemViewPreview",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "IntegrityErrorItemView.IntegrityErrorItemViewPreview-dark-font-100.png",
+        "width": 402,
+        "height": 34
+    },
+    {
+        "scene": "IntegrityErrorItemView.IntegrityErrorItemViewPreview",
+        "theme": "dark",
+        "fontScale": 1.4,
+        "file": "IntegrityErrorItemView.IntegrityErrorItemViewPreview-dark-font-140.png",
+        "width": 402,
+        "height": 38
+    },
+    {
+        "scene": "IntegrityErrorItemView.IntegrityErrorItemViewPreview",
+        "theme": "dark",
+        "fontScale": 1.5,
+        "file": "IntegrityErrorItemView.IntegrityErrorItemViewPreview-dark-font-150.png",
+        "width": 402,
+        "height": 39
+    },
+    {
+        "scene": "MarkedDeletedItemView.PreviewMarkedDeletedItemView",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "MarkedDeletedItemView.PreviewMarkedDeletedItemView-dark-font-100.png",
+        "width": 402,
+        "height": 55
+    },
+    {
+        "scene": "MarkedDeletedItemView.PreviewMarkedDeletedItemView",
+        "theme": "dark",
+        "fontScale": 1.4,
+        "file": "MarkedDeletedItemView.PreviewMarkedDeletedItemView-dark-font-140.png",
+        "width": 402,
+        "height": 68
+    },
+    {
+        "scene": "MarkedDeletedItemView.PreviewMarkedDeletedItemView",
+        "theme": "dark",
+        "fontScale": 1.5,
+        "file": "MarkedDeletedItemView.PreviewMarkedDeletedItemView-dark-font-150.png",
+        "width": 402,
+        "height": 71
+    },
+    {
+        "scene": "MarkdownFileView.PreviewMarkdownFileView",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "MarkdownFileView.PreviewMarkdownFileView-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChatHelpView.PreviewChatHelpLayout",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "ChatHelpView.PreviewChatHelpLayout-dark-font-100.png",
+        "width": 402,
+        "height": 764
+    },
+    {
+        "scene": "ChatListNavLinkView.PreviewChatListNavLinkDirect",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "ChatListNavLinkView.PreviewChatListNavLinkDirect-dark-font-100.png",
+        "width": 402,
+        "height": 102
+    },
+    {
+        "scene": "ChatListNavLinkView.PreviewChatListNavLinkGroup",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "ChatListNavLinkView.PreviewChatListNavLinkGroup-dark-font-100.png",
+        "width": 402,
+        "height": 102
+    },
+    {
+        "scene": "ChatListNavLinkView.PreviewChatListNavLinkContactRequest",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "ChatListNavLinkView.PreviewChatListNavLinkContactRequest-dark-font-100.png",
+        "width": 402,
+        "height": 102
+    },
+    {
+        "scene": "ChatListNavLinkView.PreviewContactMenu",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "ChatListNavLinkView.PreviewContactMenu-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChatListNavLinkView.PreviewGroupMenu",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "ChatListNavLinkView.PreviewGroupMenu-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChatListNavLinkView.PreviewBusinessChatMenu",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "ChatListNavLinkView.PreviewBusinessChatMenu-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChatListNavLinkView.PreviewCircleMyCircle",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "ChatListNavLinkView.PreviewCircleMyCircle-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ContactListNavView.PreviewArchivedContactMenu",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "ContactListNavView.PreviewArchivedContactMenu-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChatListView.PreviewTagsView",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "ChatListView.PreviewTagsView-dark-font-100.png",
+        "width": 402,
+        "height": 35
+    },
+    {
+        "scene": "ChatPreviewView.PreviewChatPreviewView",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "ChatPreviewView.PreviewChatPreviewView-dark-font-100.png",
+        "width": 402,
+        "height": 72
+    },
+    {
+        "scene": "ChatPreviewView.PreviewChatPreviewViewPriority",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "ChatPreviewView.PreviewChatPreviewViewPriority-dark-font-100.png",
+        "width": 402,
+        "height": 714
+    },
+    {
+        "scene": "TagListView.PreviewTagListView",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "TagListView.PreviewTagListView-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "DatabaseEncryptionView.PreviewDatabaseEncryptionLayout",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "DatabaseEncryptionView.PreviewDatabaseEncryptionLayout-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "DatabaseErrorView.PreviewChatInfoLayout",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "DatabaseErrorView.PreviewChatInfoLayout-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "DatabaseView.PreviewDatabaseLayout",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "DatabaseView.PreviewDatabaseLayout-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "DatabaseView.PreviewDatabaseManagementView",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "DatabaseView.PreviewDatabaseManagementView-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChatInfoImage.PreviewChatInfoImage",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "ChatInfoImage.PreviewChatInfoImage-dark-font-100.png",
+        "width": 402,
+        "height": 55
+    },
+    {
+        "scene": "LinkPreviews.PreviewChatItemLinkView",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "LinkPreviews.PreviewChatItemLinkView-dark-font-100.png",
+        "width": 402,
+        "height": 317
+    },
+    {
+        "scene": "LinkPreviews.PreviewComposeLinkView",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "LinkPreviews.PreviewComposeLinkView-dark-font-100.png",
+        "width": 402,
+        "height": 68
+    },
+    {
+        "scene": "LinkPreviews.PreviewComposeLinkViewLoading",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "LinkPreviews.PreviewComposeLinkViewLoading-dark-font-100.png",
+        "width": 402,
+        "height": 68
+    },
+    {
+        "scene": "SimpleButton.PreviewShareButton",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "SimpleButton.PreviewShareButton-dark-font-100.png",
+        "width": 402,
+        "height": 52
+    },
+    {
+        "scene": "ConnectPlan.PreviewLinkNoticeAlertGroup",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "ConnectPlan.PreviewLinkNoticeAlertGroup-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ConnectPlan.PreviewLinkNoticeAlertContact",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "ConnectPlan.PreviewLinkNoticeAlertContact-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ContactConnectionInfoView.PreviewContactConnectionInfoView",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "ContactConnectionInfoView.PreviewContactConnectionInfoView-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "NewChatSheet.PreviewNewChatSheet",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "NewChatSheet.PreviewNewChatSheet-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "QRCode.PreviewQRCode",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "QRCode.PreviewQRCode-dark-font-100.png",
+        "width": 402,
+        "height": 223
+    },
+    {
+        "scene": "HowItWorks.PreviewHowItWorks",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "HowItWorks.PreviewHowItWorks-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "SimpleXInfo.PreviewSimpleXInfo",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "SimpleXInfo.PreviewSimpleXInfo-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "SimpleXInfo.PreviewCircleWelcome",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "SimpleXInfo.PreviewCircleWelcome-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "WhatsNewView.PreviewWhatsNewView",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "WhatsNewView.PreviewWhatsNewView-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "WhatsNewView.PreviewWhatsNewViewNamesOpen",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "WhatsNewView.PreviewWhatsNewViewNamesOpen-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "SetNotificationsMode.PreviewSetNotificationsMode",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "SetNotificationsMode.PreviewSetNotificationsMode-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "BadgesHowLongView.PreviewPeriodCards",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "BadgesHowLongView.PreviewPeriodCards-dark-font-100.png",
+        "width": 402,
+        "height": 185
+    },
+    {
+        "scene": "HelpView.PreviewHelpView",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "HelpView.PreviewHelpView-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "MarkdownHelpView.PreviewMarkdownHelpView",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "MarkdownHelpView.PreviewMarkdownHelpView-dark-font-100.png",
+        "width": 402,
+        "height": 239
+    },
+    {
+        "scene": "SettingsView.PreviewSettingsLayout",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "SettingsView.PreviewSettingsLayout-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "PrivacySettings.PreviewPrivacySettingsView",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "PrivacySettings.PreviewPrivacySettingsView-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "UserAddressView.PreviewUserAddressLayoutNoAddress",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "UserAddressView.PreviewUserAddressLayoutNoAddress-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "UserAddressView.PreviewUserAddressLayoutAddressCreated",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "UserAddressView.PreviewUserAddressLayoutAddressCreated-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "SetSimplexNameView.PreviewSetSimplexDomainView",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "SetSimplexNameView.PreviewSetSimplexDomainView-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "SetSimplexNameView.PreviewSetSimplexDomainViewNoName",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "SetSimplexNameView.PreviewSetSimplexDomainViewNoName-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "AdvancedNetworkSettings.PreviewAdvancedNetworkSettingsLayout",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "AdvancedNetworkSettings.PreviewAdvancedNetworkSettingsLayout-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "NetworkAndServers.PreviewNetworkAndServersLayout",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "NetworkAndServers.PreviewNetworkAndServersLayout-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "Avatars.ChatListPeople",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "Avatars.ChatListPeople-dark-font-100.png",
+        "width": 402,
+        "height": 616
+    },
+    {
+        "scene": "Avatars.ChatListPeople",
+        "theme": "dark",
+        "fontScale": 1.4,
+        "file": "Avatars.ChatListPeople-dark-font-140.png",
+        "width": 402,
+        "height": 792
+    },
+    {
+        "scene": "Avatars.ChatListPeople",
+        "theme": "dark",
+        "fontScale": 1.5,
+        "file": "Avatars.ChatListPeople-dark-font-150.png",
+        "width": 402,
+        "height": 843
+    },
+    {
+        "scene": "Avatars.ChatListGroups",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "Avatars.ChatListGroups-dark-font-100.png",
+        "width": 402,
+        "height": 352
+    },
+    {
+        "scene": "Avatars.ChatListGroups",
+        "theme": "dark",
+        "fontScale": 1.4,
+        "file": "Avatars.ChatListGroups-dark-font-140.png",
+        "width": 402,
+        "height": 456
+    },
+    {
+        "scene": "Avatars.ChatListGroups",
+        "theme": "dark",
+        "fontScale": 1.5,
+        "file": "Avatars.ChatListGroups-dark-font-150.png",
+        "width": 402,
+        "height": 484
+    },
+    {
+        "scene": "Avatars.Toolbars",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "Avatars.Toolbars-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "Avatars.Toolbars",
+        "theme": "dark",
+        "fontScale": 1.4,
+        "file": "Avatars.Toolbars-dark-font-140.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "Avatars.Toolbars",
+        "theme": "dark",
+        "fontScale": 1.5,
+        "file": "Avatars.Toolbars-dark-font-150.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "Avatars.Rows",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "Avatars.Rows-dark-font-100.png",
+        "width": 402,
+        "height": 442
+    },
+    {
+        "scene": "Avatars.LinksAndBadge",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "Avatars.LinksAndBadge-dark-font-100.png",
+        "width": 402,
+        "height": 535
+    },
+    {
+        "scene": "Avatars.Lists",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "Avatars.Lists-dark-font-100.png",
+        "width": 402,
+        "height": 627
+    },
+    {
+        "scene": "Avatars.ChannelMembers",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "Avatars.ChannelMembers-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "Roundness.TerminalDefects",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "Roundness.TerminalDefects-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChainAddresses.Messages",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "ChainAddresses.Messages-dark-font-100.png",
+        "width": 402,
+        "height": 778
+    },
+    {
+        "scene": "ChainAddresses.Messages",
+        "theme": "dark",
+        "fontScale": 1.4,
+        "file": "ChainAddresses.Messages-dark-font-140.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChainAddresses.Messages",
+        "theme": "dark",
+        "fontScale": 1.5,
+        "file": "ChainAddresses.Messages-dark-font-150.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChainAddresses.MessagesTerminal",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "ChainAddresses.MessagesTerminal-dark-font-100.png",
+        "width": 402,
+        "height": 552
+    },
+    {
+        "scene": "ChainAddresses.MessagesTerminal",
+        "theme": "dark",
+        "fontScale": 1.4,
+        "file": "ChainAddresses.MessagesTerminal-dark-font-140.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChainAddresses.MessagesTerminal",
+        "theme": "dark",
+        "fontScale": 1.5,
+        "file": "ChainAddresses.MessagesTerminal-dark-font-150.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChainAddresses.OpenInWalletAlert",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "ChainAddresses.OpenInWalletAlert-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChainAddresses.NoWalletAlert",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "ChainAddresses.NoWalletAlert-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "ChainAddresses.AddressSigningNotice",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "ChainAddresses.AddressSigningNotice-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "OpenLink.WebLinkAlert",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "OpenLink.WebLinkAlert-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "OpenLink.CleanWebLinkAlert",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "OpenLink.CleanWebLinkAlert-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    }
+]

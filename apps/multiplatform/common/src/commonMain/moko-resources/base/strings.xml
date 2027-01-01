@@ -1028,6 +1028,7 @@
   <!-- NewChatView.kt -->
   <string name="new_chat">Add to my circle</string>
   <string name="circle_connect_someone">Connect with someone you know.</string>
+  <string name="circle_show_my_code">Show my code</string>
   <string name="new_message">New message</string>
   <string name="add_contact_tab">Add contact</string>
   <string name="scan_paste_link">Paste link / Scan</string>

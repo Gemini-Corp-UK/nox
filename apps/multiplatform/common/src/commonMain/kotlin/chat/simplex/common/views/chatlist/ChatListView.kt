@@ -287,9 +287,6 @@ fun ChatListView(chatModel: ChatModel, userPickerState: MutableStateFlow<Animate
           setPerformLA,
         )
       }
-      if (searchText.value.text.isEmpty() && !chatModel.desktopNoUserNoRemote && chatModel.chatRunning.value == true) {
-        NewChatSheetFloatingButton(oneHandUI, stopped)
-      }
     }
   }
 
@@ -454,32 +451,6 @@ private fun AndroidOnboardingCards() {
 }
 
 @Composable
-private fun BoxScope.NewChatSheetFloatingButton(oneHandUI: State<Boolean>, stopped: Boolean) {
-  FloatingActionButton(
-    onClick = {
-      if (!stopped) {
-        showNewChatSheet(oneHandUI)
-      }
-    },
-    Modifier
-      .navigationBarsPadding()
-      .padding(end = DEFAULT_PADDING, bottom = DEFAULT_PADDING)
-      .align(Alignment.BottomEnd)
-      .size(AppBarHeight * fontSizeSqrtMultiplier),
-    elevation = FloatingActionButtonDefaults.elevation(
-      defaultElevation = 0.dp,
-      pressedElevation = 0.dp,
-      hoveredElevation = 0.dp,
-      focusedElevation = 0.dp,
-    ),
-    backgroundColor = if (!stopped) MaterialTheme.colors.primary else MaterialTheme.colors.secondary,
-    contentColor = if (!stopped) MaterialTheme.colors.onPrimary else MaterialTheme.colors.onBackground
-  ) {
-    Icon(painterResource(MR.images.ic_edit_filled), stringResource(MR.strings.add_contact_or_create_group), Modifier.size(28.dp * fontSizeSqrtMultiplier))
-  }
-}
-
-@Composable
 private fun ConnectButton(text: String, onClick: () -> Unit) {
   Button(
     onClick,
@@ -545,7 +516,7 @@ private fun ChatListToolbar(userPickerState: MutableStateFlow<AnimatedViewState>
       }
     }
 
-    if (oneHandUI.value) {
+    if (!stopped) {
       val sp16 = with(LocalDensity.current) { 16.sp.toDp() }
 
       if (appPlatform.isDesktop && oneHandUI.value) {
@@ -567,18 +538,35 @@ private fun ChatListToolbar(userPickerState: MutableStateFlow<AnimatedViewState>
             showNewChatSheet(oneHandUI)
           },
         ) {
-          Box(
-            contentAlignment = Alignment.Center,
-            modifier = Modifier
-              .background(MaterialTheme.colors.primary, shape = CircleShape)
-              .size(33.dp * fontSizeSqrtMultiplier)
-          ) {
-            Icon(
-              painterResource(MR.images.ic_edit_filled),
-              stringResource(MR.strings.add_contact_or_create_group),
-              Modifier.size(sp16),
-              tint = MaterialTheme.colors.onPrimary
-            )
+          if (oneHandUI.value) {
+            Box(
+              contentAlignment = Alignment.Center,
+              modifier = Modifier
+                .background(MaterialTheme.colors.primary, shape = CircleShape)
+                .size(33.dp * fontSizeSqrtMultiplier)
+            ) {
+              Icon(
+                painterResource(MR.images.ic_edit_filled),
+                stringResource(MR.strings.add_contact_or_create_group),
+                Modifier.size(sp16),
+                tint = MaterialTheme.colors.onPrimary
+              )
+            }
+          } else {
+            Box(
+              contentAlignment = Alignment.Center,
+              modifier = Modifier
+                .size(42.dp * fontSizeSqrtMultiplier)
+                .clip(RoundedCornerShape(14.dp))
+                .background(sectionCardColor())
+            ) {
+              Icon(
+                painterResource(MR.images.ic_qr_code),
+                stringResource(MR.strings.add_contact_or_create_group),
+                Modifier.size(22.dp * fontSizeSqrtMultiplier),
+                tint = CircleNavy
+              )
+            }
           }
         }
       }
@@ -609,11 +597,12 @@ private fun ChatListToolbar(userPickerState: MutableStateFlow<AnimatedViewState>
     title = {
       if (!shouldShowOnboarding()) {
         Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(DEFAULT_SPACE_AFTER_ICON)) {
-          CircleMark(size = 28.dp)
+          CircleMark(size = 32.dp)
           Text(
             stringResource(MR.strings.your_chats),
             color = MaterialTheme.colors.onBackground,
             fontWeight = FontWeight.Bold,
+            fontSize = 24.sp,
           )
           SubscriptionStatusIndicator(
             click = {
