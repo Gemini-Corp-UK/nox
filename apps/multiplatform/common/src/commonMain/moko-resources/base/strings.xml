@@ -227,7 +227,7 @@
   <string name="large_file_exceeds_limit">This file is larger than the currently supported maximum size (%1$s).</string>
   <string name="upstream_app_version">Upstream app version: v%s</string>
   <string name="nox_whats_new_title">NOX</string>
-  <string name="nox_whats_new_body">NOX v1.01 is the first NOX release. The app uses a black and white interface for private messaging over independently operated servers.</string>
+  <string name="nox_whats_new_body">NOX v1.01 is the first NOX release. Circle uses a bright interface with larger buttons and icons for private messaging over independently operated servers.</string>
   <string name="open_simplex_domains">Open simplex.domains</string>
   <string name="simplex_name_resolver_error_desc">Resolver error: %1$s</string>
   <string name="simplex_name_no_valid_link">No valid link</string>
