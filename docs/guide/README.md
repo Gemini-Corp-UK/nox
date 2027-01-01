@@ -92,8 +92,8 @@ To join a group via a link:
 
 - Tell your friends to download SimpleX Chat app via one of the links here: https://simplex.chat
 - Create a one-time link for each of your friends by tapping the pencil button
-  (in the bottom right corner, or in the top right corner on iOS when the
-  toolbar is at the top).
+  (in the lower right corner on Android and desktop, or in the top right corner
+  on iOS).
 - Tap "Create 1-time link".
 - Share each link with a different friend, or alternatively let them scan a QR code.
 - You can optionally set a different contact name for each link, to know when

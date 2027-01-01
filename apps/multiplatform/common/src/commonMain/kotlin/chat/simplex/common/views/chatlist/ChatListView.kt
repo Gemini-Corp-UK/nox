@@ -153,90 +153,6 @@ private fun showNewChatSheet(oneHandUI: State<Boolean>) {
   }
 }
 
-@Composable
-fun ToggleChatListCard() {
-  val oneHandUI = remember { appPrefs.oneHandUI.state }
-  val onClose = {
-    appPrefs.oneHandUICardShown.set(true)
-    AlertManager.shared.showAlertMsg(
-      title = generalGetString(MR.strings.one_hand_ui),
-      text = generalGetString(MR.strings.one_hand_ui_change_instruction),
-    )
-  }
-  val activeBg = MaterialTheme.colors.background.mixWith(MaterialTheme.colors.onBackground, 0.97f)
-    .copy(alpha = appPrefs.inAppBarsAlpha.get())
-  val selectedBg = MaterialTheme.colors.background.mixWith(MaterialTheme.colors.onBackground, 0.92f)
-  Row(
-    Modifier
-      .padding(horizontal = 16.dp, vertical = 12.dp)
-      .fillMaxWidth()
-      .height(IntrinsicSize.Min)
-      .clip(RoundedCornerShape(percent = 50)),
-    horizontalArrangement = Arrangement.spacedBy(2.dp)
-  ) {
-    ToolbarSegment(
-      icon = MR.images.ic_mobile_3,
-      text = stringResource(MR.strings.one_hand_ui_bottom_bar),
-      isSelected = oneHandUI.value,
-      selectedBg = selectedBg,
-      activeBg = activeBg,
-      modifier = Modifier.weight(1f)
-    ) { appPrefs.oneHandUI.set(true) }
-    Box(Modifier.weight(1f).fillMaxHeight()) {
-      ToolbarSegment(
-        icon = MR.images.ic_mobile_4,
-        text = stringResource(MR.strings.one_hand_ui_top_bar),
-        isSelected = !oneHandUI.value,
-        selectedBg = selectedBg,
-        activeBg = activeBg,
-        modifier = Modifier.fillMaxSize()
-      ) { appPrefs.oneHandUI.set(false) }
-      Icon(
-        painterResource(MR.images.ic_close), null,
-        Modifier
-          .align(Alignment.CenterEnd)
-          .padding(end = 4.dp)
-          .clip(CircleShape)
-          .clickable(onClick = onClose)
-          .padding(8.dp)
-          .size(16.dp),
-        tint = MaterialTheme.colors.secondary
-      )
-    }
-  }
-}
-
-@Composable
-private fun ToolbarSegment(
-  icon: ImageResource,
-  text: String,
-  isSelected: Boolean,
-  selectedBg: Color,
-  activeBg: Color,
-  modifier: Modifier = Modifier,
-  onClick: () -> Unit
-) {
-  Row(
-    modifier
-      .fillMaxHeight()
-      .background(if (isSelected) selectedBg else activeBg)
-      .then(if (!isSelected) Modifier.clickable(onClick = onClick) else Modifier)
-      .padding(start = 16.dp, top = 8.dp, bottom = 8.dp),
-    verticalAlignment = Alignment.CenterVertically
-  ) {
-    Icon(
-      painterResource(icon), null, Modifier.size(20.dp),
-      tint = if (isSelected) MaterialTheme.colors.secondary else MaterialTheme.colors.primary
-    )
-    Spacer(Modifier.width(8.dp))
-    Text(
-      text,
-      color = if (isSelected) MaterialTheme.colors.secondary else MaterialTheme.colors.onBackground,
-      style = MaterialTheme.typography.body1
-    )
-  }
-}
-
 // Spec: spec/client/chat-list.md#ChatListView
 @Composable
 fun ChatListView(chatModel: ChatModel, userPickerState: MutableStateFlow<AnimatedViewState>, setPerformLA: (Boolean) -> Unit, stopped: Boolean) {
@@ -760,7 +676,7 @@ fun connectIfOpenedViaUri(rhId: Long?, uri: String, chatModel: ChatModel) {
     // branched on the scheme before the connection dispatch, which an app link must never reach
     // an app link must not tear down a redemption in flight
     if (!isBadgeLinkIssuing()) openAppLink(rhId, uri)
-  } else if (qrOnlyConnections && strConnectTarget(uri) !is ConnectTarget.Name && nameSearchCandidate(uri) == null) {
+  } else if (qrOnlyConnections) {
     showQROnlyConnectionAlert()
   } else {
     withBGApi {
@@ -974,7 +890,6 @@ private fun BoxScope.ChatList(searchText: MutableState<TextFieldValue>, listStat
   var previousScrollOffset by remember { mutableStateOf(0) }
   val keyboardState by getKeyboardState()
   val oneHandUI = remember { appPrefs.oneHandUI.state }
-  val oneHandUICardShown = remember { appPrefs.oneHandUICardShown.state }
   val addressCreationCardShown = remember { appPrefs.addressCreationCardShown.state }
   val activeFilter = remember { chatModel.activeChatTagFilter }
 
@@ -1060,11 +975,6 @@ private fun BoxScope.ChatList(searchText: MutableState<TextFieldValue>, listStat
         }
       }
     }
-    if (!oneHandUICardShown.value) {
-      item {
-        ToggleChatListCard()
-      }
-    }
     // Supporter badge alerts are not shown in NOX.
     itemsIndexed(chats, key = { _, chat -> chat.remoteHostId to chat.id }) { index, chat ->
       val nextChatSelected = remember(chat.id, chats) { derivedStateOf {
@@ -1091,14 +1001,6 @@ private fun BoxScope.ChatList(searchText: MutableState<TextFieldValue>, listStat
   } else {
     NavigationBarBackground(oneHandUI.value, true)
   }
-  if (!oneHandUICardShown.value) {
-    LaunchedEffect(chats.size) {
-      if (chats.size >= 3) {
-        appPrefs.oneHandUICardShown.set(true)
-      }
-    }
-  }
-
   LaunchedEffect(activeFilter.value) {
     searchText.value = TextFieldValue("")
   }
@@ -1120,16 +1022,7 @@ private fun isNameLabel(s: String): Boolean = s.length in 1..63 && nameLabelRege
 // dot-separated ASCII labels; a dotless word is completed with the default top-level part. Returns
 // the string to send (keeping @/# so the type is preserved), or null when the text is not a name.
 internal fun nameSearchCandidate(str: String): String? {
-  val text = str.trim()
-  val prefix = text.firstOrNull()?.takeIf { it == '@' || it == '#' }
-  val core = if (prefix != null) text.substring(1) else text
-  val labels = core.split(".")
-  if (core.isEmpty() || labels.any { !isNameLabel(it) }) return null
-  return when {
-    labels.size > 1 -> text                                            // already has a top-level part
-    core.length >= MIN_NAME_LENGTH -> "${prefix ?: ""}$core.$DEFAULT_NAME_TLD"
-    else -> null
-  }
+  return null
 }
 
 // The list tags and the connect-by-name row share one slot. When there is no name, the tags show; on

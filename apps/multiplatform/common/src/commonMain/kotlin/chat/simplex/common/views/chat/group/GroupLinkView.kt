@@ -18,11 +18,15 @@ import dev.icerock.moko.resources.compose.painterResource
 import dev.icerock.moko.resources.compose.stringResource
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import boofcv.alg.fiducial.qrcode.QrCode
 import chat.simplex.common.model.*
 import chat.simplex.common.platform.*
 import chat.simplex.common.ui.theme.*
 import chat.simplex.common.views.helpers.*
 import chat.simplex.common.views.newchat.*
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 import chat.simplex.common.views.usersettings.SettingsActionItem
 import chat.simplex.res.*
 
@@ -265,6 +269,9 @@ fun GroupLinkLayout(
               textColor = MaterialTheme.colors.primary,
             )
           }
+          if (isChannel) {
+            DownloadQRCodeButton(groupLink.connLinkContact.simplexChatUri(short = showShortLink.value))
+          }
           if (shareGroupInfo != null && isChannel && !qrOnlyConnections) {
             SettingsActionItem(
               painterResource(MR.images.ic_forward),
@@ -301,6 +308,29 @@ fun GroupLinkLayout(
     }
     SectionBottomSpacer()
   }
+}
+
+@Composable
+fun DownloadQRCodeButton(connReq: String) {
+  val scope = rememberCoroutineScope()
+  val saveLauncher = rememberFileChooserLauncher(false) { to ->
+    if (to != null) {
+      withBGApi {
+        val image = qrCodeBitmap(connReq, 1024, QrCode.ErrorLevel.L)
+        val saved = image != null && writePngImage(image, to)
+        withContext(Dispatchers.Main) {
+          showToast(generalGetString(if (saved) MR.strings.file_saved else MR.strings.error_saving_file))
+        }
+      }
+    }
+  }
+  SettingsActionItem(
+    painterResource(MR.images.ic_download),
+    stringResource(MR.strings.download_qr_code),
+    click = { scope.launch { saveLauncher.launch("channel-qr.png") } },
+    iconColor = MaterialTheme.colors.primary,
+    textColor = MaterialTheme.colors.primary,
+  )
 }
 
 @Composable

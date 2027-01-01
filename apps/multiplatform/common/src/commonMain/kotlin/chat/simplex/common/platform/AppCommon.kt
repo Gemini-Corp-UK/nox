@@ -66,6 +66,7 @@ class FifoQueue<E>(private var capacity: Int) : LinkedList<E>() {
 
 // LALAL VERSION CODE
 fun runMigrations() {
+  ChatController.appPrefs.oneHandUI.set(false)
   val lastMigration = ChatController.appPrefs.lastMigratedVersionCode
   if (lastMigration.get() < BuildConfigCommon.ANDROID_VERSION_CODE) {
     while (true) {

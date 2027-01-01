@@ -992,11 +992,6 @@ private val inheritedVersionDescriptions: List<VersionDescription> = listOf(
     post = null,
     features = listOf(
       VersionFeature.FeatureDescription(
-        icon = MR.images.ic_alternate_email,
-        titleId = MR.strings.v7_0_simplex_names,
-        descrId = MR.strings.v7_0_simplex_names_descr
-      ),
-      VersionFeature.FeatureDescription(
         icon = null,
         titleId = MR.strings.v7_0_channels,
         descrId = null,
@@ -1024,13 +1019,6 @@ private val inheritedVersionDescriptions: List<VersionDescription> = listOf(
         icon = null,
         titleId = MR.strings.v7_1_supporter_badge_title,
         view = { modalManager -> SupporterBadgeWhatsNew(modalManager) }
-      ),
-      VersionFeature.FeatureDescription(
-        icon = MR.images.ic_alternate_email,
-        titleId = MR.strings.v7_1_simplex_names,
-        descrId = MR.strings.v7_1_simplex_names_descr,
-        learnMoreLink = "https://simplex.domains/?utm_source=$APP_UTM_SOURCE",
-        descrFrom = simplexNamesRegistrationStart to MR.strings.v7_1_simplex_names_open_descr
       ),
       VersionFeature.FeatureDescription(
         icon = MR.images.ic_bigtop_updates,

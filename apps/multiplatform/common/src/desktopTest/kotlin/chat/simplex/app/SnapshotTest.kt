@@ -271,7 +271,7 @@ class SnapshotTest {
       TimeZone.setDefault(TimeZone.getTimeZone("UTC"))
       simplexWindowState.windowState = WindowState(size = DpSize(SCENE_WIDTH.dp, SCENE_MAX_HEIGHT.dp))
       appPrefs.densityScale.set(1f)
-      appPrefs.oneHandUI.set(true)
+      appPrefs.oneHandUI.set(false)
       appPrefs.chatBottomBar.set(true)
       appPrefs.chatItemTail.set(true)
       appPrefs.privacyMediaBlurRadius.set(0)

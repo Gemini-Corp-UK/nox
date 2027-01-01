@@ -87,12 +87,6 @@ fun OnboardingConditionsView(chatModel: ChatModel) {
                 horizontalAlignment = Alignment.Start
               ) {
                 Text(
-                  stringResource(MR.strings.onboarding_conditions_private_chats_not_accessible),
-                  style = MaterialTheme.typography.body2,
-                  lineHeight = 22.sp
-                )
-                Spacer(Modifier.height(DEFAULT_PADDING))
-                Text(
                   stringResource(MR.strings.onboarding_conditions_by_using_you_agree),
                   style = MaterialTheme.typography.body2,
                   lineHeight = 22.sp
@@ -108,7 +102,7 @@ fun OnboardingConditionsView(chatModel: ChatModel) {
                       interactionSource = remember { MutableInteractionSource() },
                       indication = null
                     ) {
-                      ModalManager.fullscreen.showModal(endButtons = { ConditionsLinkButton() }) {
+                      ModalManager.fullscreen.showModal {
                         SimpleConditionsView(rhId = null) {
                           ModalManager.fullscreen.closeModal()
                           acceptConditions(selectedOperatorIds.value)
@@ -140,8 +134,6 @@ private fun OnboardingConditionsDesktop(selectedOperatorIds: MutableState<Set<Lo
             AppBarTitle(stringResource(MR.strings.onboarding_network_commitments), bottomPadding = DEFAULT_PADDING, withPadding = false, overrideTitleColor = MaterialTheme.colors.onBackground, textAlign = TextAlign.Center, lineHeight = 42.sp)
           }
           Column(Modifier.width(450.dp), horizontalAlignment = Alignment.Start) {
-            ReadableText(MR.strings.onboarding_conditions_private_chats_not_accessible, TextAlign.Start, padding = PaddingValues(), style = MaterialTheme.typography.body1)
-            Spacer(Modifier.height(DEFAULT_PADDING))
             ReadableText(MR.strings.onboarding_conditions_by_using_you_agree, TextAlign.Start, padding = PaddingValues(), style = MaterialTheme.typography.body1)
             Spacer(Modifier.height(DEFAULT_PADDING))
             Text(
@@ -154,7 +146,7 @@ private fun OnboardingConditionsDesktop(selectedOperatorIds: MutableState<Set<Lo
                   interactionSource = remember { MutableInteractionSource() },
                   indication = null
                 ) {
-                  ModalManager.fullscreen.showModal(forceAnimated = true, endButtons = { ConditionsLinkButton() }) {
+                  ModalManager.fullscreen.showModal(forceAnimated = true) {
                     SimpleConditionsView(rhId = null) {
                       ModalManager.fullscreen.closeModal()
                       acceptConditions(selectedOperatorIds.value)

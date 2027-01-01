@@ -8,8 +8,7 @@ channel, and subscribers read the posts. Anyone with the channel link can
 subscribe.
 
 Most channel settings are in the channel's chat info: tap the channel name in
-the chat toolbar. The chat toolbar is at the top on iOS and at the bottom by
-default on Android and desktop.
+the chat toolbar. The chat toolbar is at the top.
 
 ## How channels work
 
@@ -57,7 +56,7 @@ for example "2/3 relays active", and moves on when all of them are active. To
 move on earlier, tap **Continue** when at least one relay is active. To delete
 the new channel, tap **Cancel and delete channel**.
 
-Then the app shows the channel link and its QR code on the **Channel link**
+Then the app shows the channel link and its QR code on the **Channel QR code**
 screen. Share the link now or later, and tap **Continue** to open the channel.
 On desktop, the app opens the channel and shows the channel link next to it.
 
@@ -117,11 +116,12 @@ keep it.
 
 Anyone with the channel link can join the channel.
 
-- As the owner, tap **Channel link** in the chat info. The app shows the QR
-  code, **Share link** and **Share via chat**. Everyone who joins by the link
-  becomes a subscriber, and the link cannot be deleted.
-- Other members see the QR code, **Share link** and **Share via chat** in the
-  chat info.
+- As the owner, tap the three-dot menu at the top of the chat, then **Channel
+  QR code**. The app shows the QR code, **Share link**, **Download QR code**
+  and **Share via chat**. Everyone who joins by the link becomes a subscriber,
+  and the link cannot be deleted.
+- Other members see the QR code, **Share link**, **Download QR code** and
+  **Share via chat** in the chat info.
 
 With **Share via chat**, you choose a chat, and the app adds a channel card to
 your message there. Recipients tap the card to open the channel.

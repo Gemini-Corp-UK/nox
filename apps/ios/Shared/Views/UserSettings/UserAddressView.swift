@@ -194,38 +194,6 @@ struct UserAddressView: View {
         }
 
         Section {
-            NavigationLink {
-                let simplexName = if let d = chatModel.currentUser?.profile.contactDomain?.domain { "@\(d)" } else { "" }
-                SetSimplexDomainView(
-                    title: "Your SimpleX name",
-                    footer: "Let people connect to you via name registered with your SimpleX address.",
-                    prompt: "@yourname.simplex",
-                    simplexName: simplexName,
-                    broadcastWarning: NSLocalizedString("Profile update will be sent to your SimpleX contacts.", comment: "alert title"),
-                    save: { simplexDomain in
-                        do {
-                            let u = try await apiSetUserDomain(simplexDomain)
-                            await MainActor.run { chatModel.updateUser(u) }
-                            return true
-                        } catch {
-                            return false
-                        }
-                    }
-                )
-            } label: {
-                if let d = chatModel.currentUser?.profile.contactDomain?.domain {
-                    Label("\(d)", systemImage: "at")
-                } else {
-                    Label("Get SimpleX name", systemImage: "at")
-                }
-            }
-        } header: {
-            if chatModel.currentUser?.profile.contactDomain?.domain != nil {
-                Text("Your SimpleX name").foregroundColor(theme.colors.secondary)
-            }
-        }
-
-        Section {
             createOneTimeLinkButton()
         } header: {
             Text("Or to share privately")

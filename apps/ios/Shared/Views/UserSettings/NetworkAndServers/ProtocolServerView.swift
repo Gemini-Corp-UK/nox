@@ -138,7 +138,6 @@ struct ProtocolServerView: View {
         Section {
             rolePicker("To receive", $serverToEdit.roles.storage, defaultOn: inherited.storage)
             rolePicker("For private routing", $serverToEdit.roles.proxy, defaultOn: inherited.proxy)
-            rolePicker("To resolve names", $serverToEdit.roles.names, defaultOn: inherited.names)
         } header: {
             Text("Use for messages").foregroundColor(theme.colors.secondary)
         }

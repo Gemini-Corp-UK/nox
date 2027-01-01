@@ -221,9 +221,6 @@ private fun ServerRolesSection(server: MutableState<UserServer>, inherited: Serv
     RoleDropDown(stringResource(MR.strings.operator_use_for_messages_private_routing), server.value.roles.proxy, defaultOn = inherited.proxy) {
       server.value = server.value.copy(roles = server.value.roles.copy(proxy = it))
     }
-    RoleDropDown(stringResource(MR.strings.operator_use_for_names), server.value.roles.names, defaultOn = inherited.names) {
-      server.value = server.value.copy(roles = server.value.roles.copy(names = it))
-    }
   }
 }
 

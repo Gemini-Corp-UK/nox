@@ -690,12 +690,7 @@ private fun PasteLinkView(rhId: Long?, pastedLink: MutableState<String>, showQRC
           showQRCodeScanner.value = false
           withBGApi { connect(rhId, target.text, close) { pastedLink.value = "" } }
         }
-        is ConnectTarget.Name -> {
-          pastedLink.value = target.text
-          showQRCodeScanner.value = false
-          withBGApi { connect(rhId, target.text, close) { pastedLink.value = "" } }
-        }
-        null -> AlertManager.shared.showAlertMsg(
+        is ConnectTarget.Name, null -> AlertManager.shared.showAlertMsg(
           title = generalGetString(connectString(MR.strings.invalid_qr_code, MR.strings.invalid_contact_link)),
           text = generalGetString(MR.strings.the_text_you_pasted_is_not_a_link)
         )
