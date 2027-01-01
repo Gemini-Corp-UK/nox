@@ -218,13 +218,15 @@ private fun ModalData.NewChatSheetLayout(
         createGroup,
       )
     )
-    add(
-      Triple(
-        painterResource(MR.images.ic_bigtop_updates),
-        stringResource(MR.strings.create_channel_button),
-        createChannel,
+    if (CircleUi.showPublicChannel) {
+      add(
+        Triple(
+          painterResource(MR.images.ic_bigtop_updates),
+          stringResource(MR.strings.create_channel_button),
+          createChannel,
+        )
       )
-    )
+    }
   }
 
   @Composable
