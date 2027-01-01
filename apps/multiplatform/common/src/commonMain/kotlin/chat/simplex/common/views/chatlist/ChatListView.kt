@@ -609,10 +609,11 @@ private fun ChatListToolbar(userPickerState: MutableStateFlow<AnimatedViewState>
     title = {
       if (!shouldShowOnboarding()) {
         Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(DEFAULT_SPACE_AFTER_ICON)) {
+          CircleMark(size = 28.dp)
           Text(
             stringResource(MR.strings.your_chats),
             color = MaterialTheme.colors.onBackground,
-            fontWeight = FontWeight.SemiBold,
+            fontWeight = FontWeight.Bold,
           )
           SubscriptionStatusIndicator(
             click = {

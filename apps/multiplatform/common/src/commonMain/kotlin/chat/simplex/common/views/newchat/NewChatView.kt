@@ -119,7 +119,14 @@ fun ModalData.NewChatView(rh: RemoteHostInfo?, selection: NewChatOption, showQRC
   } else {
     BoxWithConstraints {
       ColumnWithScrollBar {
-        AppBarTitle(stringResource(MR.strings.new_chat), hostDevice(rh?.remoteHostId), bottomPadding = DEFAULT_PADDING)
+        CircleHeaderLockup(Modifier.padding(horizontal = DEFAULT_PADDING, vertical = 4.dp))
+        AppBarTitle(stringResource(MR.strings.new_chat), hostDevice(rh?.remoteHostId), bottomPadding = DEFAULT_PADDING_HALF)
+        Text(
+          stringResource(MR.strings.circle_connect_someone),
+          Modifier.padding(horizontal = DEFAULT_PADDING, vertical = 4.dp),
+          style = MaterialTheme.typography.body1,
+          color = MaterialTheme.colors.onBackground,
+        )
         val scope = rememberCoroutineScope()
         val pagerState = rememberPagerState(
           initialPage = selection.value.ordinal,

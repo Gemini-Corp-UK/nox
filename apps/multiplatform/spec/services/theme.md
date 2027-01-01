@@ -314,41 +314,41 @@ Four built-in color palettes, each consisting of a Material `Colors` and an `App
 
 | Property | Value | Notes |
 |---|---|---|
-| `primary` | `CircleSun` | `#FFC93C` |
-| `background` | `CircleNight` | `#172033` |
-| `surface` | `CircleNightSurface` | `#243152` |
-| `sentMessage` | `#3A5A9A` | Bright night blue |
-| `receivedMessage` | `#2A6B58` | Night mint |
+| `primary` | `CircleBlue` | `#365C9A` |
+| `background` | `CircleNavy` | `#142847` |
+| `surface` | `CircleNightSurface` | `#1C3458` |
+| `sentMessage` | `#3A5A9A` | Night blue |
+| `receivedMessage` | `#24483A` | Night green |
 
 ### LightColorPalette ([line 695](../../common/src/commonMain/kotlin/chat/simplex/common/ui/theme/Theme.kt#L695))
 
 | Property | Value | Notes |
 |---|---|---|
-| `primary` | `CircleSky` | `#0B6BCB` |
-| `background` | `CircleCream` | `#FFF6E8` |
+| `primary` | `CircleBlue` | `#365C9A` |
+| `background` | `CircleCream` | `#FCF7EC` |
 | `surface` | `White` | |
-| `sentMessage` | `#FFE08A` | Sunny yellow |
-| `receivedMessage` | `#D8F5E7` | Mint |
+| `sentMessage` | `#C9D9F2` | Soft blue |
+| `receivedMessage` | `White` | White |
 
 ### SimplexColorPalette ([line 717](../../common/src/commonMain/kotlin/chat/simplex/common/ui/theme/Theme.kt#L717))
 
 | Property | Value | Notes |
 |---|---|---|
-| `primary` | `#5EEAD4` | Mint |
-| `primaryVariant` | `#2DD4BF` | Deeper mint |
-| `background` | `#14213D` | Playful navy |
-| `surface` | `#1C2C52` | Raised navy |
-| `title` | `#5EEAD4` | Mint |
+| `primary` | `CircleBlue` | `#365C9A` |
+| `primaryVariant` | `#7BA3D9` | Lighter blue |
+| `background` | `CircleNavy` | `#142847` |
+| `surface` | `#1C3458` | Raised navy |
+| `title` | `CircleCream` | `#FCF7EC` |
 
 ### BlackColorPalette ([line 739](../../common/src/commonMain/kotlin/chat/simplex/common/ui/theme/Theme.kt#L739))
 
 | Property | Value | Notes |
 |---|---|---|
-| `primary` | `CircleCoral` | `#FF6B4A` |
+| `primary` | `CircleBlue` | `#365C9A` |
 | `background` | `#121212` | Near-black |
 | `surface` | `#1E1E1E` | Raised dark |
-| `sentMessage` | `#5A3040` | Coral night |
-| `receivedMessage` | `#24483A` | Mint night |
+| `sentMessage` | `#2C4570` | Night blue |
+| `receivedMessage` | `#24483A` | Night green |
 
 ---
 
