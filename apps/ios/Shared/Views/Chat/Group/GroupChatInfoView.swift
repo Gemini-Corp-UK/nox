@@ -155,16 +155,6 @@ struct GroupChatInfoView: View {
                         }
                     }
 
-                    if groupInfo.useRelays && groupInfo.isOwner && groupLink != nil {
-                        Section {
-                            channelSimplexNameButton()
-                        } header: {
-                            if groupInfo.groupProfile.publicGroup?.publicGroupAccess?.groupDomainClaim?.shortName != nil {
-                                Text("Channel SimpleX name").foregroundColor(theme.colors.secondary)
-                            }
-                        }
-                    }
-
                     Section {
                         if groupInfo.isOwner && groupInfo.businessChat == nil {
                             editGroupButton()
@@ -343,7 +333,6 @@ struct GroupChatInfoView: View {
                     .lineLimit(4)
                     .fixedSize(horizontal: false, vertical: true)
             }
-            groupSimplexNameView(groupInfo) { groupInfo = $0 }
             if let webPage = groupInfo.groupProfile.publicGroup?.publicGroupAccess?.groupWebPage {
                 Button { openBrowserAlert(uri: webPage) } label: {
                     Text(webPage)
@@ -687,38 +676,6 @@ struct GroupChatInfoView: View {
                 .navigationBarTitleDisplayMode(.large)
         } label: {
             Label(title, systemImage: "globe")
-        }
-    }
-
-    private func channelSimplexNameButton() -> some View {
-        NavigationLink {
-            let domain = if let d = groupInfo.groupProfile.publicGroup?.publicGroupAccess?.groupDomainClaim?.shortName { "#\(d)" } else { "" }
-            SetSimplexDomainView(
-                title: "SimpleX name",
-                footer: "Let people join via name registered with this channel link.",
-                prompt: "#channelname.simplex",
-                simplexName: domain,
-                save: { domain in
-                    do {
-                        var access = groupInfo.groupProfile.publicGroup?.publicGroupAccess ?? PublicGroupAccess()
-                        access.groupDomainClaim = domain.map { SimplexDomainClaim(domain: $0) }
-                        let gInfo = try await apiSetPublicGroupAccess(groupInfo.groupId, access: access)
-                        await MainActor.run {
-                            chatModel.updateGroup(gInfo)
-                            groupInfo = gInfo
-                        }
-                        return true
-                    } catch {
-                        return false
-                    }
-                }
-            )
-        } label: {
-            if let d = groupInfo.groupProfile.publicGroup?.publicGroupAccess?.groupDomainClaim?.shortName {
-                Label("\(d)", systemImage: "number")
-            } else {
-                Label("Get SimpleX name", systemImage: "number")
-            }
         }
     }
 

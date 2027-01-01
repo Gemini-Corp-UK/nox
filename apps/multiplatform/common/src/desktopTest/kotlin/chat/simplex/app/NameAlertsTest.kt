@@ -399,19 +399,16 @@ class NameAlertsTest : RecordedApiTest() {
   }
 
   @Test
-  fun chatListSearchShowsChatsOfName() = recorded("names/search-team") {
+  fun chatListSearchDoesNotOfferNameConnection() = recorded("names/search-team") {
     ChatModel.chatRunning.value = true
     setContent {
       CompositionLocalProvider(LocalAppBarHandler provides rememberAppBarHandler()) {
         ChatListView(ChatModel, MutableStateFlow(AnimatedViewState.GONE), {}, false)
       }
     }
-    val names = listOf("alice", "team")
-    val shownBefore = names.associateWith { onAllNodesWithText(it).fetchSemanticsNodes().size }
     onNode(hasSetTextAction()).performTextInput("team.simplex")
-    waitUntil(timeoutMillis = 5_000) { names.all { onAllNodesWithText(it).fetchSemanticsNodes().size > shownBefore.getValue(it) } }
-    assertEquals(setOf("@2", "#1"), chatIds().toSet())
-    onNodeWithText("Connect to team.simplex").assertExists()
+    waitForIdle()
+    assertTrue(onAllNodesWithText("Connect to team.simplex").fetchSemanticsNodes().isEmpty())
   }
 
   @Test

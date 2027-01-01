@@ -276,7 +276,7 @@ final class NameAlertsTests: RecordedAPITestCase {
     }
 
     @MainActor
-    func testChatListSearchShowsChatsOfName() async throws {
+    func testChatListSearchDoesNotOfferNameConnection() async throws {
         try recorded("names/search-team")
         let state = SearchState()
         let window = UIWindow(windowScene: try XCTUnwrap(UIApplication.shared.connectedScenes.compactMap { $0 as? UIWindowScene }.first))
@@ -285,8 +285,9 @@ final class NameAlertsTests: RecordedAPITestCase {
         defer { window.isHidden = true }
         try await Task.sleep(nanoseconds: 100_000_000)
         state.searchText = "team.simplex"
-        try await waitFor { state.filtered == ["@2", "#1"] }
-        XCTAssertEqual(Set(ChatModel.shared.chats.map(\.id)), ["@2", "#1"])
+        try await Task.sleep(nanoseconds: 500_000_000)
+        XCTAssertEqual(state.filtered, [])
+        XCTAssertFalse(requests().contains { $0.contains("team.simplex") })
     }
 }
 

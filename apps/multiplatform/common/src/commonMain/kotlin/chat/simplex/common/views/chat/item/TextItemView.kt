@@ -644,11 +644,7 @@ fun MarkdownText (
               }
             }
             is Format.SimplexName -> {
-              hasLinks = true
-              val ftStyle = Format.linkStyle
-              withAnnotation(tag = "SIMPLEX_NAME", annotation = i.toString()) {
-                withStyle(ftStyle) { append(ft.text) }
-              }
+              append(ft.text)
             }
             is Format.ChainAddressLink ->
               if (messageSigned == null) {
@@ -739,13 +735,6 @@ fun MarkdownText (
               withAnnotation("WEB_URL") { a -> openBrowserAlert(a.item, uriHandler, clipboard) }
               withAnnotation("OTHER_URL") { a -> safeOpenUri(a.item, uriHandler) }
               withAnnotation("SIMPLEX_URL") { a -> uriHandler.openVerifiedSimplexUri(a.item) }
-              withAnnotation("SIMPLEX_NAME") { a ->
-                val idx = a.item.toIntOrNull()
-                val nameText = idx?.let { formattedText.getOrNull(it) }?.text
-                // The name string is routed through the same connect path as a
-                // link; planAndConnect resolves it on the core (name target).
-                if (nameText != null) uriHandler.openVerifiedSimplexUri(nameText)
-              }
               withAnnotation("CHAIN_ADDRESS") { a ->
                 val link = a.item.toIntOrNull()?.let { formattedText.getOrNull(it)?.format } as? Format.ChainAddressLink
                 if (link != null && messageSigned != null) showOpenWalletAlert(link, messageSigned, uriHandler, clipboard)

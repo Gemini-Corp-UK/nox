@@ -676,7 +676,7 @@ fun connectIfOpenedViaUri(rhId: Long?, uri: String, chatModel: ChatModel) {
     // branched on the scheme before the connection dispatch, which an app link must never reach
     // an app link must not tear down a redemption in flight
     if (!isBadgeLinkIssuing()) openAppLink(rhId, uri)
-  } else if (qrOnlyConnections && strConnectTarget(uri) !is ConnectTarget.Name && nameSearchCandidate(uri) == null) {
+  } else if (qrOnlyConnections) {
     showQROnlyConnectionAlert()
   } else {
     withBGApi {
@@ -1022,16 +1022,7 @@ private fun isNameLabel(s: String): Boolean = s.length in 1..63 && nameLabelRege
 // dot-separated ASCII labels; a dotless word is completed with the default top-level part. Returns
 // the string to send (keeping @/# so the type is preserved), or null when the text is not a name.
 internal fun nameSearchCandidate(str: String): String? {
-  val text = str.trim()
-  val prefix = text.firstOrNull()?.takeIf { it == '@' || it == '#' }
-  val core = if (prefix != null) text.substring(1) else text
-  val labels = core.split(".")
-  if (core.isEmpty() || labels.any { !isNameLabel(it) }) return null
-  return when {
-    labels.size > 1 -> text                                            // already has a top-level part
-    core.length >= MIN_NAME_LENGTH -> "${prefix ?: ""}$core.$DEFAULT_NAME_TLD"
-    else -> null
-  }
+  return null
 }
 
 // The list tags and the connect-by-name row share one slot. When there is no name, the tags show; on

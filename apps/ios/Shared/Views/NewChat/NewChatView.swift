@@ -652,10 +652,7 @@ private struct ConnectView: View {
                         case let .link(text, _, _):
                             pastedLink = text
                             connect(pastedLink)
-                        case let .name(text, _):
-                            pastedLink = text
-                            connect(pastedLink)
-                        case .none:
+                        case .name, .none:
                             alert = .newChatSomeAlert(alert: SomeAlert(
                                 alert: mkAlert(title: "Invalid link", message: "The text you pasted is not a SimpleX link."),
                                 id: "pasteLinkView: code is not a SimpleX link"
