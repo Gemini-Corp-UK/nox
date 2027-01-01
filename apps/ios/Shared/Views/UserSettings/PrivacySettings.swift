@@ -16,7 +16,6 @@ struct PrivacySettings: View {
     @AppStorage(GROUP_DEFAULT_PRIVACY_LINK_PREVIEWS, store: groupDefaults) private var useLinkPreviews = true
     @AppStorage(GROUP_DEFAULT_PRIVACY_SANITIZE_LINKS, store: groupDefaults) private var privacySanitizeLinks = false
     @AppStorage(DEFAULT_PRIVACY_SHOW_CHAT_PREVIEWS) private var showChatPreviews = true
-    @AppStorage(DEFAULT_PRIVACY_VERIFY_SIMPLEX_NAMES) private var verifySimplexNames = false
     @AppStorage(DEFAULT_PRIVACY_SAVE_LAST_DRAFT) private var saveLastDraft = true
     @AppStorage(DEFAULT_PRIVACY_SHOW_SIGNATURE) private var showSignature = true
     @AppStorage(DEFAULT_PRIVACY_SHOW_FILE_ENCRYPTION) private var showFileEncryption = true
@@ -198,9 +197,6 @@ struct PrivacySettings: View {
                         m.draft = nil
                         m.draftChatId = nil
                     }
-                }
-                settingsRow("number", color: theme.colors.secondary) {
-                    Toggle("Verify SimpleX names", isOn: $verifySimplexNames)
                 }
                 // hidden until message signing is user-facing (recipient-only stage)
 //                settingsRow("checkmark.seal", color: theme.colors.secondary) {

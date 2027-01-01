@@ -901,10 +901,10 @@
   <string name="to_start_a_new_chat_help_header">To start a new chat</string>
   <string name="chat_help_tap_button">Tap the new chat button</string>
   <string name="above_then_preposition_continuation">, then:</string>
-  <string name="add_contact_button_to_create_link_or_connect_via_link"><![CDATA[<b>Add contact</b>: to create a new invitation link, or connect via a link you received.]]></string>
+  <string name="add_contact_button_to_create_link_or_connect_via_link"><![CDATA[<b>Add contact</b>: to show a new QR code, or scan the QR code of another person.]]></string>
   <string name="create_group_button_to_create_new_group"><![CDATA[<b>Create group</b>: to create a new group.]]></string>
-  <string name="to_connect_via_link_title">To connect via link</string>
-  <string name="if_you_received_simplex_invitation_link_you_can_open_in_browser">If you received NOX invitation link, you can open it in your browser:</string>
+  <string name="to_connect_via_link_title">To connect via QR code</string>
+  <string name="if_you_received_simplex_invitation_link_you_can_open_in_browser">Ask the other person to show their NOX QR code, then choose Scan QR code in the app.</string>
   <string name="desktop_scan_QR_code_from_app_via_scan_QR_code"><![CDATA[💻 desktop: scan displayed QR code from the app, via <b>Scan QR code</b>.]]></string>
   <string name="mobile_tap_open_in_mobile_app_then_tap_connect_in_app"><![CDATA[📱 mobile: tap <b>Open in mobile app</b>, then tap <b>Connect</b> in the app.]]></string>
 
@@ -1448,10 +1448,6 @@
   <string name="onboarding_conditions_private_chats_not_accessible">Operators commit to:\n- Be independent\n- Minimize metadata usage\n- Run verified open-source code</string>
   <string name="onboarding_conditions_by_using_you_agree">You commit to:\n- Only legal content in public groups\n- Respect other users — no spam</string>
   <string name="onboarding_conditions_privacy_policy_and_conditions_of_use">Conditions of use.</string>
-  <string name="nox_conditions_application_title">NOX application</string>
-  <string name="nox_conditions_application_body">NOX is the application used to send and receive messages. Official NOX application terms have not yet been published and must be prepared before public release.</string>
-  <string name="nox_conditions_operator_title">Network operator conditions</string>
-  <string name="nox_conditions_operator_body">The conditions below are the original terms of the network operators. NOX does not operate these servers and does not replace those agreements. Accepting continues to record the existing operator conditions.</string>
   <string name="onboarding_conditions_accept">Accept</string>
   <string name="onboarding_choose_server_operators">Server operators</string>
   <string name="onboarding_network_operators">Network operators</string>
@@ -2033,6 +2029,8 @@
   <string name="button_welcome_message">Welcome message</string>
   <string name="group_link">Group link</string>
   <string name="channel_link">Channel link</string>
+  <string name="channel_qr_code">Channel QR code</string>
+  <string name="download_qr_code">Download QR code</string>
   <string name="channel_webpage">Channel webpage</string>
   <string name="group_webpage">Group webpage</string>
   <string name="advanced_options">Advanced options</string>

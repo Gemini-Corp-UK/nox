@@ -323,27 +323,6 @@ fun OperatorViewLayout(
               }
             )
           }
-          SectionItemView(padding = PaddingValues(horizontal = DEFAULT_PADDING)) {
-            Text(
-              stringResource(MR.strings.operator_use_for_names),
-              Modifier.padding(end = 24.dp),
-              color = Color.Unspecified
-            )
-            Spacer(Modifier.fillMaxWidth().weight(1f))
-            DefaultSwitch(
-              checked = userServers.value[operatorIndex].operator_.smpRoles.names,
-              onCheckedChange = { enabled ->
-                userServers.value = userServers.value.toMutableList().apply {
-                  this[operatorIndex] = this[operatorIndex].copy(
-                    operator = this[operatorIndex].operator?.copy(
-                      smpRoles = this[operatorIndex].operator?.smpRoles?.copy(names = enabled) ?: ServerRoles(storage = false, proxy = false, names = enabled)
-                    )
-                  )
-                }
-              }
-            )
-          }
-
         }
         val smpErr = globalSMPServersError(serverErrors.value)
         if (smpErr != null) {
@@ -679,9 +658,6 @@ private fun SingleOperatorUsageConditionsView(
   fun UsageConditionsDestinationView(close: () -> Unit) {
     ColumnWithScrollBar(modifier = Modifier.fillMaxSize()) {
       AppBarTitle(stringResource(MR.strings.operator_conditions_of_use), enableAlphaChanges = false)
-      Column(Modifier.padding(horizontal = DEFAULT_PADDING)) {
-        NoxConditionsIntro()
-      }
       Column(modifier = Modifier.weight(1f).padding(end = DEFAULT_PADDING, start = DEFAULT_PADDING, bottom = DEFAULT_PADDING, top = DEFAULT_PADDING_HALF)) {
         ConditionsTextView(rhId)
       }
@@ -703,7 +679,6 @@ private fun SingleOperatorUsageConditionsView(
 
   ColumnWithScrollBar(modifier = Modifier.fillMaxSize().padding(horizontal = DEFAULT_PADDING)) {
     AppBarTitle(String.format(stringResource(MR.strings.use_servers_of_operator_x), operator.tradeName), enableAlphaChanges = false, withPadding = false)
-    NoxConditionsIntro()
     if (operator.conditionsAcceptance is ConditionsAcceptance.Accepted) {
       // In current UI implementation this branch doesn't get shown - as conditions can't be opened from inside operator once accepted
       Column(modifier = Modifier.weight(1f).padding(top = DEFAULT_PADDING_HALF, bottom = DEFAULT_PADDING)) {
@@ -738,39 +713,6 @@ private fun SingleOperatorUsageConditionsView(
 }
 
 val defaultConditionsLink = "https://github.com/simplex-chat/simplex-chat/blob/stable/PRIVACY.md"
-
-@Composable
-fun NoxConditionsIntro() {
-  Column(Modifier.fillMaxWidth().padding(bottom = DEFAULT_PADDING_HALF)) {
-    Text(
-      stringResource(MR.strings.nox_conditions_application_title),
-      style = MaterialTheme.typography.body1,
-      fontWeight = FontWeight.Medium,
-      color = MaterialTheme.colors.onBackground
-    )
-    Spacer(Modifier.height(6.dp))
-    Text(
-      stringResource(MR.strings.nox_conditions_application_body),
-      style = MaterialTheme.typography.body2,
-      color = MaterialTheme.colors.onBackground,
-      lineHeight = 20.sp
-    )
-    Spacer(Modifier.height(DEFAULT_PADDING))
-    Text(
-      stringResource(MR.strings.nox_conditions_operator_title),
-      style = MaterialTheme.typography.body1,
-      fontWeight = FontWeight.Medium,
-      color = MaterialTheme.colors.onBackground
-    )
-    Spacer(Modifier.height(6.dp))
-    Text(
-      stringResource(MR.strings.nox_conditions_operator_body),
-      style = MaterialTheme.typography.body2,
-      color = MaterialTheme.colors.onBackground,
-      lineHeight = 20.sp
-    )
-  }
-}
 
 @Composable
 fun ConditionsTextView(

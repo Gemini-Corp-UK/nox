@@ -18,11 +18,13 @@ import dev.icerock.moko.resources.compose.painterResource
 import dev.icerock.moko.resources.compose.stringResource
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import boofcv.alg.fiducial.qrcode.QrCode
 import chat.simplex.common.model.*
 import chat.simplex.common.platform.*
 import chat.simplex.common.ui.theme.*
 import chat.simplex.common.views.helpers.*
 import chat.simplex.common.views.newchat.*
+import kotlinx.coroutines.launch
 import chat.simplex.common.views.usersettings.SettingsActionItem
 import chat.simplex.res.*
 
@@ -193,7 +195,7 @@ fun GroupLinkLayout(
   }
 
   ColumnWithScrollBar {
-    AppBarTitle(stringResource(if (isChannel) MR.strings.channel_link else MR.strings.group_link))
+    AppBarTitle(stringResource(if (isChannel) MR.strings.channel_qr_code else MR.strings.group_link))
     Text(
       stringResource(if (isChannel) MR.strings.you_can_share_channel_link_anybody_will_be_able_to_connect else MR.strings.you_can_share_group_link_anybody_will_be_able_to_connect),
       Modifier.padding(start = DEFAULT_PADDING, end = DEFAULT_PADDING, bottom = 12.dp),
@@ -263,6 +265,9 @@ fun GroupLinkLayout(
             iconColor = MaterialTheme.colors.primary,
             textColor = MaterialTheme.colors.primary,
           )
+          if (isChannel) {
+            DownloadQRCodeButton(groupLink.connLinkContact.simplexChatUri(short = showShortLink.value))
+          }
           if (shareGroupInfo != null && isChannel) {
             SettingsActionItem(
               painterResource(MR.images.ic_forward),
@@ -299,6 +304,28 @@ fun GroupLinkLayout(
     }
     SectionBottomSpacer()
   }
+}
+
+@Composable
+fun DownloadQRCodeButton(connReq: String) {
+  val scope = rememberCoroutineScope()
+  val saveLauncher = rememberFileChooserLauncher(false) { to ->
+    if (to != null) {
+      withBGApi {
+        val image = qrCodeBitmap(connReq, 1024, QrCode.ErrorLevel.L)
+        if (image != null) {
+          writePngImage(image, to)
+        }
+      }
+    }
+  }
+  SettingsActionItem(
+    painterResource(MR.images.ic_download),
+    stringResource(MR.strings.download_qr_code),
+    click = { scope.launch { saveLauncher.launch("channel-qr.png") } },
+    iconColor = MaterialTheme.colors.primary,
+    textColor = MaterialTheme.colors.primary,
+  )
 }
 
 @Composable

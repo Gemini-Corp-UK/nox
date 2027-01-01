@@ -963,12 +963,8 @@ func messageText(
                         t = mentionText(memberName)
                     }
                 }
-            case let .simplexName(nameInfo):
-                attrs = linkAttrs()
-                if !preview {
-                    attrs[nameAttrKey] = nameInfo
-                    handleTaps = true
-                }
+            case .simplexName:
+                ()
             case let .chainAddressLink(showText, chainAddress, shortAddress, amount, walletUri):
                 if let messageSigned {
                     let linkText = chainAddress.linkText(showText, shortAddress: shortAddress, amount: amount, messageSigned: messageSigned)

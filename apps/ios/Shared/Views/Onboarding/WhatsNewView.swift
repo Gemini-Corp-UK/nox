@@ -689,11 +689,6 @@ private let versionDescriptions: [VersionDescription] = [
             ))
         ] : []) + [
             .feature(Description(
-                icon: "at",
-                title: "SimpleX public names (BETA)",
-                description: "Public names for your channel or business."
-            )),
-            .feature(Description(
                 icon: nil,
                 title: "Better channels 📢",
                 description: nil,
@@ -726,13 +721,6 @@ private let versionDescriptions: [VersionDescription] = [
                 icon: nil,
                 title: "Supporter badges",
                 view: { SupporterBadgeWhatsNew() }
-            )),
-            .feature(Description(
-                icon: "at",
-                title: "SimpleX public names",
-                description: "Registration opens December 12.",
-                learnMore: URL(string: "https://simplex.domains/?utm_source=app_ios"),
-                descriptionFrom: (simplexNamesRegistrationStart, "Registration is open.")
             )),
             .feature(Description(
                 icon: "antenna.radiowaves.left.and.right",

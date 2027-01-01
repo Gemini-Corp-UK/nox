@@ -57,8 +57,6 @@ fun ChatHelpView(addContact: (() -> Unit)? = null) {
     ) {
       Text(stringResource(MR.strings.to_connect_via_link_title), style = MaterialTheme.typography.h2)
       Text(stringResource(MR.strings.if_you_received_simplex_invitation_link_you_can_open_in_browser), lineHeight = 22.sp)
-      Text(annotatedStringResource(MR.strings.desktop_scan_QR_code_from_app_via_scan_QR_code), lineHeight = 22.sp)
-      Text(annotatedStringResource(MR.strings.mobile_tap_open_in_mobile_app_then_tap_connect_in_app), lineHeight = 22.sp)
     }
 
     Column(

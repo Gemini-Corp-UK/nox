@@ -10,6 +10,7 @@ import chat.simplex.common.model.CIFile
 import chat.simplex.common.model.readCryptoFile
 import chat.simplex.common.platform.*
 import chat.simplex.common.simplexWindowState
+import chat.simplex.res.*
 import java.awt.image.BufferedImage
 import java.io.ByteArrayInputStream
 import java.io.File
@@ -233,6 +234,16 @@ internal fun imageSampleSize(width: Int, height: Int, maxDimension: Int): Int {
 
 // LALAL implement to support animated drawable
 actual fun getDrawableFromUri(uri: URI, withAlertOnException: Boolean): Any? = null
+
+actual fun writePngImage(image: ImageBitmap, to: URI) {
+  try {
+    to.outputStream().use { ImageIO.write(image.toAwtImage(), "png", it) }
+    showToast(generalGetString(MR.strings.file_saved))
+  } catch (e: Exception) {
+    showToast(generalGetString(MR.strings.error_saving_file))
+    Log.e(TAG, "Util.kt writePngImage error: ${e.message}")
+  }
+}
 
 actual suspend fun saveTempImageUncompressed(image: ImageBitmap, asPng: Boolean): File? {
   val file = simplexWindowState.saveDialog.awaitResult()

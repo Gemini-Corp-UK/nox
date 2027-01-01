@@ -165,10 +165,11 @@ fun showFullMessage(chatsCtx: ChatModel.ChatsContext, chat: Chat, ci: ChatItem) 
 @Composable
 private fun FullMessageScreen(chat: Chat, item: ChatItem, layout: ChatLayoutMode, content: @Composable () -> Unit) {
   val chatInfo = chat.chatInfo
-  val perChatTheme = remember(chatInfo, CurrentColors.value.base) { if (chatInfo is ChatInfo.Direct) chatInfo.contact.uiThemes?.preferredMode(!CurrentColors.value.colors.isLight) else if (chatInfo is ChatInfo.Group) chatInfo.groupInfo.uiThemes?.preferredMode(!CurrentColors.value.colors.isLight) else null }
+  val currentColors by CurrentColors.collectAsState()
+  val perChatTheme = remember(chatInfo, currentColors.base) { if (chatInfo is ChatInfo.Direct) chatInfo.contact.uiThemes?.preferredMode(!currentColors.colors.isLight) else if (chatInfo is ChatInfo.Group) chatInfo.groupInfo.uiThemes?.preferredMode(!currentColors.colors.isLight) else null }
   val overrides = if (perChatTheme != null) ThemeManager.currentColors(null, perChatTheme, chatModel.currentUser.value?.uiThemes, appPrefs.themeOverrides.get()) else null
   CompositionLocalProvider(LocalChatLayout provides layout, LocalBubbleLayout provides (layout != ChatLayoutMode.Terminal)) {
-    SimpleXThemeOverride(overrides ?: CurrentColors.collectAsState().value) {
+    SimpleXThemeOverride(overrides ?: currentColors) {
       ColumnWithScrollBar {
         AppBarTitle(generalGetString(if (item.localNote) MR.strings.saved_message_title else if (item.chatDir.sent) MR.strings.sent_message else MR.strings.received_message))
         content()
@@ -643,11 +644,7 @@ fun MarkdownText (
               }
             }
             is Format.SimplexName -> {
-              hasLinks = true
-              val ftStyle = Format.linkStyle
-              withAnnotation(tag = "SIMPLEX_NAME", annotation = i.toString()) {
-                withStyle(ftStyle) { append(ft.text) }
-              }
+              append(ft.text)
             }
             is Format.ChainAddressLink ->
               if (messageSigned == null) {
@@ -738,13 +735,6 @@ fun MarkdownText (
               withAnnotation("WEB_URL") { a -> openBrowserAlert(a.item, uriHandler, clipboard) }
               withAnnotation("OTHER_URL") { a -> safeOpenUri(a.item, uriHandler) }
               withAnnotation("SIMPLEX_URL") { a -> uriHandler.openVerifiedSimplexUri(a.item) }
-              withAnnotation("SIMPLEX_NAME") { a ->
-                val idx = a.item.toIntOrNull()
-                val nameText = idx?.let { formattedText.getOrNull(it) }?.text
-                // The name string is routed through the same connect path as a
-                // link; planAndConnect resolves it on the core (name target).
-                if (nameText != null) uriHandler.openVerifiedSimplexUri(nameText)
-              }
               withAnnotation("CHAIN_ADDRESS") { a ->
                 val link = a.item.toIntOrNull()?.let { formattedText.getOrNull(it)?.format } as? Format.ChainAddressLink
                 if (link != null && messageSigned != null) showOpenWalletAlert(link, messageSigned, uriHandler, clipboard)
