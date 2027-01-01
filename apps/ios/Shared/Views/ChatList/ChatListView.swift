@@ -999,19 +999,7 @@ private func isNameLabel(_ s: String) -> Bool {
 // dot-separated ASCII labels; a dotless word is completed with the default top-level part. Returns
 // the string to send (keeping @/# so the type is preserved), or nil when the text is not a name.
 func nameSearchCandidate(_ str: String) -> String? {
-    let text = str.trimmingCharacters(in: .whitespaces)
-    let prefix: Character? = text.first.flatMap { $0 == "@" || $0 == "#" ? $0 : nil }
-    let core = prefix != nil ? String(text.dropFirst()) : text
-    if core.isEmpty { return nil }
-    let labels = core.split(separator: ".", omittingEmptySubsequences: false)
-    if labels.contains(where: { !isNameLabel(String($0)) }) { return nil }
-    if labels.count > 1 {
-        return text                                            // already has a top-level part
-    } else if core.count >= MIN_NAME_LENGTH {
-        return "\(prefix.map(String.init) ?? "")\(core).\(DEFAULT_NAME_TLD)"
-    } else {
-        return nil
-    }
+    nil
 }
 
 struct TagsView: View {
