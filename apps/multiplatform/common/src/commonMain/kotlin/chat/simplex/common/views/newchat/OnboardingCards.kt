@@ -295,6 +295,53 @@ private fun OnboardingPageLayout(
 
 @Composable
 fun ConnectOnboardingView() {
+  if (!CircleUi.showConnectViaLink && !CircleUi.showOneTimeLink) {
+    CircleConnectOnboardingView()
+  } else {
+    OriginalConnectOnboardingView()
+  }
+}
+
+@Composable
+private fun CircleConnectOnboardingView() {
+  val isLandscape = appPlatform.isDesktop || windowOrientation() == WindowOrientation.LANDSCAPE
+  OnboardingPageLayout(title = stringResource(MR.strings.talk_to_someone)) { _ ->
+    CardPair(isLandscape, CARD_HEIGHT_RATIO,
+      card1 = {
+        OnboardingCardView(
+          imageName = MR.images.card_connect_via_link_alpha,
+          imageNameLight = MR.images.card_connect_via_link_alpha_light,
+          icon = MR.images.ic_qr_code_scanner,
+          title = stringResource(MR.strings.scan_QR_code),
+          labelHeightRatio = 0.132f,
+          onClick = {
+            ModalManager.start.showModalCloseable { close ->
+              NewChatView(chatModel.currentRemoteHost.value, NewChatOption.CONNECT, showQRCodeScanner = appPlatform.isAndroid, onboarding = true, close = close)
+            }
+          }
+        )
+      },
+      card2 = {
+        OnboardingCardView(
+          imageName = MR.images.card_create_your_public_address_alpha,
+          imageNameLight = MR.images.card_create_your_public_address_alpha_light,
+          icon = MR.images.ic_qr_code,
+          title = stringResource(if (chatModel.userAddress.value != null) MR.strings.your_public_address else MR.strings.create_simplex_address),
+          subtitle = stringResource(MR.strings.for_anyone_to_reach_you),
+          labelHeightRatio = 0.195f,
+          onClick = {
+            ModalManager.start.showModalCloseable { close ->
+              UserAddressView(chatModel = chatModel, shareViaProfile = false, autoCreateAddress = true, onboarding = true, close = close)
+            }
+          }
+        )
+      }
+    )
+  }
+}
+
+@Composable
+private fun OriginalConnectOnboardingView() {
   val pagerState = rememberPagerState(initialPage = 0) { 2 }
   val scope = rememberCoroutineScope()
 

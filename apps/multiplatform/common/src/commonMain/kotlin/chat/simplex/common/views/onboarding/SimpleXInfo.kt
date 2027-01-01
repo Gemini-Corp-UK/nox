@@ -89,12 +89,12 @@ fun SimpleXInfoLayout(
     NoxWelcomeContent(user, onboardingStage, showActions = onboarding)
   }
   if (onboarding) {
-    SimpleXThemeOverride(ThemeManager.ActiveTheme("NOX", DefaultTheme.BLACK, BlackColorPalette, BlackColorPaletteApp)) {
+    SimpleXThemeOverride(ThemeManager.ActiveTheme("Circle", DefaultTheme.LIGHT, LightColorPalette, LightColorPaletteApp)) {
       content()
     }
     if (appPlatform.isAndroid) {
       DisposableEffect(Unit) {
-        platform.androidSetStatusAndNavigationBarAppearance(false, false, blackNavBar = true)
+        platform.androidSetStatusAndNavigationBarAppearance(true, true)
         onDispose {
           val light = CurrentColors.value.colors.isLight
           platform.androidSetStatusAndNavigationBarAppearance(light, light)
@@ -124,7 +124,7 @@ private fun NoxWelcomeContent(
   Box(
     Modifier
       .fillMaxSize()
-      .background(if (onboarding) Color.Black else MaterialTheme.colors.background)
+      .background(MaterialTheme.colors.background)
       .systemBarsPadding()
   ) {
     Column(
@@ -135,23 +135,25 @@ private fun NoxWelcomeContent(
       horizontalAlignment = Alignment.CenterHorizontally
     ) {
       Spacer(Modifier.weight(1f))
-      Image(
-        painter = painterResource(if (onboarding || isInDarkTheme()) MR.images.logo_light else MR.images.logo),
-        contentDescription = stringResource(MR.strings.image_descr_simplex_logo),
-        contentScale = ContentScale.FillWidth,
-        modifier = Modifier.widthIn(max = 220.dp).fillMaxWidth(0.62f)
+      CircleLockup(
+        markSize = 176.dp,
+        showTagline = true,
+        wordmarkColor = MaterialTheme.colors.onBackground,
+        taglineColor = CircleBlue,
+        wordmarkSize = 48.sp,
       )
       if (!onboarding) {
         Text(
           String.format(stringResource(MR.strings.about_nox_version), NOX_PUBLIC_VERSION),
           color = MaterialTheme.colors.secondary,
-          modifier = Modifier.padding(bottom = DEFAULT_PADDING)
+          modifier = Modifier.padding(top = DEFAULT_PADDING, bottom = DEFAULT_PADDING)
         )
       }
       Spacer(Modifier.weight(1f))
       if (showActions && onboardingStage != null) {
         Column(
           Modifier
+            .fillMaxWidth()
             .widthIn(max = if (appPlatform.isAndroid) 450.dp else 1000.dp)
             .padding(bottom = DEFAULT_PADDING * 2),
           horizontalAlignment = Alignment.CenterHorizontally
@@ -165,13 +167,12 @@ private fun NoxWelcomeContent(
 
 @Composable
 fun SimpleXLogo() {
-  Image(
-    painter = painterResource(if (isInDarkTheme()) MR.images.logo_light else MR.images.logo),
-    contentDescription = stringResource(MR.strings.image_descr_simplex_logo),
-    contentScale = ContentScale.FillWidth,
+  CircleLockup(
     modifier = Modifier
       .padding(bottom = 10.dp)
-      .fillMaxWidth()
+      .fillMaxWidth(),
+    markSize = 96.dp,
+    showTagline = true,
   )
 }
 
@@ -200,9 +201,9 @@ fun OnboardingActionButton(
       }
     },
     modifier = modifier,
-    shape = CircleShape,
+    shape = RoundedCornerShape(28.dp),
     enabled = enabled,
-    contentPadding = PaddingValues(horizontal = if (icon == null) DEFAULT_PADDING * 2 else DEFAULT_PADDING * 1.5f, vertical = 17.dp),
+    contentPadding = PaddingValues(horizontal = if (icon == null) DEFAULT_PADDING * 2 else DEFAULT_PADDING * 1.5f, vertical = 22.dp),
     colors = ButtonDefaults.buttonColors(
       backgroundColor = MaterialTheme.colors.primary,
       contentColor = MaterialTheme.colors.onPrimary,
@@ -211,9 +212,9 @@ fun OnboardingActionButton(
     )
   ) {
     if (icon != null) {
-      Icon(icon, label, Modifier.padding(end = DEFAULT_PADDING_HALF), tint = resolvedIconColor)
+      Icon(icon, label, Modifier.padding(end = DEFAULT_PADDING_HALF).size(DEFAULT_ICON_SIZE), tint = resolvedIconColor)
     }
-    Text(label, style = MaterialTheme.typography.h2, color = contentColor, fontSize = 18.sp, fontWeight = FontWeight.Medium)
+    Text(label, style = MaterialTheme.typography.h2, color = contentColor, fontSize = 20.sp, fontWeight = FontWeight.Medium)
   }
 }
 
@@ -305,5 +306,44 @@ fun PreviewSimpleXInfo() {
       user = null,
       onboardingStage = null
     )
+  }
+}
+
+@Preview
+@Composable
+fun PreviewCircleWelcome() {
+  SimpleXTheme {
+    SimpleXThemeOverride(ThemeManager.ActiveTheme("Circle", DefaultTheme.LIGHT, LightColorPalette, LightColorPaletteApp)) {
+      Box(
+        Modifier
+          .fillMaxSize()
+          .background(CircleCream)
+      ) {
+        Column(
+          Modifier
+            .fillMaxSize()
+            .padding(horizontal = DEFAULT_ONBOARDING_HORIZONTAL_PADDING),
+          horizontalAlignment = Alignment.CenterHorizontally
+        ) {
+          Spacer(Modifier.weight(1f))
+          CircleLockup(
+            markSize = 176.dp,
+            showTagline = true,
+            wordmarkColor = CircleNavy,
+            taglineColor = CircleBlue,
+            wordmarkSize = 48.sp,
+          )
+          Spacer(Modifier.weight(1f))
+          OnboardingActionButton(
+            Modifier
+              .fillMaxWidth()
+              .padding(bottom = DEFAULT_PADDING * 2),
+            labelId = MR.strings.get_started,
+            onboarding = null,
+            onclick = {},
+          )
+        }
+      }
+    }
   }
 }

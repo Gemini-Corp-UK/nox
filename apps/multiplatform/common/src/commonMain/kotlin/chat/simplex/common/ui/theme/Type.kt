@@ -10,11 +10,11 @@ val Typography = Typography(
   h1 = TextStyle(
     fontFamily = Inter,
     fontWeight = FontWeight.Bold,
-    fontSize = 33.5.sp,
+    fontSize = 34.sp,
   ),
   h2 = TextStyle(
     fontFamily = Inter,
-    fontWeight = FontWeight.Normal,
+    fontWeight = FontWeight.SemiBold,
     fontSize = 24.sp
   ),
   h3 = TextStyle(
@@ -30,17 +30,17 @@ val Typography = Typography(
   body1 = TextStyle(
     fontFamily = Inter,
     fontWeight = FontWeight.Normal,
-    fontSize = 16.sp
+    fontSize = 17.sp
   ),
   body2 = TextStyle(
     fontFamily = Inter,
     fontWeight = FontWeight.Normal,
-    fontSize = 14.sp
+    fontSize = 15.sp
   ),
   button = TextStyle(
     fontFamily = Inter,
-    fontWeight = FontWeight.Normal,
-    fontSize = 16.sp,
+    fontWeight = FontWeight.Medium,
+    fontSize = 18.sp,
   ),
   caption = TextStyle(
     fontFamily = Inter,

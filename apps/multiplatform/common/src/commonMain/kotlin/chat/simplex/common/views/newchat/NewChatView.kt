@@ -116,10 +116,38 @@ fun ModalData.NewChatView(rh: RemoteHostInfo?, selection: NewChatOption, showQRC
       }
       SectionBottomSpacer()
     }
+  } else if (!CircleUi.showConnectViaLink || !CircleUi.showOneTimeLink) {
+    ColumnWithScrollBar {
+      CircleHeaderLockup(Modifier.padding(horizontal = DEFAULT_PADDING, vertical = 4.dp))
+      AppBarTitle(stringResource(MR.strings.new_chat), hostDevice(rh?.remoteHostId), bottomPadding = DEFAULT_PADDING_HALF)
+      Text(
+        stringResource(MR.strings.circle_connect_someone),
+        Modifier.padding(horizontal = DEFAULT_PADDING, vertical = 4.dp),
+        style = MaterialTheme.typography.body1,
+        color = MaterialTheme.colors.onBackground,
+      )
+      Spacer(Modifier.height(DEFAULT_PADDING))
+      when (selection.value) {
+        NewChatOption.INVITE -> if (CircleUi.showOneTimeLink) {
+          PrepareAndInviteView(rh?.remoteHostId, contactConnection, connLinkInvitation, creatingConnReq)
+        } else {
+          ConnectView(rh?.remoteHostId, showQRCodeScanner, pastedLink, close)
+        }
+        NewChatOption.CONNECT -> ConnectView(rh?.remoteHostId, showQRCodeScanner, pastedLink, close)
+      }
+      SectionBottomSpacer()
+    }
   } else {
     BoxWithConstraints {
       ColumnWithScrollBar {
-        AppBarTitle(stringResource(MR.strings.new_chat), hostDevice(rh?.remoteHostId), bottomPadding = DEFAULT_PADDING)
+        CircleHeaderLockup(Modifier.padding(horizontal = DEFAULT_PADDING, vertical = 4.dp))
+        AppBarTitle(stringResource(MR.strings.new_chat), hostDevice(rh?.remoteHostId), bottomPadding = DEFAULT_PADDING_HALF)
+        Text(
+          stringResource(MR.strings.circle_connect_someone),
+          Modifier.padding(horizontal = DEFAULT_PADDING, vertical = 4.dp),
+          style = MaterialTheme.typography.body1,
+          color = MaterialTheme.colors.onBackground,
+        )
         val scope = rememberCoroutineScope()
         val pagerState = rememberPagerState(
           initialPage = selection.value.ordinal,
@@ -635,8 +663,10 @@ private fun ConnectView(rhId: Long?, showQRCodeScanner: MutableState<Boolean>, p
     )
   }
 
-  SectionView(stringResource(MR.strings.paste_the_link_you_received), headerBottomPadding = 5.dp) {
-    PasteLinkView(rhId, pastedLink, showQRCodeScanner, close)
+  if (CircleUi.showConnectViaLink) {
+    SectionView(stringResource(MR.strings.paste_the_link_you_received), headerBottomPadding = 5.dp) {
+      PasteLinkView(rhId, pastedLink, showQRCodeScanner, close)
+    }
   }
 
   if (appPlatform.isAndroid) {

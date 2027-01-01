@@ -1,5 +1,6 @@
 package chat.simplex.common.views.usersettings
 
+import LocalCardScreen
 import SectionBottomSpacer
 import itemHPadding
 import SectionItemView
@@ -163,6 +164,7 @@ expect fun AppShutdownItem()
         Icon(
           painterResource(MR.images.ic_database),
           contentDescription = stringResource(MR.strings.chat_data),
+          modifier = Modifier.size(DEFAULT_ICON_SIZE),
           tint = if (encrypted && (appPlatform.isAndroid || !saved)) MaterialTheme.colors.secondary else WarningOrange,
         )
         TextIconSpaced(false)
@@ -341,7 +343,7 @@ fun AppVersionItem(showVersion: () -> Unit, versionInfo: Pair<String, Int?> = ap
 @Composable
 fun SettingsActionItem(icon: Painter, text: String, click: (() -> Unit)? = null, textColor: Color = Color.Unspecified, iconColor: Color = MaterialTheme.colors.secondary, disabled: Boolean = false, extraPadding: Boolean = false) {
   SectionItemView(click, disabled = disabled, extraPadding = extraPadding) {
-    Icon(icon, text, tint = if (disabled) MaterialTheme.colors.secondary else iconColor)
+    Icon(icon, text, Modifier.size(DEFAULT_ICON_SIZE), tint = if (disabled) MaterialTheme.colors.secondary else iconColor)
     TextIconSpaced(extraPadding)
     Text(text, color = if (disabled) MaterialTheme.colors.secondary else textColor)
   }
@@ -359,7 +361,7 @@ fun SettingsActionItemWithContent(icon: Painter?, text: String? = null, click: (
     disabled = disabled
   ) {
     if (icon != null) {
-      Icon(icon, text, Modifier, tint = if (disabled) MaterialTheme.colors.secondary else iconColor)
+      Icon(icon, text, Modifier.size(DEFAULT_ICON_SIZE), tint = if (disabled) MaterialTheme.colors.secondary else iconColor)
       TextIconSpaced(extraPadding)
     }
     if (text != null) {
@@ -485,6 +487,7 @@ private fun runAuth(title: String, desc: String, onFinish: (success: Boolean) ->
 @Composable
 fun PreviewSettingsLayout() {
   SimpleXTheme {
+    CompositionLocalProvider(LocalCardScreen provides true) {
     SettingsLayout(
       stopped = false,
       encrypted = false,
@@ -498,5 +501,6 @@ fun PreviewSettingsLayout() {
       withAuth = { _, _, _ -> },
       versionInfo = "7.1" to 172,
     )
+    }
   }
 }

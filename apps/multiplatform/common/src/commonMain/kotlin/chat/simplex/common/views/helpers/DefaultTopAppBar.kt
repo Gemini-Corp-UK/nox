@@ -125,8 +125,8 @@ fun CallAppBar(
 }
 
 @Composable
-fun NavigationButtonBack(onButtonClicked: (() -> Unit)?, tintColor: Color = if (onButtonClicked != null) MaterialTheme.colors.primary else MaterialTheme.colors.secondary, height: Dp = 24.dp) {
-  IconButton(onButtonClicked ?: {}, enabled = onButtonClicked != null) {
+fun NavigationButtonBack(onButtonClicked: (() -> Unit)?, tintColor: Color = if (onButtonClicked != null) MaterialTheme.colors.primary else MaterialTheme.colors.secondary, height: Dp = 32.dp) {
+  IconButton(onButtonClicked ?: {}, enabled = onButtonClicked != null, modifier = Modifier.size(DEFAULT_ICON_BUTTON_SIZE)) {
     Icon(
       painterResource(MR.images.ic_arrow_back_ios_new), stringResource(MR.strings.back), Modifier.height(height), tint = tintColor
     )
@@ -134,8 +134,8 @@ fun NavigationButtonBack(onButtonClicked: (() -> Unit)?, tintColor: Color = if (
 }
 
 @Composable
-fun NavigationButtonClose(onButtonClicked: (() -> Unit)?, tintColor: Color = if (onButtonClicked != null) MaterialTheme.colors.primary else MaterialTheme.colors.secondary, height: Dp = 24.dp) {
-  IconButton(onButtonClicked ?: {}, enabled = onButtonClicked != null) {
+fun NavigationButtonClose(onButtonClicked: (() -> Unit)?, tintColor: Color = if (onButtonClicked != null) MaterialTheme.colors.primary else MaterialTheme.colors.secondary, height: Dp = 32.dp) {
+  IconButton(onButtonClicked ?: {}, enabled = onButtonClicked != null, modifier = Modifier.size(DEFAULT_ICON_BUTTON_SIZE)) {
     Icon(
       painterResource(MR.images.ic_close), stringResource(MR.strings.back), Modifier.height(height), tint = tintColor
     )
@@ -144,19 +144,20 @@ fun NavigationButtonClose(onButtonClicked: (() -> Unit)?, tintColor: Color = if 
 
 @Composable
 fun ShareButton(onButtonClicked: () -> Unit) {
-  IconButton(onButtonClicked) {
+  IconButton(onButtonClicked, modifier = Modifier.size(DEFAULT_ICON_BUTTON_SIZE)) {
     Icon(
-      painterResource(MR.images.ic_share), stringResource(MR.strings.share_verb), tint = MaterialTheme.colors.primary
+      painterResource(MR.images.ic_share), stringResource(MR.strings.share_verb), Modifier.size(DEFAULT_ICON_SIZE), tint = MaterialTheme.colors.primary
     )
   }
 }
 
 @Composable
 fun NavigationButtonMenu(onButtonClicked: () -> Unit) {
-  IconButton(onClick = onButtonClicked) {
+  IconButton(onClick = onButtonClicked, modifier = Modifier.size(DEFAULT_ICON_BUTTON_SIZE)) {
     Icon(
       painterResource(MR.images.ic_menu),
       stringResource(MR.strings.icon_descr_settings),
+      Modifier.size(DEFAULT_ICON_SIZE),
       tint = MaterialTheme.colors.primary,
     )
   }
@@ -266,5 +267,5 @@ private fun topTitleAlpha(text: Boolean, connection: CollapsingAppBarNestedScrol
   else if (connection.appBarOffset.absoluteValue < AppBarHandler.appBarMaxHeightPx / 3) 0f
   else ((-connection.appBarOffset * 1.5f) / (AppBarHandler.appBarMaxHeightPx)).coerceIn(0f, if (text) 1f else alpha)
 
-val AppBarHeight = 56.dp
+val AppBarHeight = 64.dp
 val AppBarHorizontalPadding = 2.dp

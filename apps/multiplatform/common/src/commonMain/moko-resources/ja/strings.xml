@@ -608,7 +608,7 @@
     <string name="incognito_info_share">連絡相手にシークレットモードのプロフィールを共有すると、その連絡相手に招待されたグループでも同じプロフィールが使われます。</string>
     <string name="theme">テーマ</string>
     <string name="voice_messages">音声メッセージ</string>
-    <string name="app_name" translatable="false">NOX</string>
+    <string name="app_name" translatable="false">circle</string>
     <string name="you_will_join_group">グループメンバー全員と接続する。</string>
     <string name="connected_to_server_to_receive_messages_from_contact">この連絡先から受信するメッセージのサーバに既に接続してます。</string>
     <string name="sending_files_not_yet_supported">ファイル送信機能がまだ実装されてません</string>
@@ -799,7 +799,7 @@
     <string name="contact_sent_large_file">相手が上限を超える容量のファイルを送ろうとしました (%1$s)。</string>
     <string name="voice_messages_prohibited">音声メッセージは使用禁止です！</string>
     <string name="add_contact_or_create_group">新しいチャットを始める</string>
-    <string name="you_can_connect_to_simplex_chat_founder"><![CDATA[<font color="#0088ff">NOXの開発者と繋がれば、質問したり、速報を受けたりすることができます</font>。]]></string>
+    <string name="you_can_connect_to_simplex_chat_founder"><![CDATA[<font color="#365C9A">NOXの開発者と繋がれば、質問したり、速報を受けたりすることができます</font>。]]></string>
     <string name="to_start_a_new_chat_help_header">新しいチャットを始めるには</string>
     <string name="chat_help_tap_button">Tap the new chat button</string>
     <string name="unmute_chat">ミュート解除</string>
@@ -888,7 +888,7 @@
     <string name="dark_theme">ダークテーマ</string>
     <string name="gallery_image_button">画像</string>
     <string name="learn_more_about_address">NOXアドレスについて</string>
-    <string name="read_more_in_user_guide_with_link"><![CDATA[<font color="#0088ff">ユーザーガイド</font>で詳細を見る]]></string>
+    <string name="read_more_in_user_guide_with_link"><![CDATA[<font color="#365C9A">ユーザーガイド</font>で詳細を見る]]></string>
     <string name="simplex_address">NOXアドレス</string>
     <string name="network_proxy_port">ポート %d</string>
     <string name="enter_welcome_message_optional">ウェルカムメッセージを入力…（任意）</string>
@@ -2716,7 +2716,7 @@
     <string name="close_behavior_dialog_minimize">トレイに最小化</string>
     <string name="tray_show">NOXを表示</string>
     <string name="tray_quit">NOXを終了</string>
-    <string name="tray_tooltip">NOX</string>
+    <string name="tray_tooltip">circle</string>
     <string name="tray_tooltip_unread">NOX — %d 件の未読</string>
     <string name="appearance_minimize_to_tray">閉じる時にトレイへ</string>
     <string name="appearance_minimize_to_tray_desc">メッセージを受信するためにバックグラウンドで実行します</string>

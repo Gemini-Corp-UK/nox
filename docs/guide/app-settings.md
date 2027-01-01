@@ -251,8 +251,10 @@ This page allows configuring:
 - interface language
 - app icon (iOS and Android)
 - accent color
-- light or dark mode, dark mode colors, wallpaper and other theme colors
-- reachable toolbars at the bottom of the screen
+- light or dark mode, dark mode colors, wallpaper and other theme colors.
+  Circle starts with a cream background, navy text, blue buttons and the
+  circle mark; Appearance still lets you change theme colors
+- titles at the top of the screen; Appearance still lets you put toolbars at the bottom
 - chat layout, message shape and profile image shape
 - font size (Android and desktop) and zoom (desktop)
 - **Close to tray** (desktop): the app keeps running in the system tray to

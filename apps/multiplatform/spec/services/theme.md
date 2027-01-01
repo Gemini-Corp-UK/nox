@@ -310,43 +310,45 @@ A single mode's override with colors and wallpaper. Has `withUpdatedColor()` and
 
 Four built-in color palettes, each consisting of a Material `Colors` and an `AppColors`:
 
-### DarkColorPalette ([line 634](../../common/src/commonMain/kotlin/chat/simplex/common/ui/theme/Theme.kt#L634))
+### DarkColorPalette ([line 673](../../common/src/commonMain/kotlin/chat/simplex/common/ui/theme/Theme.kt#L673))
 
 | Property | Value | Notes |
 |---|---|---|
-| `primary` | `SimplexBlue` | `#0088ff` |
-| `surface` | `#222222` | |
-| `sentMessage` | `#18262E` | Dark blue-gray |
-| `receivedMessage` | `#262627` | Neutral dark |
+| `primary` | `CircleBlue` | `#365C9A` |
+| `background` | `CircleNavy` | `#142847` |
+| `surface` | `CircleNightSurface` | `#1C3458` |
+| `sentMessage` | `#3A5A9A` | Night blue |
+| `receivedMessage` | `#24483A` | Night green |
 
-### LightColorPalette ([line 656](../../common/src/commonMain/kotlin/chat/simplex/common/ui/theme/Theme.kt#L656))
+### LightColorPalette ([line 695](../../common/src/commonMain/kotlin/chat/simplex/common/ui/theme/Theme.kt#L695))
 
 | Property | Value | Notes |
 |---|---|---|
-| `primary` | `SimplexBlue` | `#0088ff` |
+| `primary` | `CircleBlue` | `#365C9A` |
+| `background` | `CircleCream` | `#FCF7EC` |
 | `surface` | `White` | |
-| `sentMessage` | `#E9F7FF` | Light blue |
-| `receivedMessage` | `#F5F5F6` | Near-white |
+| `sentMessage` | `#C9D9F2` | Soft blue |
+| `receivedMessage` | `White` | White |
 
-### SimplexColorPalette ([line 678](../../common/src/commonMain/kotlin/chat/simplex/common/ui/theme/Theme.kt#L678))
-
-| Property | Value | Notes |
-|---|---|---|
-| `primary` | `#70F0F9` | Cyan |
-| `primaryVariant` | `#1298A5` | Dark cyan |
-| `background` | `#111528` | Deep navy |
-| `surface` | `#121C37` | Dark navy |
-| `title` | `#267BE5` | Blue |
-
-### BlackColorPalette ([line 701](../../common/src/commonMain/kotlin/chat/simplex/common/ui/theme/Theme.kt#L701))
+### SimplexColorPalette ([line 717](../../common/src/commonMain/kotlin/chat/simplex/common/ui/theme/Theme.kt#L717))
 
 | Property | Value | Notes |
 |---|---|---|
-| `primary` | `#0077E0` | Darker blue |
-| `background` | `#070707` | Near-black |
-| `surface` | `#161617` | Very dark |
-| `sentMessage` | `#18262E` | Same as Dark |
-| `receivedMessage` | `#1B1B1B` | Very dark |
+| `primary` | `CircleBlue` | `#365C9A` |
+| `primaryVariant` | `#7BA3D9` | Lighter blue |
+| `background` | `CircleNavy` | `#142847` |
+| `surface` | `#1C3458` | Raised navy |
+| `title` | `CircleCream` | `#FCF7EC` |
+
+### BlackColorPalette ([line 739](../../common/src/commonMain/kotlin/chat/simplex/common/ui/theme/Theme.kt#L739))
+
+| Property | Value | Notes |
+|---|---|---|
+| `primary` | `CircleBlue` | `#365C9A` |
+| `background` | `#121212` | Near-black |
+| `surface` | `#1E1E1E` | Raised dark |
+| `sentMessage` | `#2C4570` | Night blue |
+| `receivedMessage` | `#24483A` | Night green |
 
 ---
 

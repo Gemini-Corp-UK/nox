@@ -28,7 +28,7 @@ import chat.simplex.common.views.onboarding.SelectableCard
 import chat.simplex.common.views.usersettings.SettingsActionItemWithContent
 import chat.simplex.res.*
 
-val SectionCardShape = RoundedCornerShape(16.dp)
+val SectionCardShape = RoundedCornerShape(20.dp)
 val CARD_PADDING = 18.dp
 val ICON_TEXT_SPACING = 8.dp
 
@@ -119,7 +119,7 @@ fun SectionView(
 ) {
   val card = LocalCardScreen.current
   Column {
-    val iconSize = with(LocalDensity.current) { 21.sp.toDp() }
+    val iconSize = with(LocalDensity.current) { 26.sp.toDp() }
     val interactionSource = remember { MutableInteractionSource() }
     val iconClickable = if (onIconClick != null) Modifier.clickable(interactionSource = interactionSource, indication = ripple(bounded = false, radius = iconSize * 0.75f), onClick = onIconClick) else Modifier
     Row(Modifier.padding(start = if (card) DEFAULT_PADDING + DEFAULT_PADDING_HALF else DEFAULT_PADDING, bottom = 5.dp), verticalAlignment = Alignment.CenterVertically) {
@@ -370,7 +370,7 @@ fun TextIconSpaced(extraPadding: Boolean = false) {
 fun InfoRow(title: String, value: String, icon: Painter? = null, iconTint: Color? = null, textColor: Color = MaterialTheme.colors.onBackground, padding: PaddingValues = PaddingValues(horizontal = itemHPadding)) {
   SectionItemViewSpaceBetween(padding = padding) {
     Row {
-      val iconSize = with(LocalDensity.current) { 21.sp.toDp() }
+      val iconSize = with(LocalDensity.current) { 26.sp.toDp() }
       if (icon != null) Icon(icon, title, Modifier.padding(end = 8.dp).size(iconSize), tint = iconTint ?: MaterialTheme.colors.secondary)
       Text(title, color = textColor)
     }

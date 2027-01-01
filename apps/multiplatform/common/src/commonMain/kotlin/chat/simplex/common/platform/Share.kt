@@ -1,5 +1,6 @@
 package chat.simplex.common.platform
 
+import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.platform.ClipboardManager
 import androidx.compose.ui.platform.UriHandler
 import chat.simplex.common.model.CryptoFile
@@ -10,3 +11,4 @@ expect fun ClipboardManager.shareText(text: String)
 expect fun copyToPrimarySelection(text: String)
 expect fun shareFile(text: String, fileSource: CryptoFile)
 expect fun openFile(fileSource: CryptoFile)
+expect suspend fun downloadImage(image: ImageBitmap): Boolean

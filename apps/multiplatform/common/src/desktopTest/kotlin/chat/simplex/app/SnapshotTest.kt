@@ -80,6 +80,7 @@ private val previewScenes = listOf(
   SnapshotScene("ChatInfoView.PreviewDeleteAndBanContactForeverDialog") { PreviewDeleteAndBanContactForeverDialog() },
   SnapshotScene("ChatItemInfoView.PreviewChatItemInfoViewHighPriority") { PreviewChatItemInfoViewHighPriority() },
   SnapshotScene("ChatView.PreviewChatLayout") { PreviewChatLayout() },
+  SnapshotScene("ChatView.PreviewCircleChat") { PreviewCircleChat() },
   SnapshotScene("ChatView.PreviewGroupChatLayout") { PreviewGroupChatLayout() },
   SnapshotScene("ChatView.PreviewGroupChatLayoutTerminal", chatItemFontScales) { PreviewGroupChatLayoutTerminal() },
   SnapshotScene("ChatView.PreviewGroupChatLayoutTerminalMedia", chatItemFontScales) { PreviewGroupChatLayoutTerminalMedia() },
@@ -163,6 +164,7 @@ private val previewScenes = listOf(
   SnapshotScene("ChatListNavLinkView.PreviewContactMenu") { PreviewContactMenu() },
   SnapshotScene("ChatListNavLinkView.PreviewGroupMenu") { PreviewGroupMenu() },
   SnapshotScene("ChatListNavLinkView.PreviewBusinessChatMenu") { PreviewBusinessChatMenu() },
+  SnapshotScene("ChatListNavLinkView.PreviewCircleMyCircle") { PreviewCircleMyCircle() },
   SnapshotScene("ContactListNavView.PreviewArchivedContactMenu") { PreviewArchivedContactMenu() },
   SnapshotScene("ChatListView.PreviewTagsView") { PreviewTagsView() },
   SnapshotScene("ChatPreviewView.PreviewChatPreviewView") { PreviewChatPreviewView() },
@@ -184,6 +186,7 @@ private val previewScenes = listOf(
   SnapshotScene("QRCode.PreviewQRCode") { PreviewQRCode() },
   SnapshotScene("HowItWorks.PreviewHowItWorks") { PreviewHowItWorks() },
   SnapshotScene("SimpleXInfo.PreviewSimpleXInfo") { PreviewSimpleXInfo() },
+  SnapshotScene("SimpleXInfo.PreviewCircleWelcome") { PreviewCircleWelcome() },
   SnapshotScene("WhatsNewView.PreviewWhatsNewView") { PreviewWhatsNewView() },
   SnapshotScene("WhatsNewView.PreviewWhatsNewViewNamesOpen") { PreviewWhatsNewViewNamesOpen() },
   SnapshotScene("SetNotificationsMode.PreviewSetNotificationsMode") { PreviewSetNotificationsMode() },
@@ -194,6 +197,7 @@ private val previewScenes = listOf(
   SnapshotScene("PrivacySettings.PreviewPrivacySettingsView") { PreviewPrivacySettingsView() },
   SnapshotScene("UserAddressView.PreviewUserAddressLayoutNoAddress") { PreviewUserAddressLayoutNoAddress() },
   SnapshotScene("UserAddressView.PreviewUserAddressLayoutAddressCreated") { PreviewUserAddressLayoutAddressCreated() },
+  SnapshotScene("UserAddressLearnMore.PreviewUserAddressLearnMore") { PreviewUserAddressLearnMore() },
   SnapshotScene("SetSimplexNameView.PreviewSetSimplexDomainView") { PreviewSetSimplexDomainView() },
   SnapshotScene("SetSimplexNameView.PreviewSetSimplexDomainViewNoName") { PreviewSetSimplexDomainViewNoName() },
   SnapshotScene("AdvancedNetworkSettings.PreviewAdvancedNetworkSettingsLayout") { PreviewAdvancedNetworkSettingsLayout() },
@@ -271,7 +275,7 @@ class SnapshotTest {
       TimeZone.setDefault(TimeZone.getTimeZone("UTC"))
       simplexWindowState.windowState = WindowState(size = DpSize(SCENE_WIDTH.dp, SCENE_MAX_HEIGHT.dp))
       appPrefs.densityScale.set(1f)
-      appPrefs.oneHandUI.set(true)
+      appPrefs.oneHandUI.set(false)
       appPrefs.chatBottomBar.set(true)
       appPrefs.chatItemTail.set(true)
       appPrefs.privacyMediaBlurRadius.set(0)

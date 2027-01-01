@@ -1610,7 +1610,8 @@ fun ChatInfoToolbarTitle(cInfo: ChatInfo, imageSize: Dp = 33.dp, imageBox: Dp = 
           ContactVerifiedShield()
         }
         NameWithBadge(
-          cInfo.displayName, cInfo.nameBadge, fontWeight = FontWeight.SemiBold,
+          cInfo.displayName, cInfo.nameBadge, fontWeight = FontWeight.Bold,
+          color = MaterialTheme.colors.onBackground,
           maxLines = 1, overflow = TextOverflow.Ellipsis
         )
       }
@@ -3963,6 +3964,106 @@ fun PreviewChatLayout() = BubblePreview {
       unreadCount = unreadCount,
       composeState = remember { mutableStateOf(ComposeState(useLinkPreviews = true)) },
       composeView = { _ -> },
+      scrollToItemId = remember { mutableStateOf(null) },
+      attachmentOption = remember { mutableStateOf<AttachmentOption?>(null) },
+      attachmentBottomSheetState = rememberModalBottomSheetState(initialValue = ModalBottomSheetValue.Hidden),
+      searchValue,
+      useLinkPreviews = true,
+      linkMode = SimplexLinkMode.DESCRIPTION,
+      selectedChatItems = remember { mutableStateOf(null) },
+      back = {},
+      info = {},
+      showReports = {},
+      showSupportChats = {},
+      showMemberInfo = { _, _ -> },
+      loadMessages = { _, _, _ -> },
+      deleteMessage = { _, _ -> },
+      deleteMessages = { _ -> },
+      archiveReports = { _, _ -> },
+      receiveFile = { _ -> },
+      cancelFile = {},
+      joinGroup = { _, _ -> },
+      startCall = {},
+      endCall = {},
+      acceptCall = { _ -> },
+      acceptFeature = { _, _, _ -> },
+      openDirectChat = { _ -> },
+      forwardItem = { _, _ -> },
+      updateContactStats = { },
+      updateMemberStats = { _, _ -> },
+      syncContactConnection = { },
+      syncMemberConnection = { _, _ -> },
+      findModelChat = { null },
+      findModelMember = { null },
+      setReaction = { _, _, _, _ -> },
+      showItemDetails = { _, _ -> },
+      addMembers = { _ -> },
+      openGroupLink = {},
+      markItemsRead = { _ -> },
+      markChatRead = {},
+      changeNtfsState = { _ -> },
+      onSearchValueChanged = {},
+      closeSearch = {},
+      onComposed = {},
+      developerTools = false,
+      showViaProxy = false,
+      showSearch = remember { mutableStateOf(false) },
+      showCommandsMenu = remember { mutableStateOf(false) },
+      contentFilter = remember { mutableStateOf(null) },
+      availableContent = remember { mutableStateOf(ContentFilter.initialList) },
+      searchPlaceholder = null
+    )
+  }
+}
+
+@Preview
+@Composable
+fun PreviewCircleChat() = BubblePreview {
+  SimpleXTheme {
+    val contact = Contact.sampleData.copy(
+      profile = LocalProfile.sampleData.copy(displayName = "Mum", fullName = ""),
+    )
+    val chatItems = listOf(
+      ChatItem.getSampleData(1, CIDirection.DirectRcv(), previewDate, "How was school today?").copy(content = CIContent.RcvMsgContent(MsgContent.MCText("How was school today?"))),
+      ChatItem.getSampleData(2, CIDirection.DirectSnd(), previewDate, "Good! We finished our science project."),
+      ChatItem.getSampleData(3, CIDirection.DirectRcv(), previewDate, "Nice! Proud of you.").copy(content = CIContent.RcvMsgContent(MsgContent.MCText("Nice! Proud of you."))),
+      ChatItem.getSampleData(4, CIDirection.DirectSnd(), previewDate, "Yes please! It finishes at 5:30."),
+    )
+    val unreadCount = remember { mutableStateOf(0) }
+    val searchValue = remember { mutableStateOf("") }
+    val composeState = remember { mutableStateOf(ComposeState(useLinkPreviews = true)) }
+    val bodyStyle = MaterialTheme.typography.body1
+    val onBackground = MaterialTheme.colors.onBackground
+    val textStyle = remember { mutableStateOf(bodyStyle.copy(color = onBackground)) }
+    ChatLayout(
+      chatsCtx = remember { ChatModel.ChatsContext(secondaryContextFilter = null).also { it.chatItems.replaceAll(chatItems) } },
+      remoteHostId = remember { mutableStateOf(null) },
+      chat = remember { mutableStateOf(Chat(remoteHostId = null, chatInfo = ChatInfo.Direct(contact), chatItems = chatItems)) },
+      unreadCount = unreadCount,
+      composeState = composeState,
+      composeView = {
+        SendMsgView(
+          composeState = composeState,
+          showVoiceRecordIcon = false,
+          recState = remember { mutableStateOf(RecordingState.NotStarted) },
+          isDirectChat = true,
+          liveMessageAlertShown = SharedPreference(get = { true }, set = { }),
+          sendMsgEnabled = true,
+          userCantSendReason = null,
+          sendButtonEnabled = true,
+          nextConnect = false,
+          needToAllowVoiceToContact = false,
+          allowedVoiceByPrefs = true,
+          allowVoiceToContact = {},
+          timedMessageAllowed = false,
+          placeholder = stringResource(MR.strings.compose_message_placeholder),
+          sendMessage = {},
+          editPrevMessage = {},
+          onMessageChange = { _ -> },
+          onFilesPasted = {},
+          textStyle = textStyle,
+        )
+      },
       scrollToItemId = remember { mutableStateOf(null) },
       attachmentOption = remember { mutableStateOf<AttachmentOption?>(null) },
       attachmentBottomSheetState = rememberModalBottomSheetState(initialValue = ModalBottomSheetValue.Hidden),

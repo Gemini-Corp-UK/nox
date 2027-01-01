@@ -1,7 +1,10 @@
 package chat.simplex.common.views.chatlist
 
 import SectionItemView
+import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.ui.draw.clip
 import androidx.compose.material.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.platform.LocalDensity
@@ -1189,5 +1192,87 @@ fun PreviewGroupMenu() {
 fun PreviewBusinessChatMenu() {
   ChatMenuPreview(ChatInfo.Group(previewBusinessChatInfo, groupChatScope = null), Chat.ChatStats(reportsCount = 1)) { chat, showMenu ->
     GroupMenuItems(chat, previewBusinessChatInfo, ChatModel, showMenu, remember { mutableStateOf(false) }, showMarkRead = false)
+  }
+}
+
+@Preview
+@Composable
+fun PreviewCircleMyCircle() {
+  SimpleXTheme {
+    Box(
+      Modifier
+        .fillMaxSize()
+        .background(MaterialTheme.colors.background)
+    ) {
+      Column(Modifier.fillMaxSize()) {
+        Row(
+          Modifier
+            .fillMaxWidth()
+            .padding(horizontal = 16.dp, vertical = 12.dp),
+          verticalAlignment = Alignment.CenterVertically
+        ) {
+          CircleMark(size = 32.dp)
+          Spacer(Modifier.width(8.dp))
+          Text(
+            stringResource(MR.strings.your_chats),
+            Modifier.weight(1f),
+            color = MaterialTheme.colors.onBackground,
+            fontWeight = FontWeight.Bold,
+            fontSize = 24.sp,
+          )
+          Box(
+            Modifier
+              .size(42.dp)
+              .clip(RoundedCornerShape(14.dp))
+              .background(sectionCardColor()),
+            contentAlignment = Alignment.Center
+          ) {
+            Icon(
+              painterResource(MR.images.ic_qr_code),
+              stringResource(MR.strings.add_contact_or_create_group),
+              Modifier.size(22.dp),
+              tint = MaterialTheme.colors.onBackground
+            )
+          }
+        }
+        listOf(
+          Triple("Mum", "Are you home yet?", 1),
+          Triple("Dad", "Game at 5:30!", 0),
+          Triple("Gran", "That looks great!", 1),
+          Triple("Family", "Dinner at 7 tonight?", 0),
+        ).forEachIndexed { index, (name, preview, unread) ->
+          val contact = Contact.sampleData.copy(
+            contactId = index + 1L,
+            localDisplayName = name,
+            profile = LocalProfile.sampleData.copy(displayName = name, fullName = ""),
+          )
+          val chat = Chat(
+            remoteHostId = null,
+            chatInfo = ChatInfo.Direct(contact),
+            chatItems = listOf(
+              ChatItem.getSampleData(
+                index + 1L,
+                CIDirection.DirectRcv(),
+                previewDate,
+                preview,
+                CIStatus.RcvNew(),
+              ).copy(content = CIContent.RcvMsgContent(MsgContent.MCText(preview)))
+            ),
+            chatStats = Chat.ChatStats(unreadCount = unread),
+          )
+          ChatListNavLinkLayout(
+            chatLinkPreview = {
+              ChatPreviewView(chat, true, null, null, null, disabled = false, linkMode = SimplexLinkMode.DESCRIPTION, inProgress = false, progressByTimeout = false, {})
+            },
+            click = {},
+            dropdownMenuItems = null,
+            showMenu = remember { mutableStateOf(false) },
+            disabled = false,
+            selectedChat = remember { mutableStateOf(false) },
+            nextChatSelected = remember { mutableStateOf(false) },
+          )
+        }
+      }
+    }
   }
 }

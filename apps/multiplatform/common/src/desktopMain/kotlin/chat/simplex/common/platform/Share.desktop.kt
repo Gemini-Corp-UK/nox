@@ -1,5 +1,6 @@
 package chat.simplex.common.platform
 
+import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.platform.ClipboardManager
 import androidx.compose.ui.platform.UriHandler
 import androidx.compose.ui.text.AnnotatedString
@@ -43,6 +44,12 @@ fun primarySelectionText(): String? =
     Log.e(TAG, "Unable to read the primary selection: ${e.stackTraceToString()}")
     null
   }
+
+actual suspend fun downloadImage(image: ImageBitmap): Boolean {
+  val file = saveTempImageUncompressed(image, true) ?: return false
+  showToast(generalGetString(MR.strings.file_saved))
+  return file.exists()
+}
 
 actual fun shareFile(text: String, fileSource: CryptoFile) {
   withLongRunningApi {
