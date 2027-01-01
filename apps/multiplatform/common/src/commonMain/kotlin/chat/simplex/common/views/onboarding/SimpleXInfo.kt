@@ -202,7 +202,7 @@ fun OnboardingActionButton(
     modifier = modifier,
     shape = CircleShape,
     enabled = enabled,
-    contentPadding = PaddingValues(horizontal = if (icon == null) DEFAULT_PADDING * 2 else DEFAULT_PADDING * 1.5f, vertical = 17.dp),
+    contentPadding = PaddingValues(horizontal = if (icon == null) DEFAULT_PADDING * 2 else DEFAULT_PADDING * 1.5f, vertical = 22.dp),
     colors = ButtonDefaults.buttonColors(
       backgroundColor = MaterialTheme.colors.primary,
       contentColor = MaterialTheme.colors.onPrimary,
@@ -211,9 +211,9 @@ fun OnboardingActionButton(
     )
   ) {
     if (icon != null) {
-      Icon(icon, label, Modifier.padding(end = DEFAULT_PADDING_HALF), tint = resolvedIconColor)
+      Icon(icon, label, Modifier.padding(end = DEFAULT_PADDING_HALF).size(DEFAULT_ICON_SIZE), tint = resolvedIconColor)
     }
-    Text(label, style = MaterialTheme.typography.h2, color = contentColor, fontSize = 18.sp, fontWeight = FontWeight.Medium)
+    Text(label, style = MaterialTheme.typography.h2, color = contentColor, fontSize = 20.sp, fontWeight = FontWeight.Medium)
   }
 }
 

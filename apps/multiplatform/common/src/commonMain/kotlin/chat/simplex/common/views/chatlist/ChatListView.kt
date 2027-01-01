@@ -475,7 +475,7 @@ private fun BoxScope.NewChatSheetFloatingButton(oneHandUI: State<Boolean>, stopp
     backgroundColor = if (!stopped) MaterialTheme.colors.primary else MaterialTheme.colors.secondary,
     contentColor = if (!stopped) MaterialTheme.colors.onPrimary else MaterialTheme.colors.onBackground
   ) {
-    Icon(painterResource(MR.images.ic_edit_filled), stringResource(MR.strings.add_contact_or_create_group), Modifier.size(22.dp * fontSizeSqrtMultiplier))
+    Icon(painterResource(MR.images.ic_edit_filled), stringResource(MR.strings.add_contact_or_create_group), Modifier.size(28.dp * fontSizeSqrtMultiplier))
   }
 }
 
@@ -686,9 +686,9 @@ fun UserProfileButton(image: String?, allRead: Boolean, onButtonClicked: () -> U
       Box {
         ProfileImage(
           image = image,
-          size = 31.dp * fontSizeSqrtMultiplier,
+          size = 38.dp * fontSizeSqrtMultiplier,
           color = MaterialTheme.colors.secondaryVariant.mixWith(MaterialTheme.colors.onBackground, 0.97f),
-          modifier = Modifier.centeredIn(37.dp * fontSizeSqrtMultiplier)
+          modifier = Modifier.centeredIn(44.dp * fontSizeSqrtMultiplier)
         )
         if (!allRead) {
           unreadBadge()

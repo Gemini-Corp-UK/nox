@@ -19,6 +19,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextDecoration
 import androidx.compose.ui.unit.dp
 import chat.simplex.common.platform.appPlatform
+import chat.simplex.common.ui.theme.DEFAULT_ICON_SIZE
 import chat.simplex.common.ui.theme.SimpleXTheme
 import chat.simplex.res.*
 
@@ -29,7 +30,7 @@ fun SimpleButton(text: String, icon: Painter,
   SimpleButtonFrame(click) {
     Icon(
       icon, text, tint = color,
-      modifier = Modifier.padding(end = 8.dp)
+      modifier = Modifier.padding(end = 8.dp).size(DEFAULT_ICON_SIZE)
     )
     Text(text, style = MaterialTheme.typography.caption, color = color)
   }
@@ -44,7 +45,7 @@ fun SimpleButtonDecorated(text: String, icon: Painter,
   SimpleButtonFrame(click) {
     Icon(
       icon, text, tint = color,
-      modifier = Modifier.padding(end = 8.dp)
+      modifier = Modifier.padding(end = 8.dp).size(DEFAULT_ICON_SIZE)
     )
     Text(text, style = MaterialTheme.typography.caption, fontWeight = fontWeight, color = color, textDecoration = textDecoration)
   }
@@ -60,7 +61,7 @@ fun SimpleButton(
   SimpleButtonFrame(click, disabled = disabled) {
     Icon(
       icon, text, tint = if (disabled) MaterialTheme.colors.secondary else color,
-      modifier = Modifier.padding(end = 8.dp)
+      modifier = Modifier.padding(end = 8.dp).size(DEFAULT_ICON_SIZE)
     )
     Text(text, style = MaterialTheme.typography.caption, color = if (disabled) MaterialTheme.colors.secondary else color)
   }
@@ -79,7 +80,7 @@ fun SimpleButtonIconEnded(
     Text(text, style = style, color = color)
     Icon(
       icon, text, tint = color,
-      modifier = Modifier.padding(start = 8.dp)
+      modifier = Modifier.padding(start = 8.dp).size(DEFAULT_ICON_SIZE)
     )
   }
 }
@@ -90,7 +91,7 @@ fun SimpleButtonFrame(click: () -> Unit, modifier: Modifier = Modifier, disabled
     val modifier = if (disabled) modifier else modifier.clickable { click() }
     Row(
       verticalAlignment = Alignment.CenterVertically,
-      modifier = modifier.padding(8.dp)
+      modifier = modifier.padding(12.dp)
     ) { content() }
   }
 }

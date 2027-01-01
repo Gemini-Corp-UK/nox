@@ -121,7 +121,7 @@ fun SendMsgView(
       DeleteTextButton(composeState)
     }
     Box(Modifier.align(Alignment.BottomEnd).padding(bottom = if (appPlatform.isAndroid) 0.dp else 5.sp.toDp() * fontSizeSqrtMultiplier)) {
-      val sendButtonSize = remember { Animatable(36f) }
+      val sendButtonSize = remember { Animatable(48f) }
       val sendButtonAlpha = remember { Animatable(1f) }
       val scope = rememberCoroutineScope()
       LaunchedEffect(Unit) {
@@ -315,9 +315,9 @@ private fun CustomDisappearingMessageDialog(
 private fun BoxScope.DeleteTextButton(composeState: MutableState<ComposeState>) {
   IconButton(
     { composeState.value = composeState.value.copy(message = ComposeMessage()) },
-    Modifier.align(Alignment.TopEnd).size(36.dp)
+    Modifier.align(Alignment.TopEnd).size(DEFAULT_SEND_CONTROL_SIZE)
   ) {
-    Icon(painterResource(MR.images.ic_close), null, Modifier.padding(7.dp).size(36.dp), tint = MaterialTheme.colors.secondary)
+    Icon(painterResource(MR.images.ic_close), null, Modifier.padding(7.dp).size(DEFAULT_SEND_CONTROL_SIZE), tint = MaterialTheme.colors.secondary)
   }
 }
 
@@ -373,13 +373,13 @@ private fun RecordVoiceView(recState: MutableState<RecordingState>, stopRecOnNex
 
 @Composable
 private fun DisallowedVoiceButton(onClick: () -> Unit) {
-  IconButton(onClick, Modifier.size(36.dp)) {
+  IconButton(onClick, Modifier.size(DEFAULT_SEND_CONTROL_SIZE)) {
     Icon(
       painterResource(MR.images.ic_keyboard_voice),
       stringResource(MR.strings.icon_descr_record_voice_message),
       tint = MaterialTheme.colors.secondary,
       modifier = Modifier
-        .size(36.dp)
+        .size(DEFAULT_SEND_CONTROL_SIZE)
         .padding(4.dp)
     )
   }
@@ -387,13 +387,13 @@ private fun DisallowedVoiceButton(onClick: () -> Unit) {
 
 @Composable
 fun VoiceButtonWithoutPermission(onClick: () -> Unit) {
-  IconButton(onClick, Modifier.size(36.dp)) {
+  IconButton(onClick, Modifier.size(DEFAULT_SEND_CONTROL_SIZE)) {
     Icon(
       painterResource(MR.images.ic_keyboard_voice_filled),
       stringResource(MR.strings.icon_descr_record_voice_message),
       tint = MaterialTheme.colors.primary,
       modifier = Modifier
-        .size(34.dp)
+        .size(46.dp)
         .padding(4.dp)
     )
   }
@@ -401,13 +401,13 @@ fun VoiceButtonWithoutPermission(onClick: () -> Unit) {
 
 @Composable
 private fun StopRecordButton(onClick: () -> Unit) {
-  IconButton(onClick, Modifier.size(36.dp)) {
+  IconButton(onClick, Modifier.size(DEFAULT_SEND_CONTROL_SIZE)) {
     Icon(
       painterResource(MR.images.ic_stop_filled),
       stringResource(MR.strings.icon_descr_record_voice_message),
       tint = MaterialTheme.colors.primary,
       modifier = Modifier
-        .size(36.dp)
+        .size(DEFAULT_SEND_CONTROL_SIZE)
         .padding(4.dp)
     )
   }
@@ -415,13 +415,13 @@ private fun StopRecordButton(onClick: () -> Unit) {
 
 @Composable
 private fun RecordVoiceButton(interactionSource: MutableInteractionSource) {
-  IconButton({}, Modifier.size(36.dp), interactionSource = interactionSource) {
+  IconButton({}, Modifier.size(DEFAULT_SEND_CONTROL_SIZE), interactionSource = interactionSource) {
     Icon(
       painterResource(MR.images.ic_keyboard_voice_filled),
       stringResource(MR.strings.icon_descr_record_voice_message),
       tint = MaterialTheme.colors.primary,
       modifier = Modifier
-        .size(34.dp)
+        .size(46.dp)
         .padding(4.dp)
     )
   }
@@ -429,20 +429,20 @@ private fun RecordVoiceButton(interactionSource: MutableInteractionSource) {
 
 @Composable
 fun ComposeProgressIndicator() {
-  CircularProgressIndicator(Modifier.size(36.dp).padding(4.dp), color = MaterialTheme.colors.secondary, strokeWidth = 2.5.dp)
+  CircularProgressIndicator(Modifier.size(DEFAULT_SEND_CONTROL_SIZE).padding(4.dp), color = MaterialTheme.colors.secondary, strokeWidth = 2.5.dp)
 }
 
 @Composable
 private fun CancelLiveMessageButton(
   onClick: () -> Unit
 ) {
-  IconButton(onClick, Modifier.size(36.dp)) {
+  IconButton(onClick, Modifier.size(DEFAULT_SEND_CONTROL_SIZE)) {
     Icon(
       painterResource(MR.images.ic_close),
       stringResource(MR.strings.icon_descr_cancel_live_message),
       tint = MaterialTheme.colors.primary,
       modifier = Modifier
-        .size(36.dp)
+        .size(DEFAULT_SEND_CONTROL_SIZE)
         .padding(4.dp)
     )
   }
@@ -462,7 +462,7 @@ private fun SendMsgButton(
   val interactionSource = remember { MutableInteractionSource() }
   val ripple = remember { ripple(bounded = false, radius = 24.dp) }
   Box(
-    modifier = Modifier.requiredSize(36.dp)
+    modifier = Modifier.requiredSize(DEFAULT_SEND_CONTROL_SIZE)
       .combinedClickable(
         onClick = {
           if (sendToConnect != null) {
@@ -502,7 +502,7 @@ private fun StartLiveMessageButton(onClick: () -> Unit) {
   val interactionSource = remember { MutableInteractionSource() }
   val ripple = remember { ripple(bounded = false, radius = 24.dp) }
   Box(
-    modifier = Modifier.requiredSize(36.dp)
+    modifier = Modifier.requiredSize(DEFAULT_SEND_CONTROL_SIZE)
       .clickable(
         onClick = onClick,
         role = Role.Button,
@@ -516,7 +516,7 @@ private fun StartLiveMessageButton(onClick: () -> Unit) {
       stringResource(MR.strings.icon_descr_send_message),
       tint = MaterialTheme.colors.primary,
       modifier = Modifier
-        .size(36.dp)
+        .size(DEFAULT_SEND_CONTROL_SIZE)
         .padding(4.dp)
     )
   }
@@ -534,9 +534,9 @@ private fun startLiveMessage(
   fun run() {
     scope.launch {
       while (composeState.value.liveMessage != null) {
-        sendButtonSize.animateTo(if (sendButtonSize.value == 36f) 32f else 36f, tween(700, 50))
+        sendButtonSize.animateTo(if (sendButtonSize.value == 48f) 42f else 48f, tween(700, 50))
       }
-      sendButtonSize.snapTo(36f)
+      sendButtonSize.snapTo(48f)
     }
     scope.launch {
       while (composeState.value.liveMessage != null) {
