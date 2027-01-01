@@ -922,8 +922,10 @@ private fun internalUriHandler(parentUriHandler: UriHandler): UriHandler = objec
   }
 }
 
-private fun noxMessengerConditionsText(text: String): String =
-  text.replace("# SimpleX Chat Operators Privacy Policy and Conditions of Use", "# NOX messenger Privacy Policy and Conditions of Use")
+private fun noxMessengerConditionsText(text: String): String {
+  val summary = text.indexOf("## Summary")
+  return if (summary >= 0) text.substring(summary) else text
+}
 
 private fun prepareMarkdown(text: String, parentLink: String): String {
   val localLinkRegex = Regex("\\[([^\\)]*)\\]\\(#.*\\)", RegexOption.MULTILINE)
