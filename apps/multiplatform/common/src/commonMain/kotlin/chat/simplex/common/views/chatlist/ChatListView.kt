@@ -797,7 +797,7 @@ private fun ChatListSearchBar(listState: LazyListState, searchText: MutableState
       )
       SearchTextField(
         Modifier.weight(1f).onFocusChanged { focused = it.hasFocus }.focusRequester(focusRequester),
-        placeholder = stringResource(MR.strings.search_or_paste_simplex_link),
+        placeholder = stringResource(if (CircleUi.showConnectViaLink) MR.strings.search_or_paste_simplex_link else MR.strings.search_verb),
         alwaysVisible = true,
         searchText = searchText,
         enabled = !remember { searchShowingSimplexLink }.value,
@@ -1199,7 +1199,7 @@ private fun NoChatsView(searchText: MutableState<TextFieldValue>) {
 private fun ChatListFeatureCards() {
   val addressCreationCardShown = remember { appPrefs.addressCreationCardShown.state }
 
-  if (!addressCreationCardShown.value && hasConversations(chatsShownInList())) {
+  if (!addressCreationCardShown.value && hasConversations(chatsShownInList()) && (CircleUi.showOneTimeLink || CircleUi.showConnectViaLink)) {
     Column(modifier = Modifier.padding(16.dp)) {
       ConnectBannerCard()
     }

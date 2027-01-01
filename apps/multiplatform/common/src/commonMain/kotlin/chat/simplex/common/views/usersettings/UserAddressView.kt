@@ -36,6 +36,7 @@ import chat.simplex.common.views.newchat.*
 import chat.simplex.common.BuildConfigCommon
 import chat.simplex.res.*
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 
 @Composable
@@ -309,9 +310,11 @@ private fun UserAddressLayout(
             CreateAddressButton(createAddress)
           }
 
-          SectionDividerSpaced()
-          SectionView(generalGetString(MR.strings.or_to_share_privately)) {
-            CreateOneTimeLinkButton()
+          if (CircleUi.showOneTimeLink) {
+            SectionDividerSpaced()
+            SectionView(generalGetString(MR.strings.or_to_share_privately)) {
+              CreateOneTimeLinkButton()
+            }
           }
 
           SectionDividerSpaced()
@@ -323,21 +326,43 @@ private fun UserAddressLayout(
         val showShortLink = remember { mutableStateOf(true) }
 
         if (onboarding) {
-          Text(
-            stringResource(MR.strings.onboarding_post_address),
-            Modifier.fillMaxWidth().padding(horizontal = DEFAULT_PADDING, vertical = DEFAULT_PADDING_HALF),
-            style = MaterialTheme.typography.body1
-          )
-          ContactAddressLinkActions(
-            link = userAddress.connLinkContact.simplexChatUri(short = showShortLink.value),
-            share = { share(userAddress.connLinkContact.simplexChatUri(short = showShortLink.value)) }
-          )
-          Text(
-            stringResource(MR.strings.onboarding_or_use_qr_code),
-            Modifier.fillMaxWidth().padding(horizontal = DEFAULT_PADDING, vertical = DEFAULT_PADDING_HALF),
-            style = MaterialTheme.typography.body1
-          )
+          if (!CircleUi.addressQrDownloadOnly) {
+            Text(
+              stringResource(MR.strings.onboarding_post_address),
+              Modifier.fillMaxWidth().padding(horizontal = DEFAULT_PADDING, vertical = DEFAULT_PADDING_HALF),
+              style = MaterialTheme.typography.body1
+            )
+            ContactAddressLinkActions(
+              link = userAddress.connLinkContact.simplexChatUri(short = showShortLink.value),
+              share = { share(userAddress.connLinkContact.simplexChatUri(short = showShortLink.value)) }
+            )
+            Text(
+              stringResource(MR.strings.onboarding_or_use_qr_code),
+              Modifier.fillMaxWidth().padding(horizontal = DEFAULT_PADDING, vertical = DEFAULT_PADDING_HALF),
+              style = MaterialTheme.typography.body1
+            )
+          }
           SimpleXCreatedLinkQRCode(userAddress.connLinkContact, short = showShortLink.value)
+          DownloadQRCodeButton(userAddress.connLinkContact, short = showShortLink.value)
+        } else if (CircleUi.addressQrDownloadOnly) {
+          SectionView {
+            SimpleXCreatedLinkQRCode(userAddress.connLinkContact, short = showShortLink.value)
+            DownloadQRCodeButton(userAddress.connLinkContact, short = showShortLink.value)
+          }
+          if (CircleUi.showSimplexName) {
+            SectionDividerSpaced()
+            SimplexNameSection(user)
+          }
+          if (CircleUi.showOneTimeLink) {
+            SectionDividerSpaced()
+            SectionView(generalGetString(MR.strings.or_to_share_privately)) {
+              CreateOneTimeLinkButton()
+            }
+          }
+          SectionDividerSpaced()
+          SectionView {
+            LearnMoreButton(learnMore)
+          }
         } else {
           val addressSettingsState = remember { mutableStateOf(AddressSettingsState(settings = userAddress.addressSettings)) }
           val savedAddressSettingsState = remember { mutableStateOf(addressSettingsState.value) }
@@ -377,37 +402,7 @@ private fun UserAddressLayout(
           }
 
           SectionDividerSpaced()
-          val domain = user?.profile?.contactDomain?.domain
-          SectionView(title = if (domain != null) generalGetString(MR.strings.your_simplex_name) else null) {
-            SettingsActionItem(
-              painterResource(MR.images.ic_at),
-              if (domain != null) "$domain" else generalGetString(MR.strings.get_simplex_name_beta),
-              click = {
-                ModalManager.start.showCustomModal { close ->
-                  SetSimplexDomainView(
-                    title = generalGetString(MR.strings.set_simplex_name),
-                    footer = generalGetString(MR.strings.set_user_simplex_name_footer),
-                    placeholder = generalGetString(MR.strings.enter_registered_name),
-                    simplexName = if (domain == null) "" else "@$domain",
-                    registerBackgroundClose = true,
-                    broadcastWarning = generalGetString(MR.strings.profile_update_will_be_sent_to_contacts),
-                    save = { simplexDomain ->
-                      try {
-                        val u = chatModel.controller.apiSetUserDomain(user?.remoteHostId, simplexDomain)
-                        withContext(Dispatchers.Main) { chatModel.updateUser(u) }
-                        true
-                      } catch (e: Exception) {
-                        Log.e(TAG, "apiSetUserDomain: ${e.message}")
-                        false
-                      }
-                    },
-                    close = close
-                  )
-                }
-              },
-              iconColor = MaterialTheme.colors.secondary
-            )
-          }
+          SimplexNameSection(user)
 
           SectionDividerSpaced()
           SectionView(generalGetString(MR.strings.or_to_share_privately)) {
@@ -464,6 +459,55 @@ private fun ContactAddressLinkActions(link: String, share: () -> Unit) {
       Modifier.fillMaxWidth().padding(horizontal = DEFAULT_PADDING, vertical = DEFAULT_PADDING_HALF),
       style = MaterialTheme.typography.body2,
       color = MaterialTheme.colors.onBackground
+    )
+  }
+}
+
+@Composable
+private fun DownloadQRCodeButton(connLink: CreatedConnLink, short: Boolean) {
+  val scope = rememberCoroutineScope()
+  SettingsActionItem(
+    painterResource(MR.images.ic_download),
+    stringResource(MR.strings.download_qr_code),
+    click = {
+      scope.launch { downloadCreatedLinkQRCode(connLink, short) }
+    },
+    iconColor = MaterialTheme.colors.primary,
+    textColor = MaterialTheme.colors.primary,
+  )
+}
+
+@Composable
+private fun SimplexNameSection(user: User?) {
+  val domain = user?.profile?.contactDomain?.domain
+  SectionView(title = if (domain != null) generalGetString(MR.strings.your_simplex_name) else null) {
+    SettingsActionItem(
+      painterResource(MR.images.ic_at),
+      if (domain != null) "$domain" else generalGetString(MR.strings.get_simplex_name_beta),
+      click = {
+        ModalManager.start.showCustomModal { close ->
+          SetSimplexDomainView(
+            title = generalGetString(MR.strings.set_simplex_name),
+            footer = generalGetString(MR.strings.set_user_simplex_name_footer),
+            placeholder = generalGetString(MR.strings.enter_registered_name),
+            simplexName = if (domain == null) "" else "@$domain",
+            registerBackgroundClose = true,
+            broadcastWarning = generalGetString(MR.strings.profile_update_will_be_sent_to_contacts),
+            save = { simplexDomain ->
+              try {
+                val u = chatModel.controller.apiSetUserDomain(user?.remoteHostId, simplexDomain)
+                withContext(Dispatchers.Main) { chatModel.updateUser(u) }
+                true
+              } catch (e: Exception) {
+                Log.e(TAG, "apiSetUserDomain: ${e.message}")
+                false
+              }
+            },
+            close = close
+          )
+        }
+      },
+      iconColor = MaterialTheme.colors.secondary
     )
   }
 }

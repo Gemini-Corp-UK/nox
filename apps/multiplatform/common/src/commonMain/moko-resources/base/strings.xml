@@ -1017,7 +1017,7 @@
   <string name="simplex_address_and_1_time_links_are_safe_to_share">NOX address and 1-time links are safe to share via any messenger.</string>
   <string name="to_protect_against_your_link_replaced_compare_codes">To protect against your link being replaced, you can compare contact security codes.</string>
   <string name="read_more_in_user_guide_with_link"><![CDATA[Read more in <font color="#365C9A">User Guide</font>.]]></string>
-  <string name="address_or_1_time_link">Address or 1-time link?</string>
+  <string name="address_or_1_time_link">NOX address</string>
 
   <!-- PasteToConnect.kt -->
   <string name="connect_via_link">Connect via link</string>
@@ -1266,7 +1266,7 @@
   <string name="hide_link">Hide link</string>
   <string name="link_copied">Link copied</string>
   <string name="add_address_to_your_profile">Add address to your profile, so that your NOX contacts can share it with other people. Profile update will be sent to your NOX contacts.</string>
-  <string name="create_simplex_address">Create NOX address</string>
+  <string name="create_simplex_address">Create circle address</string>
   <string name="share_with_contacts">Share with NOX contacts</string>
   <string name="share_address_with_contacts_question">Share address with NOX contacts?</string>
   <string name="profile_update_will_be_sent_to_contacts">Profile update will be sent to your NOX contacts.</string>
@@ -1284,7 +1284,8 @@
   <string name="email_invite_body">Hi!\nConnect to me via NOX: %s</string>
   <string name="for_social_media">For social media</string>
   <string name="or_to_share_privately">Or to share privately</string>
-  <string name="simplex_address_or_1_time_link">NOX address or 1-time link?</string>
+  <string name="simplex_address_or_1_time_link">NOX address</string>
+  <string name="download_qr_code">Download QR code</string>
   <string name="create_1_time_link">Create 1-time link</string>
   <string name="new_1_time_link">New 1-time link</string>
   <string name="onboarding_send_1_time_link">Send the link via any messenger - it\'s secure. Ask to paste into NOX.</string>

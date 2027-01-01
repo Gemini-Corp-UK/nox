@@ -1536,6 +1536,14 @@
         "height": 874
     },
     {
+        "scene": "UserAddressLearnMore.PreviewUserAddressLearnMore",
+        "theme": "light",
+        "fontScale": 1.0,
+        "file": "UserAddressLearnMore.PreviewUserAddressLearnMore-light-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
         "scene": "SetSimplexNameView.PreviewSetSimplexDomainView",
         "theme": "light",
         "fontScale": 1.0,
@@ -3300,6 +3308,14 @@
         "theme": "dark",
         "fontScale": 1.0,
         "file": "UserAddressView.PreviewUserAddressLayoutAddressCreated-dark-font-100.png",
+        "width": 402,
+        "height": 874
+    },
+    {
+        "scene": "UserAddressLearnMore.PreviewUserAddressLearnMore",
+        "theme": "dark",
+        "fontScale": 1.0,
+        "file": "UserAddressLearnMore.PreviewUserAddressLearnMore-dark-font-100.png",
         "width": 402,
         "height": 874
     },

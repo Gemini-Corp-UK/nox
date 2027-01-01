@@ -106,6 +106,12 @@ fun QRCode(
   }
 }
 
+suspend fun downloadCreatedLinkQRCode(connLink: CreatedConnLink, short: Boolean): Boolean {
+  val image = qrCodeBitmap(connLink.simplexChatUri(short), 1024, if (short && connLink.connShortLink != null) QrCode.ErrorLevel.M else QrCode.ErrorLevel.L)
+    ?: return false
+  return downloadImage(image)
+}
+
 fun qrCodeBitmap(content: String, size: Int = 1024, errorLevel: QrCode.ErrorLevel): ImageBitmap? {
   val qrCode = try {
     QrCodeEncoder().addAutomatic(content).setError(errorLevel).fixate()

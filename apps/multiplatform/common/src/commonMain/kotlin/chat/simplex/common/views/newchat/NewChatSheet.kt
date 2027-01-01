@@ -35,6 +35,7 @@ import chat.simplex.common.views.chat.topPaddingToContent
 import chat.simplex.common.views.chatlist.*
 import chat.simplex.common.views.contacts.*
 import chat.simplex.common.views.helpers.*
+import chat.simplex.common.views.usersettings.UserAddressView
 import chat.simplex.res.*
 import kotlinx.coroutines.cancel
 import kotlinx.coroutines.flow.distinctUntilChanged
@@ -56,10 +57,23 @@ fun ModalData.NewChatSheet(rh: RemoteHostInfo?, close: () -> Unit) {
     Column(modifier = Modifier.fillMaxSize()) {
       NewChatSheetLayout(
         addContact = {
-          ModalManager.start.showModalCloseable(endButtons = { AddContactLearnMoreButton() }) { _ -> NewChatView(chatModel.currentRemoteHost.value, NewChatOption.INVITE, close = closeAll) }
+          if (CircleUi.showOneTimeLink) {
+            ModalManager.start.showModalCloseable(endButtons = { AddContactLearnMoreButton() }) { _ -> NewChatView(chatModel.currentRemoteHost.value, NewChatOption.INVITE, close = closeAll) }
+          } else {
+            val user = chatModel.currentUser.value
+            if (user != null) {
+              ModalManager.start.showModalCloseable { closeAddress ->
+                UserAddressView(chatModel, shareViaProfile = user.addressShared, autoCreateAddress = true, close = closeAddress)
+              }
+            }
+          }
         },
         scanPaste = {
-          ModalManager.start.showModalCloseable(endButtons = { AddContactLearnMoreButton() }) { _ -> NewChatView(chatModel.currentRemoteHost.value, NewChatOption.CONNECT, showQRCodeScanner = appPlatform.isAndroid, close = closeAll) }
+          if (CircleUi.showConnectViaLink) {
+            ModalManager.start.showModalCloseable(endButtons = { AddContactLearnMoreButton() }) { _ -> NewChatView(chatModel.currentRemoteHost.value, NewChatOption.CONNECT, showQRCodeScanner = appPlatform.isAndroid, close = closeAll) }
+          } else {
+            ModalManager.start.showModalCloseable { _ -> NewChatView(chatModel.currentRemoteHost.value, NewChatOption.CONNECT, showQRCodeScanner = appPlatform.isAndroid, close = closeAll) }
+          }
         },
         createGroup = {
           ModalManager.start.showCustomModal { close -> AddGroupView(chatModel, chatModel.currentRemoteHost.value, close, closeAll) }
@@ -187,23 +201,31 @@ private fun ModalData.NewChatSheetLayout(
     derivedStateOf { filterContactTypes(chatModel.chats.value, deletedContactTypes) }
   }
 
-  val secondaryActions = listOf(
-    Triple(
-      painterResource(MR.images.ic_add_link),
-      stringResource(MR.strings.paste_link),
-      scanPaste,
-    ),
-    Triple(
-      painterResource(MR.images.ic_group),
-      stringResource(MR.strings.create_group_button),
-      createGroup,
-    ),
-    Triple(
-      painterResource(MR.images.ic_bigtop_updates),
-      stringResource(MR.strings.create_channel_button),
-      createChannel,
+  val secondaryActions = buildList {
+    if (CircleUi.showConnectViaLink) {
+      add(
+        Triple(
+          painterResource(MR.images.ic_add_link),
+          stringResource(MR.strings.paste_link),
+          scanPaste,
+        )
+      )
+    }
+    add(
+      Triple(
+        painterResource(MR.images.ic_group),
+        stringResource(MR.strings.create_group_button),
+        createGroup,
+      )
     )
-  )
+    add(
+      Triple(
+        painterResource(MR.images.ic_bigtop_updates),
+        stringResource(MR.strings.create_channel_button),
+        createChannel,
+      )
+    )
+  }
 
   @Composable
   fun DeletedChatsItem(actionButtons: List<Triple<Painter, String, () -> Unit>>, showLead: Boolean = true) {
@@ -578,7 +600,7 @@ private fun ContactsSearchBar(
     )
     SearchTextField(
       Modifier.weight(1f).onFocusChanged { focused = it.hasFocus }.focusRequester(focusRequester),
-      placeholder = stringResource(MR.strings.search_or_paste_simplex_link),
+      placeholder = stringResource(if (CircleUi.showConnectViaLink) MR.strings.search_or_paste_simplex_link else MR.strings.search_verb),
       alwaysVisible = true,
       searchText = searchText,
       trailingContent = null,

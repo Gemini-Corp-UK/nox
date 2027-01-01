@@ -115,6 +115,26 @@ actual fun shareFile(text: String, fileSource: CryptoFile) {
   openOrShareFile(text, fileSource, justOpen = false)
 }
 
+actual suspend fun downloadImage(image: ImageBitmap): Boolean {
+  return try {
+    val file = saveTempImageUncompressed(image, true) ?: return false
+    val values = ContentValues()
+    values.put(MediaStore.Images.Media.DATE_TAKEN, System.currentTimeMillis())
+    values.put(MediaStore.Images.Media.MIME_TYPE, "image/png")
+    values.put(MediaStore.MediaColumns.DISPLAY_NAME, file.name)
+    values.put(MediaStore.MediaColumns.TITLE, file.name)
+    val uri = androidAppContext.contentResolver.insert(MediaStore.Images.Media.EXTERNAL_CONTENT_URI, values) ?: return false
+    androidAppContext.contentResolver.openOutputStream(uri)?.use { stream ->
+      file.inputStream().use { it.copyTo(stream) }
+    } ?: return false
+    showToast(generalGetString(MR.strings.image_saved))
+    true
+  } catch (e: Exception) {
+    Log.e(TAG, "downloadImage error: ${e.stackTraceToString()}")
+    false
+  }
+}
+
 actual fun openFile(fileSource: CryptoFile) {
   openOrShareFile("", fileSource, justOpen = true)
 }
